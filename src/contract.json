@@ -1,0 +1,4752 @@
+{
+  "clock": {
+    "now": 1792076400000,
+    "offsetMinutes": 0
+  },
+  "games": [
+    {
+      "id": 1001,
+      "values": {
+        "game.appId": 1001,
+        "game.inLibrary": true,
+        "game.name": "Aurora Drift",
+        "game.sortName": "Aurora Drift",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": true,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "verified",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.controllerSupport": "full",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 1260,
+        "game.playtimeTwoWeeks": 300,
+        "game.lastPlayed": 1792011600000,
+        "game.purchaseDate": 1740916800000,
+        "game.added": 1740916800000,
+        "game.releaseDate": 1732060800000,
+        "game.sizeOnDisk": 11444.091796875,
+        "game.metacritic": 86,
+        "game.reviewPercent": 92,
+        "game.friendsPlayingNow": 1,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 10,
+        "game.storeTags": ["1716", "4255", "Roguelike", "Shoot 'Em Up"],
+        "game.developers": ["Northwind Forge"],
+        "game.publishers": ["Lumen House"],
+        "game.collections": ["uc-with-hidden"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1002,
+      "values": {
+        "game.appId": 1002,
+        "game.inLibrary": true,
+        "game.name": "Basalt Kingdom",
+        "game.sortName": "Basalt Kingdom",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": true,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": true,
+        "game.kind": "game",
+        "game.deckCompatibility": "playable",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "playable",
+        "game.controllerSupport": "partial",
+        "game.storage": "external",
+        "game.libraryFolder": "sd-1",
+        "game.playtime": 5400,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1788287400000,
+        "game.releaseDate": 1557446400000,
+        "game.sizeOnDisk": 33378.60107421875,
+        "game.metacritic": 78,
+        "game.reviewPercent": 81,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.developers": ["Iron Pine"],
+        "game.publishers": ["Lumen House"],
+        "game.collections": ["favorite"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1003,
+      "values": {
+        "game.appId": 1003,
+        "game.inLibrary": true,
+        "game.name": "Cinder Atlas",
+        "game.sortName": "Cinder Atlas",
+        "game.installed": false,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.purchaseDate": 1791622800000,
+        "game.added": 1791622800000,
+        "game.releaseDate": 1790726400000,
+        "game.metacritic": 90,
+        "game.reviewPercent": 95,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.price": 29.99,
+        "game.discount": 40,
+        "game.developers": ["Northwind Forge"],
+        "game.publishers": ["Northwind Forge"],
+        "game.collections": ["uc-backlog"],
+        "game.statusGroups": ["not_installed"],
+        "game.displayStatus": 9,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1004,
+      "values": {
+        "game.appId": 1004,
+        "game.inLibrary": true,
+        "game.name": "Dune Relay",
+        "game.sortName": "Dune Relay",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "unsupported",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unsupported",
+        "game.controllerSupport": "none",
+        "game.storage": "external",
+        "game.libraryFolder": "usb-3",
+        "game.playtime": 90,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1735070400000,
+        "game.recentActivity": 1791799200000,
+        "game.releaseDate": 1422835200000,
+        "game.sizeOnDisk": 1907.3486328125,
+        "game.metacritic": 61,
+        "game.reviewPercent": 70,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.developers": ["Sable Bit"],
+        "game.publishers": ["Sable Bit"],
+        "game.collections": ["uc-couch"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1005,
+      "values": {
+        "game.appId": 1005,
+        "game.inLibrary": true,
+        "game.name": "Ember Tactics",
+        "game.sortName": "Ember Tactics",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": true,
+        "game.cloudSaves": true,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 45,
+        "game.playtimeTwoWeeks": 45,
+        "game.lastPlayed": 1791658800000,
+        "game.added": 1790848800000,
+        "game.releaseDate": 1691452800000,
+        "game.sizeOnDisk": 7629.39453125,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.storeTags": ["19", "Ação"],
+        "game.developers": ["Iron Pine"],
+        "game.publishers": ["Iron Pine"],
+        "game.collections": [],
+        "game.statusGroups": ["queued", "update_queued"],
+        "game.displayStatus": 19,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1006,
+      "values": {
+        "game.appId": 1006,
+        "game.inLibrary": true,
+        "game.name": "Fjord Lantern",
+        "game.sortName": "Fjord Lantern",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": true,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": true,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "playable",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "playable",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 2400,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1781560800000,
+        "game.releaseDate": 1639267200000,
+        "game.sizeOnDisk": 19073.486328125,
+        "game.metacritic": 83,
+        "game.reviewPercent": 88,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.developers": ["Quiet Harbor"],
+        "game.publishers": ["Lumen House"],
+        "game.collections": ["favorite"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1007,
+      "values": {
+        "game.appId": 1007,
+        "game.inLibrary": true,
+        "game.name": "Gale Sprint",
+        "game.sortName": "Gale Sprint",
+        "game.installed": false,
+        "game.installedElsewhere": true,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "playable",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "playable",
+        "game.playtime": 600,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1762102800000,
+        "game.releaseDate": 1648771200000,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.developers": ["Sable Bit"],
+        "game.publishers": ["Sable Bit"],
+        "game.collections": [],
+        "game.statusGroups": ["not_installed"],
+        "game.displayStatus": 9,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1008,
+      "values": {
+        "game.appId": 1008,
+        "game.inLibrary": true,
+        "game.name": "Harbor of Echoes",
+        "game.sortName": "Harbor of Echoes",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": true,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 300,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1787256000000,
+        "game.releaseDate": 1602288000000,
+        "game.sizeOnDisk": 4768.37158203125,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": ["uc-with-hidden"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1009,
+      "values": {
+        "game.appId": 1009,
+        "game.inLibrary": true,
+        "game.name": "Iris Protocol",
+        "game.sortName": "Iris Protocol",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.added": 1736928000000,
+        "game.releaseDate": 1520035200000,
+        "game.sizeOnDisk": 14305.11474609375,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": ["uc-backlog"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1010,
+      "values": {
+        "game.appId": 1010,
+        "game.inLibrary": true,
+        "game.name": "Juniper Run Demo",
+        "game.sortName": "Juniper Run Demo",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "demo",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 20,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1783425600000,
+        "game.releaseDate": 1783382400000,
+        "game.sizeOnDisk": 953.67431640625,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1011,
+      "values": {
+        "game.appId": 1011,
+        "game.inLibrary": true,
+        "game.name": "Kestrel Sound Soundtrack",
+        "game.sortName": "Kestrel Sound Soundtrack",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "soundtrack",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.sizeOnDisk": 286.102294921875,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1012,
+      "values": {
+        "game.appId": 1012,
+        "game.inLibrary": true,
+        "game.name": "Lumen Trail Making Of",
+        "game.sortName": "Lumen Trail Making Of",
+        "game.installed": false,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "video",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1013,
+      "values": {
+        "game.appId": 1013,
+        "game.inLibrary": true,
+        "game.name": "Moss Engine Tool",
+        "game.sortName": "Moss Engine Tool",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "tool",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.sizeOnDisk": 572.20458984375,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1014,
+      "values": {
+        "game.appId": 1014,
+        "game.inLibrary": true,
+        "game.name": "Nimbus Patch Pack",
+        "game.sortName": "Nimbus Patch Pack",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "dlc",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1015,
+      "values": {
+        "game.appId": 1015,
+        "game.inLibrary": true,
+        "game.name": "Orchard Fury",
+        "game.sortName": "Orchard Fury",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": true,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.controllerSupport": "full",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 9000,
+        "game.playtimeTwoWeeks": 900,
+        "game.lastPlayed": 1792058400000,
+        "game.releaseDate": 1483228800000,
+        "game.sizeOnDisk": 38146.97265625,
+        "game.metacritic": 92,
+        "game.reviewPercent": 97,
+        "game.friendsPlayingNow": 3,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 30,
+        "game.storeTags": ["19", "1716", "Ação", "Roguelike"],
+        "game.developers": ["Quiet Harbor"],
+        "game.publishers": ["Quiet Harbor"],
+        "game.collections": ["uc-couch"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1016,
+      "values": {
+        "game.appId": 1016,
+        "game.inLibrary": true,
+        "game.name": "Pebble Quest",
+        "game.sortName": "Pebble Quest",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 120,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1791820800000,
+        "game.releaseDate": 1792454400000,
+        "game.sizeOnDisk": 3814.697265625,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1017,
+      "values": {
+        "game.appId": 1017,
+        "game.inLibrary": true,
+        "game.name": "Quartz Garden",
+        "game.sortName": "Quartz Garden",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "playable",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "playable",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 50,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1683298800000,
+        "game.releaseDate": 1338940800000,
+        "game.sizeOnDisk": 858.306884765625,
+        "game.metacritic": 70,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1018,
+      "values": {
+        "game.appId": 1018,
+        "game.inLibrary": true,
+        "game.name": "Rook and Rampart",
+        "game.sortName": "Rook and Rampart",
+        "game.installed": false,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.purchaseDate": 1748779200000,
+        "game.added": 1748779200000,
+        "game.releaseDate": 1746403200000,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.price": 14.99,
+        "game.discount": 0,
+        "game.developers": ["Iron Pine"],
+        "game.publishers": ["Lumen House"],
+        "game.collections": ["uc-backlog"],
+        "game.statusGroups": ["not_installed"],
+        "game.displayStatus": 9,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1019,
+      "values": {
+        "game.appId": 1019,
+        "game.inLibrary": true,
+        "game.name": "Saffron Skies",
+        "game.sortName": "Saffron Skies",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 1500,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1790884800000,
+        "game.releaseDate": 1707868800000,
+        "game.sizeOnDisk": 9536.7431640625,
+        "game.metacritic": 88,
+        "game.reviewPercent": 90,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": ["favorite"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1020,
+      "values": {
+        "game.appId": 1020,
+        "game.inLibrary": true,
+        "game.name": "The Tidewatch",
+        "game.sortName": "Tidewatch",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.storage": "network",
+        "game.libraryFolder": "nas-2",
+        "game.playtime": 700,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1772571600000,
+        "game.releaseDate": 1473379200000,
+        "game.sizeOnDisk": 6675.72021484375,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1021,
+      "values": {
+        "game.appId": 1021,
+        "game.inLibrary": true,
+        "game.name": "Umbra Lines",
+        "game.sortName": "Umbra Lines",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "playable",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "playable",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 200,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1791928800000,
+        "game.releaseDate": 1759276800000,
+        "game.sizeOnDisk": 2861.02294921875,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.storeTags": ["4255", "Shoot 'Em Up"],
+        "game.collections": ["uc-couch"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1022,
+      "values": {
+        "game.appId": 1022,
+        "game.inLibrary": true,
+        "game.name": "Velvet Static",
+        "game.sortName": "Velvet Static",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "verified",
+        "game.machineCompatibility": "playable",
+        "game.frameCompatibility": "unsupported",
+        "game.deviceCompatibility": "verified",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 350,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1789930800000,
+        "game.releaseDate": 1677801600000,
+        "game.sizeOnDisk": 5722.0458984375,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1023,
+      "values": {
+        "game.appId": 1023,
+        "game.inLibrary": true,
+        "game.name": "Willow Circuit",
+        "game.sortName": "Willow Circuit",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 30,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1770037200000,
+        "game.releaseDate": 1396569600000,
+        "game.sizeOnDisk": 1430.511474609375,
+        "game.metacritic": 50,
+        "game.reviewPercent": 55,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1024,
+      "values": {
+        "game.appId": 1024,
+        "game.inLibrary": true,
+        "game.name": "Xeno Orchard",
+        "game.sortName": "Xeno Orchard",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.availableHere": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.releaseDate": 1645488000000,
+        "game.sizeOnDisk": 8583.06884765625,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": ["uc-backlog"],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1025,
+      "values": {
+        "game.appId": 1025,
+        "game.inLibrary": true,
+        "game.name": "Yarrow Keep",
+        "game.sortName": "Yarrow Keep",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.storage": "internal",
+        "game.libraryFolder": "internal-0",
+        "game.playtime": 10,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1792000800000,
+        "game.purchaseDate": 1791968400000,
+        "game.added": 1791968400000,
+        "game.releaseDate": 1791936000000,
+        "game.sizeOnDisk": 2384.185791015625,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 3100000001,
+      "values": {
+        "game.appId": 3100000001,
+        "game.inLibrary": true,
+        "game.name": "Retro Racer 64",
+        "game.sortName": "Retro Racer 64",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": true,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "shortcut",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.playtime": 240,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1791748800000,
+        "game.sizeOnDisk": 9.5367431640625e-7,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": ["uc-couch"],
+        "game.statusGroups": ["installed_idle"],
+        "game.friendOwners": [],
+        "game.launcherTags": ["Nintendo 64", "Racing"]
+      }
+    },
+    {
+      "id": 3100000003,
+      "values": {
+        "game.appId": 3100000003,
+        "game.inLibrary": true,
+        "game.name": "Pixel Bastion",
+        "game.sortName": "Pixel Bastion",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": true,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": true,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "shortcut",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.playtime": 600,
+        "game.playtimeTwoWeeks": 0,
+        "game.lastPlayed": 1791579600000,
+        "game.sizeOnDisk": 9.5367431640625e-7,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 3100000004,
+      "values": {
+        "game.appId": 3100000004,
+        "game.inLibrary": true,
+        "game.name": "Cloud Stream Client",
+        "game.sortName": "Cloud Stream Client",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": true,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": true,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "shortcut",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.playtime": 5,
+        "game.playtimeTwoWeeks": 0,
+        "game.sizeOnDisk": 9.5367431640625e-7,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 3100000005,
+      "values": {
+        "game.appId": 3100000005,
+        "game.inLibrary": true,
+        "game.name": "Aurora Drift",
+        "game.sortName": "Aurora Drift",
+        "game.installed": true,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": true,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "shortcut",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.playtime": 15,
+        "game.playtimeTwoWeeks": 0,
+        "game.sizeOnDisk": 9.5367431640625e-7,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 3100000006,
+      "values": {
+        "game.appId": 3100000006,
+        "game.inLibrary": true,
+        "game.name": "Lantern Arcade",
+        "game.sortName": "Lantern Arcade",
+        "game.installed": false,
+        "game.installedElsewhere": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": true,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "shortcut",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["not_installed"],
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 1101,
+      "values": {
+        "game.appId": 1101,
+        "game.inLibrary": true,
+        "game.name": "Ash Meridian",
+        "game.sortName": "Ash Meridian",
+        "game.installed": true,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.familyShared": false,
+        "game.owned": true,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "verified",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "verified",
+        "game.controllerSupport": "full",
+        "game.vr": "none",
+        "game.playtime": 1500,
+        "game.playtimeTwoWeeks": 300,
+        "game.lastPlayed": 1792008000000,
+        "game.purchaseDate": 1791633600000,
+        "game.added": 1791633600000,
+        "game.releaseDate": 1772323200000,
+        "game.sizeOnDisk": 8192,
+        "game.metacritic": 88,
+        "game.reviewPercent": 93,
+        "game.achievementPercent": 100,
+        "game.achievementsUnlocked": 40,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 2,
+        "game.friendsTrend": 2,
+        "game.price": 30,
+        "game.originalPrice": 60,
+        "game.discount": 50,
+        "game.genres": ["RPG", "Strategy"],
+        "game.storeCategories": ["Single-player", "Online Co-op"],
+        "game.storeCategoryIds": ["2", "38"],
+        "game.playModes": ["any", "single", "coop", "online"],
+        "game.franchise": "Meridian",
+        "game.developers": ["Ash Works"],
+        "game.publishers": ["Meridian Games"],
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": ["friend-1", "friend-2"]
+      }
+    },
+    {
+      "id": 1102,
+      "values": {
+        "game.appId": 1102,
+        "game.inLibrary": true,
+        "game.name": "Brook Signal",
+        "game.sortName": "Brook Signal",
+        "game.installed": false,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.familyShared": true,
+        "game.owned": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "playable",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "playable",
+        "game.vr": "supported",
+        "game.playtime": 0,
+        "game.playtimeTwoWeeks": 0,
+        "game.added": 1791795600000,
+        "game.achievementPercent": 55,
+        "game.achievementsUnlocked": 3,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 1,
+        "game.friendsTrend": 1,
+        "game.price": 12,
+        "game.originalPrice": 12,
+        "game.discount": 0,
+        "game.genres": ["Puzzle"],
+        "game.storeCategories": ["Single-player", "Shared/Split Screen Co-op"],
+        "game.storeCategoryIds": ["2", "24", "39"],
+        "game.playModes": ["single", "local", "local_coop"],
+        "game.franchise": "Signal Saga",
+        "game.collections": [],
+        "game.statusGroups": ["not_installed"],
+        "game.displayStatus": 9,
+        "game.friendOwners": ["friend-2"]
+      }
+    },
+    {
+      "id": 1103,
+      "values": {
+        "game.appId": 1103,
+        "game.inLibrary": true,
+        "game.name": "Copper Moth",
+        "game.sortName": "Copper Moth",
+        "game.installed": true,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.owned": true,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.vr": "only",
+        "game.playtime": 45,
+        "game.playtimeTwoWeeks": 0,
+        "game.purchaseDate": 1737331200000,
+        "game.added": 1737331200000,
+        "game.sizeOnDisk": 512,
+        "game.achievementPercent": 0,
+        "game.achievementsUnlocked": 0,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 3,
+        "game.friendsTrend": 3,
+        "game.genres": ["Action", "RPG"],
+        "game.storeCategories": ["Multi-player", "Shared/Split Screen PvP"],
+        "game.storeCategoryIds": ["1", "24", "37"],
+        "game.playModes": ["any", "multi", "local", "local_versus"],
+        "game.franchise": "Meridian Tales",
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": ["friend-1", "friend-2", "friend-3"]
+      }
+    },
+    {
+      "id": 1104,
+      "values": {
+        "game.appId": 1104,
+        "game.inLibrary": true,
+        "game.name": "Dusk Harbor",
+        "game.sortName": "Dusk Harbor",
+        "game.installed": true,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": false,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "game",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.sizeOnDisk": 2048,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.displayStatus": 11,
+        "game.friendOwners": []
+      }
+    },
+    {
+      "id": 3100000101,
+      "values": {
+        "game.appId": 3100000101,
+        "game.inLibrary": true,
+        "game.name": "Glass Orbit",
+        "game.sortName": "Glass Orbit",
+        "game.installed": true,
+        "game.favorite": false,
+        "game.hidden": false,
+        "game.nonSteam": true,
+        "game.updatePending": false,
+        "game.cloudSaves": false,
+        "game.streamed": false,
+        "game.friendsPlayedRecently": false,
+        "game.kind": "shortcut",
+        "game.deckCompatibility": "unknown",
+        "game.steamosCompatibility": "unknown",
+        "game.machineCompatibility": "unknown",
+        "game.frameCompatibility": "unknown",
+        "game.deviceCompatibility": "unknown",
+        "game.playtime": 30,
+        "game.playtimeTwoWeeks": 0,
+        "game.sizeOnDisk": 9.5367431640625e-7,
+        "game.friendsPlayingNow": 0,
+        "game.friendsOwning": 0,
+        "game.friendsTrend": 0,
+        "game.launcher": "heroic",
+        "game.collections": [],
+        "game.statusGroups": ["installed_idle"],
+        "game.friendOwners": [],
+        "game.launcherTags": ["Puzzle"]
+      }
+    }
+  ],
+  "filters": [
+    {
+      "name": "installed",
+      "condition": {
+        "filter": "installed"
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1008, 1009, 1010, 1011, 1013, 1014, 1015, 1016, 1017, 1019,
+        1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005, 1101,
+        1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "installed-inverted",
+      "condition": {
+        "filter": "installed",
+        "negate": true
+      },
+      "ids": [1003, 1007, 1012, 1018, 3100000006, 1102]
+    },
+    {
+      "name": "favorites",
+      "condition": {
+        "filter": "favorites"
+      },
+      "ids": [1002, 1006]
+    },
+    {
+      "name": "nonSteam",
+      "condition": {
+        "filter": "nonSteam"
+      },
+      "ids": [3100000001, 3100000003, 3100000004, 3100000005, 3100000006, 3100000101]
+    },
+    {
+      "name": "hidden-exclude",
+      "condition": {
+        "filter": "hidden",
+        "options": {
+          "mode": "exclude"
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "hidden-only",
+      "condition": {
+        "filter": "hidden",
+        "options": {
+          "mode": "only"
+        }
+      },
+      "ids": [1008]
+    },
+    {
+      "name": "hidden-include",
+      "condition": {
+        "filter": "hidden",
+        "options": {
+          "mode": "include"
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "updatePending",
+      "condition": {
+        "filter": "updatePending"
+      },
+      "ids": [1005]
+    },
+    {
+      "name": "deck-verified",
+      "condition": {
+        "filter": "deckCompatibility",
+        "options": {
+          "levels": ["verified"]
+        }
+      },
+      "ids": [1001, 1003, 1005, 1008, 1010, 1015, 1016, 1018, 1019, 1020, 1022, 1024, 1025, 1101]
+    },
+    {
+      "name": "deck-playable-unsupported",
+      "condition": {
+        "filter": "deckCompatibility",
+        "options": {
+          "levels": ["playable", "unsupported"]
+        }
+      },
+      "ids": [1002, 1004, 1006, 1007, 1017, 1021, 1102]
+    },
+    {
+      "name": "deck-no-levels",
+      "condition": {
+        "filter": "deckCompatibility",
+        "options": {
+          "levels": []
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "device-verified",
+      "condition": {
+        "filter": "deviceCompatibility",
+        "options": {
+          "levels": ["verified"]
+        }
+      },
+      "ids": [1001, 1003, 1005, 1008, 1010, 1015, 1016, 1018, 1019, 1020, 1022, 1024, 1025, 1101]
+    },
+    {
+      "name": "steamos-verified",
+      "condition": {
+        "filter": "steamosCompatibility",
+        "options": {
+          "levels": ["verified"]
+        }
+      },
+      "ids": [1001, 1022]
+    },
+    {
+      "name": "machine-playable",
+      "condition": {
+        "filter": "machineCompatibility",
+        "options": {
+          "levels": ["playable"]
+        }
+      },
+      "ids": [1022]
+    },
+    {
+      "name": "frame-unsupported",
+      "condition": {
+        "filter": "frameCompatibility",
+        "options": {
+          "levels": ["unsupported"]
+        }
+      },
+      "ids": [1022]
+    },
+    {
+      "name": "played-7-days-default",
+      "condition": {
+        "filter": "playedWithinDays"
+      },
+      "ids": [1001, 1005, 1015, 1016, 1021, 1025, 3100000001, 3100000003, 1101]
+    },
+    {
+      "name": "played-30-days",
+      "condition": {
+        "filter": "playedWithinDays",
+        "options": {
+          "days": 30
+        }
+      },
+      "ids": [1001, 1005, 1015, 1016, 1019, 1021, 1022, 1025, 3100000001, 3100000003, 1101]
+    },
+    {
+      "name": "playtime-at-least-10h",
+      "condition": {
+        "filter": "playtimeRange",
+        "options": {
+          "minHours": 10
+        }
+      },
+      "ids": [1001, 1002, 1006, 1007, 1015, 1019, 1020, 3100000003, 1101]
+    },
+    {
+      "name": "playtime-at-most-1h",
+      "condition": {
+        "filter": "playtimeRange",
+        "options": {
+          "maxHours": 1
+        }
+      },
+      "ids": [
+        1003, 1005, 1009, 1010, 1011, 1012, 1013, 1014, 1017, 1018, 1023, 1024, 1025, 3100000004,
+        3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "playtime-1h-to-30h",
+      "condition": {
+        "filter": "playtimeRange",
+        "options": {
+          "minHours": 1,
+          "maxHours": 30
+        }
+      },
+      "ids": [1001, 1004, 1007, 1008, 1016, 1019, 1020, 1021, 1022, 3100000001, 3100000003, 1101]
+    },
+    {
+      "name": "recently-active-default",
+      "condition": {
+        "filter": "recentlyActive"
+      },
+      "ids": [1001, 1005, 1015, 1101]
+    },
+    {
+      "name": "recently-active-100min",
+      "condition": {
+        "filter": "recentlyActive",
+        "options": {
+          "minMinutes": 100
+        }
+      },
+      "ids": [1001, 1015, 1101]
+    },
+    {
+      "name": "neglected-default",
+      "condition": {
+        "filter": "neglected"
+      },
+      "ids": [1002, 1004, 1006, 1007, 1008, 1010, 1017, 1020, 1023]
+    },
+    {
+      "name": "neglected-90-days",
+      "condition": {
+        "filter": "neglected",
+        "options": {
+          "days": 90
+        }
+      },
+      "ids": [1004, 1006, 1007, 1010, 1017, 1020, 1023]
+    },
+    {
+      "name": "name-includes-aurora",
+      "condition": {
+        "filter": "nameIncludes",
+        "options": {
+          "text": "aurora"
+        }
+      },
+      "ids": [1001, 3100000005]
+    },
+    {
+      "name": "name-includes-empty",
+      "condition": {
+        "filter": "nameIncludes",
+        "options": {
+          "text": ""
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "name-regex-a-to-f",
+      "condition": {
+        "filter": "nameRegex",
+        "options": {
+          "pattern": "^[A-F]"
+        }
+      },
+      "ids": [1001, 1002, 1003, 1004, 1005, 1006, 3100000004, 3100000005, 1101, 1102, 1103, 1104]
+    },
+    {
+      "name": "name-regex-invalid",
+      "condition": {
+        "filter": "nameRegex",
+        "options": {
+          "pattern": "("
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "name-regex-racer",
+      "condition": {
+        "filter": "nameRegex",
+        "options": {
+          "pattern": "racer\\s64"
+        }
+      },
+      "ids": [3100000001]
+    },
+    {
+      "name": "friends",
+      "condition": {
+        "filter": "friends"
+      },
+      "ids": [1101, 1102, 1103]
+    },
+    {
+      "name": "friendsPlayingNow",
+      "condition": {
+        "filter": "friendsPlayingNow"
+      },
+      "ids": [1001, 1015]
+    },
+    {
+      "name": "friends-played-recently",
+      "condition": {
+        "filter": "friendsPlayedRecently",
+        "options": {
+          "days": 14
+        }
+      },
+      "ids": [1002, 1015]
+    },
+    {
+      "name": "friends-played-recently-0-days",
+      "condition": {
+        "filter": "friendsPlayedRecently",
+        "options": {
+          "days": 0
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "storeTag",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["Roguelike"]
+        }
+      },
+      "ids": [1001, 1015]
+    },
+    {
+      "name": "storeTag-marks",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["shoot em up", "ACAO"]
+        }
+      },
+      "ids": [1001, 1005, 1015, 1021]
+    },
+    {
+      "name": "storeTag-all-ids",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["1716", "19"],
+          "mode": "all"
+        }
+      },
+      "ids": [1015]
+    },
+    {
+      "name": "storeTag-hyphen",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["rogue-like"]
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "achievements",
+      "condition": {
+        "filter": "achievements"
+      },
+      "ids": [1101, 1102]
+    },
+    {
+      "name": "collection-couch",
+      "condition": {
+        "filter": "collection",
+        "options": {
+          "collectionId": "uc-couch"
+        }
+      },
+      "ids": [1004, 1015, 1021, 3100000001]
+    },
+    {
+      "name": "collection-empty-id",
+      "condition": {
+        "filter": "collection",
+        "options": {
+          "collectionId": ""
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "collection-unknown",
+      "condition": {
+        "filter": "collection",
+        "options": {
+          "collectionId": "uc-missing"
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "developer-iron-pine",
+      "condition": {
+        "filter": "developer",
+        "options": {
+          "developers": ["Iron Pine"]
+        }
+      },
+      "ids": [1002, 1005, 1018]
+    },
+    {
+      "name": "developer-none-selected",
+      "condition": {
+        "filter": "developer",
+        "options": {
+          "developers": []
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "publisher-lumen-lowercase",
+      "condition": {
+        "filter": "publisher",
+        "options": {
+          "publishers": ["lumen house"]
+        }
+      },
+      "ids": [1001, 1002, 1006, 1018]
+    },
+    {
+      "name": "app-id-list",
+      "condition": {
+        "filter": "appIdList",
+        "options": {
+          "appIds": [1001, 1015, 9]
+        }
+      },
+      "ids": [1001, 1015]
+    },
+    {
+      "name": "app-id-list-empty",
+      "condition": {
+        "filter": "appIdList",
+        "options": {
+          "appIds": []
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "cloudAvailable",
+      "condition": {
+        "filter": "cloudAvailable"
+      },
+      "ids": [1001, 1005, 1006]
+    },
+    {
+      "name": "controller-partial-or-full",
+      "condition": {
+        "filter": "controllerSupport"
+      },
+      "ids": [1001, 1002, 1015, 1101]
+    },
+    {
+      "name": "controller-full",
+      "condition": {
+        "filter": "controllerSupport",
+        "options": {
+          "min": 2
+        }
+      },
+      "ids": [1001, 1015, 1101]
+    },
+    {
+      "name": "systemCompatibility",
+      "condition": {
+        "filter": "systemCompatibility"
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "remote-only-default",
+      "condition": {
+        "filter": "remotePlayLocation"
+      },
+      "ids": [1007]
+    },
+    {
+      "name": "remote-local",
+      "condition": {
+        "filter": "remotePlayLocation",
+        "options": {
+          "mode": "local"
+        }
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1008, 1009, 1010, 1011, 1013, 1014, 1015, 1016, 1017, 1019,
+        1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005, 1101,
+        1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "remote-both",
+      "condition": {
+        "filter": "remotePlayLocation",
+        "options": {
+          "mode": "both"
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "library-internal-default",
+      "condition": {
+        "filter": "libraryLocation"
+      },
+      "ids": [
+        1001, 1005, 1006, 1008, 1009, 1010, 1011, 1013, 1014, 1015, 1016, 1017, 1019, 1021, 1022,
+        1023, 1024, 1025
+      ]
+    },
+    {
+      "name": "library-sd-category",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "category": "sd"
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "library-external-category",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "category": "external"
+        }
+      },
+      "ids": [1002, 1004]
+    },
+    {
+      "name": "library-network-category",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "category": "network"
+        }
+      },
+      "ids": [1020]
+    },
+    {
+      "name": "library-ids",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "libraryIds": ["sd-1"]
+        }
+      },
+      "ids": [1002]
+    },
+    {
+      "name": "library-ids-empty",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "libraryIds": []
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "shortcut-game-default",
+      "condition": {
+        "filter": "shortcutType"
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1015, 1016, 1017, 1018, 1019, 1020,
+        1021, 1022, 1023, 1024, 1025, 1101, 1102, 1103, 1104
+      ]
+    },
+    {
+      "name": "shortcut-link",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": ["link"]
+        }
+      },
+      "ids": [3100000001, 3100000003, 3100000004, 3100000005, 3100000006, 3100000101]
+    },
+    {
+      "name": "shortcut-tool-demo-music",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": ["tool", "demo", "music"]
+        }
+      },
+      "ids": [1010, 1011, 1013]
+    },
+    {
+      "name": "shortcut-dlc-video-software",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": ["dlc", "video", "software"]
+        }
+      },
+      "ids": [1012, 1014]
+    },
+    {
+      "name": "status-queued",
+      "condition": {
+        "filter": "appStatus",
+        "options": {
+          "groups": ["queued"]
+        }
+      },
+      "ids": [1005]
+    },
+    {
+      "name": "status-not-installed",
+      "condition": {
+        "filter": "appStatus",
+        "options": {
+          "groups": ["not_installed"]
+        }
+      },
+      "ids": [1003, 1007, 1018, 3100000006, 1102]
+    },
+    {
+      "name": "status-installed-idle",
+      "condition": {
+        "filter": "appStatus",
+        "options": {
+          "groups": ["installed_idle"]
+        }
+      },
+      "ids": [
+        1001, 1002, 1004, 1006, 1008, 1009, 1010, 1015, 1016, 1017, 1019, 1020, 1021, 1022, 1023,
+        1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005, 1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "discount-at-least-30",
+      "condition": {
+        "filter": "discount",
+        "options": {
+          "minDiscount": 30
+        }
+      },
+      "ids": [1003, 1101]
+    },
+    {
+      "name": "price-10-to-20",
+      "condition": {
+        "filter": "priceRange",
+        "options": {
+          "minPrice": 10,
+          "maxPrice": 20
+        }
+      },
+      "ids": [1018, 1102]
+    },
+    {
+      "name": "price-at-most-5",
+      "condition": {
+        "filter": "priceRange",
+        "options": {
+          "maxPrice": 5
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "familySharing",
+      "condition": {
+        "filter": "familySharing"
+      },
+      "ids": [1102]
+    },
+    {
+      "name": "vrSupport",
+      "condition": {
+        "filter": "vrSupport"
+      },
+      "ids": [1102, 1103]
+    },
+    {
+      "name": "demo",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": ["demo"]
+        }
+      },
+      "ids": [1010]
+    },
+    {
+      "name": "comingSoon",
+      "condition": {
+        "filter": "comingSoon"
+      },
+      "ids": [1016]
+    },
+    {
+      "name": "neverCompleted",
+      "condition": {
+        "filter": "neverCompleted"
+      },
+      "ids": [1102, 1103]
+    },
+    {
+      "name": "compatDataQuality",
+      "condition": {
+        "filter": "deckCompatibility",
+        "options": {
+          "levels": ["verified", "playable", "unsupported"]
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1010, 1015, 1016, 1017, 1018, 1019, 1020,
+        1021, 1022, 1024, 1025, 1101, 1102
+      ]
+    },
+    {
+      "name": "review-metacritic-85",
+      "condition": {
+        "filter": "reviewScore",
+        "options": {
+          "value": 85,
+          "op": ">=",
+          "source": "metacritic"
+        }
+      },
+      "ids": [1001, 1003, 1015, 1019, 1101]
+    },
+    {
+      "name": "review-steam-90",
+      "condition": {
+        "filter": "reviewScore",
+        "options": {
+          "value": 90,
+          "op": ">=",
+          "source": "steam"
+        }
+      },
+      "ids": [1001, 1003, 1015, 1019, 1101]
+    },
+    {
+      "name": "review-metacritic-at-most-70",
+      "condition": {
+        "filter": "reviewScore",
+        "options": {
+          "value": 70,
+          "op": "<="
+        }
+      },
+      "ids": [1004, 1017, 1023]
+    },
+    {
+      "name": "released-after-2025",
+      "condition": {
+        "filter": "releaseDate",
+        "options": {
+          "op": "after",
+          "ts": 1735689600
+        }
+      },
+      "ids": [1003, 1010, 1016, 1018, 1021, 1025, 1101]
+    },
+    {
+      "name": "released-before-2016",
+      "condition": {
+        "filter": "releaseDate",
+        "options": {
+          "op": "before",
+          "ts": 1451606400
+        }
+      },
+      "ids": [1004, 1017, 1023]
+    },
+    {
+      "name": "genres",
+      "condition": {
+        "filter": "genres",
+        "options": {
+          "genres": ["RPG"]
+        }
+      },
+      "ids": [1101, 1103]
+    },
+    {
+      "name": "categories",
+      "condition": {
+        "filter": "categories",
+        "options": {
+          "categories": ["Online Co-op"]
+        }
+      },
+      "ids": [1101]
+    },
+    {
+      "name": "franchise",
+      "condition": {
+        "filter": "franchise",
+        "options": {
+          "franchise": "Aurora"
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "multiplayer-coop",
+      "condition": {
+        "filter": "multiplayerType",
+        "options": {
+          "kind": "coop"
+        }
+      },
+      "ids": [1101]
+    },
+    {
+      "name": "played-once-default",
+      "condition": {
+        "filter": "playedOnce"
+      },
+      "ids": [1005, 1010, 1017, 1023, 1025, 3100000004, 3100000005, 1103, 3100000101]
+    },
+    {
+      "name": "played-once-100",
+      "condition": {
+        "filter": "playedOnce",
+        "options": {
+          "maxMinutes": 100
+        }
+      },
+      "ids": [1004, 1005, 1010, 1017, 1023, 1025, 3100000004, 3100000005, 1103, 3100000101]
+    },
+    {
+      "name": "achievementPercentRange",
+      "condition": {
+        "filter": "achievementPercentRange",
+        "options": {
+          "min": 50,
+          "max": 100
+        }
+      },
+      "ids": [1101, 1102]
+    },
+    {
+      "name": "size-at-least-10000mb",
+      "condition": {
+        "filter": "installedSizeRange",
+        "options": {
+          "minMB": 10000
+        }
+      },
+      "ids": [1001, 1002, 1006, 1009, 1015]
+    },
+    {
+      "name": "parser-n64",
+      "condition": {
+        "filter": "parserCategories",
+        "options": {
+          "tags": ["Nintendo 64"]
+        }
+      },
+      "ids": [3100000001]
+    },
+    {
+      "name": "store-category-any",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": [2, 9]
+        }
+      },
+      "ids": [1101, 1102]
+    },
+    {
+      "name": "store-category-none",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": []
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "purchased-after-2026",
+      "condition": {
+        "filter": "purchaseDate",
+        "options": {
+          "op": "after",
+          "ts": 1767225600
+        }
+      },
+      "ids": [1003, 1025, 1101]
+    },
+    {
+      "name": "purchased-before-2026",
+      "condition": {
+        "filter": "purchaseDate",
+        "options": {
+          "op": "before",
+          "ts": 1767225600
+        }
+      },
+      "ids": [1001, 1018, 1103]
+    },
+    {
+      "name": "purchase-unknown",
+      "condition": {
+        "filter": "purchaseDate",
+        "options": {
+          "op": "unknown"
+        }
+      },
+      "ids": [
+        1002, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017,
+        1019, 1020, 1021, 1022, 1023, 1024, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "release-unknown",
+      "condition": {
+        "filter": "releaseDate",
+        "options": {
+          "op": "unknown"
+        }
+      },
+      "ids": [
+        1011, 1012, 1013, 1014, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006, 1102,
+        1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "release-no-ts",
+      "condition": {
+        "filter": "releaseDate",
+        "options": {
+          "op": "after"
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "achievements-2-to-5",
+      "condition": {
+        "filter": "achievements",
+        "options": {
+          "min": 2,
+          "max": 5
+        }
+      },
+      "ids": [1102]
+    },
+    {
+      "name": "achievements-negative-max",
+      "condition": {
+        "filter": "achievementPercentRange",
+        "options": {
+          "min": -5
+        }
+      },
+      "ids": [1101, 1102, 1103]
+    },
+    {
+      "name": "shortcut-kind-single",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": "tool"
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1015, 1016, 1017, 1018, 1019, 1020,
+        1021, 1022, 1023, 1024, 1025, 1101, 1102, 1103, 1104
+      ]
+    },
+    {
+      "name": "played-within-negative",
+      "condition": {
+        "filter": "playedWithinDays",
+        "options": {
+          "days": -3
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "isNew",
+      "condition": {
+        "filter": "isNew"
+      },
+      "ids": [1003, 1025, 1101, 1102]
+    },
+    {
+      "name": "friends owning",
+      "condition": {
+        "filter": "friends"
+      },
+      "ids": [1101, 1102, 1103]
+    },
+    {
+      "name": "friends owning, at least 3",
+      "condition": {
+        "filter": "friends",
+        "options": {
+          "min": 3
+        }
+      },
+      "ids": [1103]
+    },
+    {
+      "name": "friends owning, min 0",
+      "condition": {
+        "filter": "friends",
+        "options": {
+          "min": 0
+        }
+      },
+      "ids": [1101, 1102, 1103]
+    },
+    {
+      "name": "friends by account, two of them",
+      "condition": {
+        "filter": "friends",
+        "options": {
+          "friends": ["friend-1", "friend-3"],
+          "min": 2
+        }
+      },
+      "ids": [1103]
+    },
+    {
+      "name": "friends by account",
+      "condition": {
+        "filter": "friends",
+        "options": {
+          "friends": ["friend-2"]
+        }
+      },
+      "ids": [1101, 1102, 1103]
+    },
+    {
+      "name": "achievements",
+      "condition": {
+        "filter": "achievements"
+      },
+      "ids": [1101, 1102]
+    },
+    {
+      "name": "achievements 2 to 5",
+      "condition": {
+        "filter": "achievements",
+        "options": {
+          "min": 2,
+          "max": 5
+        }
+      },
+      "ids": [1102]
+    },
+    {
+      "name": "achievement percent 50 to 100",
+      "condition": {
+        "filter": "achievementPercentRange",
+        "options": {
+          "min": 50,
+          "max": 100
+        }
+      },
+      "ids": [1101, 1102]
+    },
+    {
+      "name": "neverCompleted",
+      "condition": {
+        "filter": "neverCompleted"
+      },
+      "ids": [1102, 1103]
+    },
+    {
+      "name": "familySharing",
+      "condition": {
+        "filter": "familySharing"
+      },
+      "ids": [1102]
+    },
+    {
+      "name": "vrSupport",
+      "condition": {
+        "filter": "vrSupport"
+      },
+      "ids": [1102, 1103]
+    },
+    {
+      "name": "vr only",
+      "condition": {
+        "filter": "vrSupport",
+        "options": {
+          "levels": ["only"]
+        }
+      },
+      "ids": [1103]
+    },
+    {
+      "name": "vr none",
+      "condition": {
+        "filter": "vrSupport",
+        "options": {
+          "levels": ["none"]
+        }
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "franchise meridian",
+      "condition": {
+        "filter": "franchise",
+        "options": {
+          "franchise": "meridian"
+        }
+      },
+      "ids": [1101, 1103]
+    },
+    {
+      "name": "multiplayer any",
+      "condition": {
+        "filter": "multiplayerType"
+      },
+      "ids": [1101, 1103]
+    },
+    {
+      "name": "multiplayer local versus",
+      "condition": {
+        "filter": "multiplayerType",
+        "options": {
+          "kind": "local_versus"
+        }
+      },
+      "ids": [1103]
+    },
+    {
+      "name": "store category 2",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": ["2"]
+        }
+      },
+      "ids": [1101, 1102]
+    },
+    {
+      "name": "store categories 24 and 37",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": ["24", "37"],
+          "mode": "all"
+        }
+      },
+      "ids": [1103]
+    },
+    {
+      "name": "store category 2 as a number",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": [2]
+        }
+      },
+      "ids": [1101, 1102]
+    },
+    {
+      "name": "store categories 24 and 37, one as a number",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": [24, "37"],
+          "mode": "all"
+        }
+      },
+      "ids": [1103]
+    },
+    {
+      "name": "genres action or puzzle",
+      "condition": {
+        "filter": "genres",
+        "options": {
+          "genres": ["action", "Puzzle"]
+        }
+      },
+      "ids": [1102, 1103]
+    },
+    {
+      "name": "installed, negated",
+      "condition": {
+        "filter": "installed",
+        "negate": true
+      },
+      "ids": [1003, 1007, 1012, 1018, 3100000006, 1102]
+    },
+    {
+      "name": "favorites, negated",
+      "condition": {
+        "filter": "favorites",
+        "negate": true
+      },
+      "ids": [
+        1001, 1003, 1004, 1005, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017,
+        1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "nonSteam, negated",
+      "condition": {
+        "filter": "nonSteam",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1101, 1102, 1103, 1104
+      ]
+    },
+    {
+      "name": "hidden-exclude, negated",
+      "condition": {
+        "filter": "hidden",
+        "options": {
+          "mode": "exclude"
+        },
+        "negate": true
+      },
+      "ids": [1008]
+    },
+    {
+      "name": "hidden-only, negated",
+      "condition": {
+        "filter": "hidden",
+        "options": {
+          "mode": "only"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "hidden-include, negated",
+      "condition": {
+        "filter": "hidden",
+        "options": {
+          "mode": "include"
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "updatePending, negated",
+      "condition": {
+        "filter": "updatePending",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "deck-verified, negated",
+      "condition": {
+        "filter": "deckCompatibility",
+        "options": {
+          "levels": ["verified"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1004, 1006, 1007, 1009, 1011, 1012, 1013, 1014, 1017, 1021, 1023, 3100000001,
+        3100000003, 3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "deck-playable-unsupported, negated",
+      "condition": {
+        "filter": "deckCompatibility",
+        "options": {
+          "levels": ["playable", "unsupported"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1003, 1005, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1018, 1019, 1020,
+        1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006, 1101,
+        1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "deck-no-levels, negated",
+      "condition": {
+        "filter": "deckCompatibility",
+        "options": {
+          "levels": []
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "device-verified, negated",
+      "condition": {
+        "filter": "deviceCompatibility",
+        "options": {
+          "levels": ["verified"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1004, 1006, 1007, 1009, 1011, 1012, 1013, 1014, 1017, 1021, 1023, 3100000001,
+        3100000003, 3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "steamos-verified, negated",
+      "condition": {
+        "filter": "steamosCompatibility",
+        "options": {
+          "levels": ["verified"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "machine-playable, negated",
+      "condition": {
+        "filter": "machineCompatibility",
+        "options": {
+          "levels": ["playable"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "frame-unsupported, negated",
+      "condition": {
+        "filter": "frameCompatibility",
+        "options": {
+          "levels": ["unsupported"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "played-7-days-default, negated",
+      "condition": {
+        "filter": "playedWithinDays",
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1017, 1018, 1019,
+        1020, 1022, 1023, 1024, 3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "played-30-days, negated",
+      "condition": {
+        "filter": "playedWithinDays",
+        "options": {
+          "days": 30
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1017, 1018, 1020,
+        1023, 1024, 3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "playtime-at-least-10h, negated",
+      "condition": {
+        "filter": "playtimeRange",
+        "options": {
+          "minHours": 10
+        },
+        "negate": true
+      },
+      "ids": [
+        1003, 1004, 1005, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017, 1018, 1021, 1022,
+        1023, 1024, 1025, 3100000001, 3100000004, 3100000005, 3100000006, 1102, 1103, 1104,
+        3100000101
+      ]
+    },
+    {
+      "name": "playtime-at-most-1h, negated",
+      "condition": {
+        "filter": "playtimeRange",
+        "options": {
+          "maxHours": 1
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1004, 1006, 1007, 1008, 1015, 1016, 1019, 1020, 1021, 1022, 3100000001,
+        3100000003, 1101
+      ]
+    },
+    {
+      "name": "playtime-1h-to-30h, negated",
+      "condition": {
+        "filter": "playtimeRange",
+        "options": {
+          "minHours": 1,
+          "maxHours": 30
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1005, 1006, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1017, 1018, 1023, 1024,
+        1025, 3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "recently-active-default, negated",
+      "condition": {
+        "filter": "recentlyActive",
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017, 1018,
+        1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "recently-active-100min, negated",
+      "condition": {
+        "filter": "recentlyActive",
+        "options": {
+          "minMinutes": 100
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017,
+        1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "neglected-default, negated",
+      "condition": {
+        "filter": "neglected",
+        "negate": true
+      },
+      "ids": [
+        1001, 1003, 1005, 1009, 1011, 1012, 1013, 1014, 1015, 1016, 1018, 1019, 1021, 1022, 1024,
+        1025, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104,
+        3100000101
+      ]
+    },
+    {
+      "name": "neglected-90-days, negated",
+      "condition": {
+        "filter": "neglected",
+        "options": {
+          "days": 90
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1005, 1008, 1009, 1011, 1012, 1013, 1014, 1015, 1016, 1018, 1019, 1021,
+        1022, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006, 1101, 1102,
+        1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "name-includes-aurora, negated",
+      "condition": {
+        "filter": "nameIncludes",
+        "options": {
+          "text": "aurora"
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "name-includes-empty, negated",
+      "condition": {
+        "filter": "nameIncludes",
+        "options": {
+          "text": ""
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "name-regex-a-to-f, negated",
+      "condition": {
+        "filter": "nameRegex",
+        "options": {
+          "pattern": "^[A-F]"
+        },
+        "negate": true
+      },
+      "ids": [
+        1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021,
+        1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000006, 3100000101
+      ]
+    },
+    {
+      "name": "name-regex-invalid, negated",
+      "condition": {
+        "filter": "nameRegex",
+        "options": {
+          "pattern": "("
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "name-regex-racer, negated",
+      "condition": {
+        "filter": "nameRegex",
+        "options": {
+          "pattern": "racer\\s64"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friends, negated",
+      "condition": {
+        "filter": "friends",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friendsPlayingNow, negated",
+      "condition": {
+        "filter": "friendsPlayingNow",
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017,
+        1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friends-played-recently, negated",
+      "condition": {
+        "filter": "friendsPlayedRecently",
+        "options": {
+          "days": 14
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017,
+        1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friends-played-recently-0-days, negated",
+      "condition": {
+        "filter": "friendsPlayedRecently",
+        "options": {
+          "days": 0
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "storeTag, negated",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["Roguelike"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017,
+        1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "storeTag-marks, negated",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["shoot em up", "ACAO"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017, 1018,
+        1019, 1020, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "storeTag-all-ids, negated",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["1716", "19"],
+          "mode": "all"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "storeTag-hyphen, negated",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["rogue-like"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "achievements, negated",
+      "condition": {
+        "filter": "achievements",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "collection-couch, negated",
+      "condition": {
+        "filter": "collection",
+        "options": {
+          "collectionId": "uc-couch"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017,
+        1018, 1019, 1020, 1022, 1023, 1024, 1025, 3100000003, 3100000004, 3100000005, 3100000006,
+        1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "collection-empty-id, negated",
+      "condition": {
+        "filter": "collection",
+        "options": {
+          "collectionId": ""
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "collection-unknown, negated",
+      "condition": {
+        "filter": "collection",
+        "options": {
+          "collectionId": "uc-missing"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "developer-iron-pine, negated",
+      "condition": {
+        "filter": "developer",
+        "options": {
+          "developers": ["Iron Pine"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1003, 1004, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017,
+        1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "developer-none-selected, negated",
+      "condition": {
+        "filter": "developer",
+        "options": {
+          "developers": []
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "publisher-lumen-lowercase, negated",
+      "condition": {
+        "filter": "publisher",
+        "options": {
+          "publishers": ["lumen house"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1003, 1004, 1005, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1019,
+        1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "app-id-list, negated",
+      "condition": {
+        "filter": "appIdList",
+        "options": {
+          "appIds": [1001, 1015, 9]
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017,
+        1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "app-id-list-empty, negated",
+      "condition": {
+        "filter": "appIdList",
+        "options": {
+          "appIds": []
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "cloudAvailable, negated",
+      "condition": {
+        "filter": "cloudAvailable",
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018,
+        1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "controller-partial-or-full, negated",
+      "condition": {
+        "filter": "controllerSupport",
+        "negate": true
+      },
+      "ids": [
+        1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017, 1018,
+        1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "controller-full, negated",
+      "condition": {
+        "filter": "controllerSupport",
+        "options": {
+          "min": 2
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017,
+        1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "systemCompatibility, negated",
+      "condition": {
+        "filter": "systemCompatibility",
+        "negate": true
+      },
+      "ids": [1024]
+    },
+    {
+      "name": "remote-only-default, negated",
+      "condition": {
+        "filter": "remotePlayLocation",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "remote-local, negated",
+      "condition": {
+        "filter": "remotePlayLocation",
+        "options": {
+          "mode": "local"
+        },
+        "negate": true
+      },
+      "ids": [1003, 1007, 1012, 1018, 3100000006, 1102]
+    },
+    {
+      "name": "remote-both, negated",
+      "condition": {
+        "filter": "remotePlayLocation",
+        "options": {
+          "mode": "both"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "library-internal-default, negated",
+      "condition": {
+        "filter": "libraryLocation",
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1007, 1012, 1018, 1020, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "library-sd-category, negated",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "category": "sd"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "library-external-category, negated",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "category": "external"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1003, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017,
+        1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "library-network-category, negated",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "category": "network"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "library-ids, negated",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "libraryIds": ["sd-1"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "library-ids-empty, negated",
+      "condition": {
+        "filter": "libraryLocation",
+        "options": {
+          "libraryIds": []
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "shortcut-game-default, negated",
+      "condition": {
+        "filter": "shortcutType",
+        "negate": true
+      },
+      "ids": [
+        1010, 1011, 1012, 1013, 1014, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006,
+        3100000101
+      ]
+    },
+    {
+      "name": "shortcut-link, negated",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": ["link"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1101, 1102, 1103, 1104
+      ]
+    },
+    {
+      "name": "shortcut-tool-demo-music, negated",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": ["tool", "demo", "music"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1012, 1014, 1015, 1016, 1017, 1018,
+        1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "shortcut-dlc-video-software, negated",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": ["dlc", "video", "software"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1013, 1015, 1016, 1017,
+        1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "status-queued, negated",
+      "condition": {
+        "filter": "appStatus",
+        "options": {
+          "groups": ["queued"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "status-not-installed, negated",
+      "condition": {
+        "filter": "appStatus",
+        "options": {
+          "groups": ["not_installed"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017,
+        1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "status-installed-idle, negated",
+      "condition": {
+        "filter": "appStatus",
+        "options": {
+          "groups": ["installed_idle"]
+        },
+        "negate": true
+      },
+      "ids": [1003, 1005, 1007, 1011, 1012, 1013, 1014, 1018, 3100000006, 1102]
+    },
+    {
+      "name": "discount-at-least-30, negated",
+      "condition": {
+        "filter": "discount",
+        "options": {
+          "minDiscount": 30
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "price-10-to-20, negated",
+      "condition": {
+        "filter": "priceRange",
+        "options": {
+          "minPrice": 10,
+          "maxPrice": 20
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "price-at-most-5, negated",
+      "condition": {
+        "filter": "priceRange",
+        "options": {
+          "maxPrice": 5
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "familySharing, negated",
+      "condition": {
+        "filter": "familySharing",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "vrSupport, negated",
+      "condition": {
+        "filter": "vrSupport",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "demo, negated",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": ["demo"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "comingSoon, negated",
+      "condition": {
+        "filter": "comingSoon",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "neverCompleted, negated",
+      "condition": {
+        "filter": "neverCompleted",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "compatDataQuality, negated",
+      "condition": {
+        "filter": "deckCompatibility",
+        "options": {
+          "levels": ["verified", "playable", "unsupported"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1009, 1011, 1012, 1013, 1014, 1023, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "review-metacritic-85, negated",
+      "condition": {
+        "filter": "reviewScore",
+        "options": {
+          "value": 85,
+          "op": ">=",
+          "source": "metacritic"
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017, 1018,
+        1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "review-steam-90, negated",
+      "condition": {
+        "filter": "reviewScore",
+        "options": {
+          "value": 90,
+          "op": ">=",
+          "source": "steam"
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1016, 1017, 1018,
+        1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "review-metacritic-at-most-70, negated",
+      "condition": {
+        "filter": "reviewScore",
+        "options": {
+          "value": 70,
+          "op": "<="
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1018, 1019, 1020, 1021, 1022, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "released-after-2025, negated",
+      "condition": {
+        "filter": "releaseDate",
+        "options": {
+          "op": "after",
+          "ts": 1735689600
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1007, 1008, 1009, 1011, 1012, 1013, 1014, 1015, 1017, 1019,
+        1020, 1022, 1023, 1024, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006, 1102,
+        1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "released-before-2016, negated",
+      "condition": {
+        "filter": "releaseDate",
+        "options": {
+          "op": "before",
+          "ts": 1451606400
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1018, 1019, 1020, 1021, 1022, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005,
+        3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "genres, negated",
+      "condition": {
+        "filter": "genres",
+        "options": {
+          "genres": ["RPG"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "categories, negated",
+      "condition": {
+        "filter": "categories",
+        "options": {
+          "categories": ["Online Co-op"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "franchise, negated",
+      "condition": {
+        "filter": "franchise",
+        "options": {
+          "franchise": "Aurora"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "multiplayer-coop, negated",
+      "condition": {
+        "filter": "multiplayerType",
+        "options": {
+          "kind": "coop"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "played-once-default, negated",
+      "condition": {
+        "filter": "playedOnce",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1006, 1007, 1008, 1009, 1011, 1012, 1013, 1014, 1015, 1016, 1018,
+        1019, 1020, 1021, 1022, 1024, 3100000001, 3100000003, 3100000006, 1101, 1102, 1104
+      ]
+    },
+    {
+      "name": "played-once-100, negated",
+      "condition": {
+        "filter": "playedOnce",
+        "options": {
+          "maxMinutes": 100
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1006, 1007, 1008, 1009, 1011, 1012, 1013, 1014, 1015, 1016, 1018, 1019,
+        1020, 1021, 1022, 1024, 3100000001, 3100000003, 3100000006, 1101, 1102, 1104
+      ]
+    },
+    {
+      "name": "achievementPercentRange, negated",
+      "condition": {
+        "filter": "achievementPercentRange",
+        "options": {
+          "min": 50,
+          "max": 100
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "size-at-least-10000mb, negated",
+      "condition": {
+        "filter": "installedSizeRange",
+        "options": {
+          "minMB": 10000
+        },
+        "negate": true
+      },
+      "ids": [
+        1003, 1004, 1005, 1007, 1008, 1010, 1011, 1012, 1013, 1014, 1016, 1017, 1018, 1019, 1020,
+        1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006,
+        1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "parser-n64, negated",
+      "condition": {
+        "filter": "parserCategories",
+        "options": {
+          "tags": ["Nintendo 64"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "store-category-any, negated",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": [2, 9]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "store-category-none, negated",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": []
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "purchased-after-2026, negated",
+      "condition": {
+        "filter": "purchaseDate",
+        "options": {
+          "op": "after",
+          "ts": 1767225600
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "purchased-before-2026, negated",
+      "condition": {
+        "filter": "purchaseDate",
+        "options": {
+          "op": "before",
+          "ts": 1767225600
+        },
+        "negate": true
+      },
+      "ids": [
+        1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "purchase-unknown, negated",
+      "condition": {
+        "filter": "purchaseDate",
+        "options": {
+          "op": "unknown"
+        },
+        "negate": true
+      },
+      "ids": [1001, 1003, 1018, 1025, 1101, 1103]
+    },
+    {
+      "name": "release-unknown, negated",
+      "condition": {
+        "filter": "releaseDate",
+        "options": {
+          "op": "unknown"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1015, 1016, 1017, 1018, 1019,
+        1020, 1021, 1022, 1023, 1024, 1025, 1101
+      ]
+    },
+    {
+      "name": "release-no-ts, negated",
+      "condition": {
+        "filter": "releaseDate",
+        "options": {
+          "op": "after"
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "achievements-2-to-5, negated",
+      "condition": {
+        "filter": "achievements",
+        "options": {
+          "min": 2,
+          "max": 5
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "achievements-negative-max, negated",
+      "condition": {
+        "filter": "achievementPercentRange",
+        "options": {
+          "min": -5
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "shortcut-kind-single, negated",
+      "condition": {
+        "filter": "shortcutType",
+        "options": {
+          "kinds": "tool"
+        },
+        "negate": true
+      },
+      "ids": [
+        1010, 1011, 1012, 1013, 1014, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006,
+        3100000101
+      ]
+    },
+    {
+      "name": "played-within-negative, negated",
+      "condition": {
+        "filter": "playedWithinDays",
+        "options": {
+          "days": -3
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "isNew, negated",
+      "condition": {
+        "filter": "isNew",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friends owning, negated",
+      "condition": {
+        "filter": "friends",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friends owning, at least 3, negated",
+      "condition": {
+        "filter": "friends",
+        "options": {
+          "min": 3
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friends owning, min 0, negated",
+      "condition": {
+        "filter": "friends",
+        "options": {
+          "min": 0
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friends by account, two of them, negated",
+      "condition": {
+        "filter": "friends",
+        "options": {
+          "friends": ["friend-1", "friend-3"],
+          "min": 2
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friends by account, negated",
+      "condition": {
+        "filter": "friends",
+        "options": {
+          "friends": ["friend-2"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "achievements, negated",
+      "condition": {
+        "filter": "achievements",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "achievements 2 to 5, negated",
+      "condition": {
+        "filter": "achievements",
+        "options": {
+          "min": 2,
+          "max": 5
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "achievement percent 50 to 100, negated",
+      "condition": {
+        "filter": "achievementPercentRange",
+        "options": {
+          "min": 50,
+          "max": 100
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "neverCompleted, negated",
+      "condition": {
+        "filter": "neverCompleted",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "familySharing, negated",
+      "condition": {
+        "filter": "familySharing",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "vrSupport, negated",
+      "condition": {
+        "filter": "vrSupport",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "vr only, negated",
+      "condition": {
+        "filter": "vrSupport",
+        "options": {
+          "levels": ["only"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "vr none, negated",
+      "condition": {
+        "filter": "vrSupport",
+        "options": {
+          "levels": ["none"]
+        },
+        "negate": true
+      },
+      "ids": [1102, 1103]
+    },
+    {
+      "name": "franchise meridian, negated",
+      "condition": {
+        "filter": "franchise",
+        "options": {
+          "franchise": "meridian"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "multiplayer any, negated",
+      "condition": {
+        "filter": "multiplayerType",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "multiplayer local versus, negated",
+      "condition": {
+        "filter": "multiplayerType",
+        "options": {
+          "kind": "local_versus"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "store category 2, negated",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": ["2"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "store categories 24 and 37, negated",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": ["24", "37"],
+          "mode": "all"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "store category 2 as a number, negated",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": [2]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "store categories 24 and 37, one as a number, negated",
+      "condition": {
+        "filter": "storeCategory",
+        "options": {
+          "ids": [24, "37"],
+          "mode": "all"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "genres action or puzzle, negated",
+      "condition": {
+        "filter": "genres",
+        "options": {
+          "genres": ["action", "Puzzle"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1104, 3100000101
+      ]
+    }
+  ],
+  "sorts": [
+    {
+      "name": "alphabetical",
+      "sort": {
+        "keys": "alphabetical"
+      },
+      "ids": [
+        1101, 1001, 3100000005, 1002, 1102, 1003, 3100000004, 1103, 1004, 1104, 1005, 1006, 1007,
+        3100000101, 1008, 1009, 1010, 1011, 3100000006, 1012, 1013, 1014, 1015, 1016, 3100000003,
+        1017, 3100000001, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025
+      ]
+    },
+    {
+      "name": "alphabetical-reversed",
+      "sort": {
+        "keys": "alphabetical",
+        "reverse": true
+      },
+      "ids": [
+        1025, 1024, 1023, 1022, 1021, 1020, 1019, 1018, 3100000001, 1017, 3100000003, 1016, 1015,
+        1014, 1013, 1012, 3100000006, 1011, 1010, 1009, 1008, 3100000101, 1007, 1006, 1005, 1104,
+        1004, 1103, 3100000004, 1003, 1102, 1002, 3100000005, 1001, 1101
+      ]
+    },
+    {
+      "name": "recent",
+      "sort": {
+        "keys": "recent"
+      },
+      "ids": [
+        1015, 1001, 1101, 1025, 1021, 1016, 3100000001, 1005, 3100000003, 1019, 1022, 1002, 1008,
+        1010, 1006, 1020, 1023, 1007, 1004, 1017, 1003, 1009, 1011, 1012, 1013, 1014, 1018, 1024,
+        3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "recent-reversed",
+      "sort": {
+        "keys": "recent",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1103, 1102, 3100000006, 3100000005, 3100000004, 1024, 1018, 1014, 1013,
+        1012, 1011, 1009, 1003, 1017, 1004, 1007, 1023, 1020, 1006, 1010, 1008, 1002, 1022, 1019,
+        3100000003, 1005, 3100000001, 1016, 1021, 1025, 1101, 1001, 1015
+      ]
+    },
+    {
+      "name": "playtime",
+      "sort": {
+        "keys": "playtime"
+      },
+      "ids": [
+        1015, 1002, 1006, 1019, 1101, 1001, 1020, 1007, 3100000003, 1022, 1008, 3100000001, 1021,
+        1016, 1004, 1017, 1005, 1103, 1023, 3100000101, 1010, 3100000005, 1025, 3100000004, 1003,
+        1009, 1011, 1012, 1013, 1014, 1018, 1024, 3100000006, 1102, 1104
+      ]
+    },
+    {
+      "name": "playtime-reversed",
+      "sort": {
+        "keys": "playtime",
+        "reverse": true
+      },
+      "ids": [
+        1104, 1102, 3100000006, 1024, 1018, 1014, 1013, 1012, 1011, 1009, 1003, 3100000004, 1025,
+        3100000005, 1010, 3100000101, 1023, 1103, 1005, 1017, 1004, 1016, 1021, 3100000001, 1008,
+        1022, 3100000003, 1007, 1020, 1001, 1101, 1019, 1006, 1002, 1015
+      ]
+    },
+    {
+      "name": "release_date",
+      "sort": {
+        "keys": "release_date"
+      },
+      "ids": [
+        1016, 1025, 1003, 1010, 1101, 1021, 1018, 1001, 1019, 1005, 1022, 1007, 1024, 1006, 1008,
+        1002, 1009, 1015, 1020, 1004, 1023, 1017, 1011, 1012, 1013, 1014, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "release_date-reversed",
+      "sort": {
+        "keys": "release_date",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1103, 1102, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001,
+        1014, 1013, 1012, 1011, 1017, 1023, 1004, 1020, 1015, 1009, 1002, 1008, 1006, 1024, 1007,
+        1022, 1005, 1019, 1001, 1018, 1021, 1101, 1010, 1003, 1025, 1016
+      ]
+    },
+    {
+      "name": "size_on_disk",
+      "sort": {
+        "keys": "size_on_disk"
+      },
+      "ids": [
+        1015, 1002, 1006, 1009, 1001, 1019, 1024, 1101, 1005, 1020, 1022, 1008, 1016, 1021, 1025,
+        1104, 1004, 1023, 1010, 1017, 1013, 1103, 1011, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000101, 1003, 1007, 1012, 1014, 1018, 3100000006, 1102
+      ]
+    },
+    {
+      "name": "size_on_disk-reversed",
+      "sort": {
+        "keys": "size_on_disk",
+        "reverse": true
+      },
+      "ids": [
+        1102, 3100000006, 1018, 1014, 1012, 1007, 1003, 3100000101, 3100000005, 3100000004,
+        3100000003, 3100000001, 1011, 1103, 1013, 1017, 1010, 1023, 1004, 1104, 1025, 1021, 1016,
+        1008, 1022, 1020, 1005, 1101, 1024, 1019, 1001, 1009, 1006, 1002, 1015
+      ]
+    },
+    {
+      "name": "metacritic",
+      "sort": {
+        "keys": "metacritic"
+      },
+      "ids": [
+        1015, 1003, 1019, 1101, 1001, 1006, 1002, 1017, 1004, 1023, 1005, 1007, 1008, 1009, 1010,
+        1011, 1012, 1013, 1014, 1016, 1018, 1020, 1021, 1022, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "metacritic-reversed",
+      "sort": {
+        "keys": "metacritic",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1103, 1102, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001,
+        1025, 1024, 1022, 1021, 1020, 1018, 1016, 1014, 1013, 1012, 1011, 1010, 1009, 1008, 1007,
+        1005, 1023, 1004, 1017, 1002, 1006, 1001, 1101, 1019, 1003, 1015
+      ]
+    },
+    {
+      "name": "review_score",
+      "sort": {
+        "keys": "review_score"
+      },
+      "ids": [
+        1015, 1003, 1101, 1001, 1019, 1006, 1002, 1004, 1023, 1005, 1007, 1008, 1009, 1010, 1011,
+        1012, 1013, 1014, 1016, 1017, 1018, 1020, 1021, 1022, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "review_score-reversed",
+      "sort": {
+        "keys": "review_score",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1103, 1102, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001,
+        1025, 1024, 1022, 1021, 1020, 1018, 1017, 1016, 1014, 1013, 1012, 1011, 1010, 1009, 1008,
+        1007, 1005, 1023, 1004, 1002, 1006, 1019, 1001, 1101, 1003, 1015
+      ]
+    },
+    {
+      "name": "added",
+      "sort": {
+        "keys": "added"
+      },
+      "ids": [
+        1025, 1102, 1101, 1003, 1005, 1018, 1001, 1103, 1009, 3100000101, 3100000006, 3100000005,
+        3100000004, 3100000003, 3100000001, 1104, 1024, 1023, 1022, 1021, 1020, 1019, 1017, 1016,
+        1015, 1014, 1013, 1012, 1011, 1010, 1008, 1007, 1006, 1004, 1002
+      ]
+    },
+    {
+      "name": "added-reversed",
+      "sort": {
+        "keys": "added",
+        "reverse": true
+      },
+      "ids": [
+        1002, 1004, 1006, 1007, 1008, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1019, 1020,
+        1021, 1022, 1023, 1024, 1104, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006,
+        3100000101, 1009, 1103, 1001, 1018, 1005, 1003, 1101, 1102, 1025
+      ]
+    },
+    {
+      "name": "app_status",
+      "sort": {
+        "keys": "app_status"
+      },
+      "ids": [
+        1011, 1012, 1013, 1014, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006,
+        3100000101, 1003, 1007, 1018, 1102, 1001, 1002, 1004, 1006, 1008, 1009, 1010, 1015, 1016,
+        1017, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1101, 1103, 1104, 1005
+      ]
+    },
+    {
+      "name": "app_status-reversed",
+      "sort": {
+        "keys": "app_status",
+        "reverse": true
+      },
+      "ids": [
+        1005, 1104, 1103, 1101, 1025, 1024, 1023, 1022, 1021, 1020, 1019, 1017, 1016, 1015, 1010,
+        1009, 1008, 1006, 1004, 1002, 1001, 1102, 1018, 1007, 1003, 3100000101, 3100000006,
+        3100000005, 3100000004, 3100000003, 3100000001, 1014, 1013, 1012, 1011
+      ]
+    },
+    {
+      "name": "deck_compat",
+      "sort": {
+        "keys": "deck_compat"
+      },
+      "ids": [
+        1001, 1003, 1005, 1008, 1010, 1015, 1016, 1018, 1019, 1020, 1022, 1024, 1025, 1101, 1002,
+        1006, 1007, 1017, 1021, 1102, 1004, 1009, 1011, 1012, 1013, 1014, 1023, 3100000001,
+        3100000003, 3100000004, 3100000005, 3100000006, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "deck_compat-reversed",
+      "sort": {
+        "keys": "deck_compat",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1103, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001, 1023,
+        1014, 1013, 1012, 1011, 1009, 1004, 1102, 1021, 1017, 1007, 1006, 1002, 1101, 1025, 1024,
+        1022, 1020, 1019, 1018, 1016, 1015, 1010, 1008, 1005, 1003, 1001
+      ]
+    },
+    {
+      "name": "controller_support",
+      "sort": {
+        "keys": "controller_support"
+      },
+      "ids": [
+        1001, 1015, 1101, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013,
+        1014, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "controller_support-reversed",
+      "sort": {
+        "keys": "controller_support",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1103, 1102, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001,
+        1025, 1024, 1023, 1022, 1021, 1020, 1019, 1018, 1017, 1016, 1014, 1013, 1012, 1011, 1010,
+        1009, 1008, 1007, 1006, 1005, 1004, 1003, 1002, 1101, 1015, 1001
+      ]
+    },
+    {
+      "name": "price_low",
+      "sort": {
+        "keys": "price_low"
+      },
+      "ids": [
+        1102, 1018, 1003, 1101, 1001, 3100000005, 1002, 3100000004, 1103, 1004, 1104, 1005, 1006,
+        1007, 3100000101, 1008, 1009, 1010, 1011, 3100000006, 1012, 1013, 1014, 1015, 1016,
+        3100000003, 1017, 3100000001, 1019, 1020, 1021, 1022, 1023, 1024, 1025
+      ]
+    },
+    {
+      "name": "price_low-reversed",
+      "sort": {
+        "keys": "price_low",
+        "reverse": true
+      },
+      "ids": [
+        1025, 1024, 1023, 1022, 1021, 1020, 1019, 3100000001, 1017, 3100000003, 1016, 1015, 1014,
+        1013, 1012, 3100000006, 1011, 1010, 1009, 1008, 3100000101, 1007, 1006, 1005, 1104, 1004,
+        1103, 3100000004, 1002, 3100000005, 1001, 1101, 1003, 1018, 1102
+      ]
+    },
+    {
+      "name": "discount_high",
+      "sort": {
+        "keys": "discount_high"
+      },
+      "ids": [
+        1101, 1003, 1001, 3100000005, 1002, 1102, 3100000004, 1103, 1004, 1104, 1005, 1006, 1007,
+        3100000101, 1008, 1009, 1010, 1011, 3100000006, 1012, 1013, 1014, 1015, 1016, 3100000003,
+        1017, 3100000001, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025
+      ]
+    },
+    {
+      "name": "discount_high-reversed",
+      "sort": {
+        "keys": "discount_high",
+        "reverse": true
+      },
+      "ids": [
+        1025, 1024, 1023, 1022, 1021, 1020, 1019, 1018, 3100000001, 1017, 3100000003, 1016, 1015,
+        1014, 1013, 1012, 3100000006, 1011, 1010, 1009, 1008, 3100000101, 1007, 1006, 1005, 1104,
+        1004, 1103, 3100000004, 1102, 1002, 3100000005, 1001, 1003, 1101
+      ]
+    },
+    {
+      "name": "original_price_high",
+      "sort": {
+        "keys": "original_price_high"
+      },
+      "ids": [
+        1101, 1102, 1001, 3100000005, 1002, 1003, 3100000004, 1103, 1004, 1104, 1005, 1006, 1007,
+        3100000101, 1008, 1009, 1010, 1011, 3100000006, 1012, 1013, 1014, 1015, 1016, 3100000003,
+        1017, 3100000001, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025
+      ]
+    },
+    {
+      "name": "original_price_high-reversed",
+      "sort": {
+        "keys": "original_price_high",
+        "reverse": true
+      },
+      "ids": [
+        1025, 1024, 1023, 1022, 1021, 1020, 1019, 1018, 3100000001, 1017, 3100000003, 1016, 1015,
+        1014, 1013, 1012, 3100000006, 1011, 1010, 1009, 1008, 3100000101, 1007, 1006, 1005, 1104,
+        1004, 1103, 3100000004, 1003, 1002, 3100000005, 1001, 1102, 1101
+      ]
+    },
+    {
+      "name": "completion_percent",
+      "sort": {
+        "keys": "completion_percent"
+      },
+      "ids": [
+        1101, 1102, 1103, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012,
+        1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001,
+        3100000003, 3100000004, 3100000005, 3100000006, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "completion_percent-reversed",
+      "sort": {
+        "keys": "completion_percent",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001, 1025, 1024,
+        1023, 1022, 1021, 1020, 1019, 1018, 1017, 1016, 1015, 1014, 1013, 1012, 1011, 1010, 1009,
+        1008, 1007, 1006, 1005, 1004, 1003, 1002, 1001, 1103, 1102, 1101
+      ]
+    },
+    {
+      "name": "closest_to_completion",
+      "sort": {
+        "keys": "closest_to_completion"
+      },
+      "ids": [
+        1102, 1103, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013,
+        1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001,
+        3100000003, 3100000004, 3100000005, 3100000006, 1101, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "closest_to_completion-reversed",
+      "sort": {
+        "keys": "closest_to_completion",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1101, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001, 1025,
+        1024, 1023, 1022, 1021, 1020, 1019, 1018, 1017, 1016, 1015, 1014, 1013, 1012, 1011, 1010,
+        1009, 1008, 1007, 1006, 1005, 1004, 1003, 1002, 1001, 1103, 1102
+      ]
+    },
+    {
+      "name": "friends_playing_now",
+      "sort": {
+        "keys": "friends_playing_now"
+      },
+      "ids": [
+        1015, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "friends_playing_now-reversed",
+      "sort": {
+        "keys": "friends_playing_now",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1103, 1102, 1101, 3100000006, 3100000005, 3100000004, 3100000003,
+        3100000001, 1025, 1024, 1023, 1022, 1021, 1020, 1019, 1018, 1017, 1016, 1014, 1013, 1012,
+        1011, 1010, 1009, 1008, 1007, 1006, 1005, 1004, 1003, 1002, 1001, 1015
+      ]
+    },
+    {
+      "name": "most_friends_owning",
+      "sort": {
+        "keys": "most_friends_owning"
+      },
+      "ids": [
+        1103, 1101, 1102, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012,
+        1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001,
+        3100000003, 3100000004, 3100000005, 3100000006, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "most_friends_owning-reversed",
+      "sort": {
+        "keys": "most_friends_owning",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001, 1025, 1024,
+        1023, 1022, 1021, 1020, 1019, 1018, 1017, 1016, 1015, 1014, 1013, 1012, 1011, 1010, 1009,
+        1008, 1007, 1006, 1005, 1004, 1003, 1002, 1001, 1102, 1101, 1103
+      ]
+    },
+    {
+      "name": "trending_among_friends",
+      "sort": {
+        "keys": "trending_among_friends"
+      },
+      "ids": [
+        1015, 1001, 1103, 1101, 1102, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011,
+        1012, 1013, 1014, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001,
+        3100000003, 3100000004, 3100000005, 3100000006, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "trending_among_friends-reversed",
+      "sort": {
+        "keys": "trending_among_friends",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001, 1025, 1024,
+        1023, 1022, 1021, 1020, 1019, 1018, 1017, 1016, 1014, 1013, 1012, 1011, 1010, 1009, 1008,
+        1007, 1006, 1005, 1004, 1003, 1002, 1102, 1101, 1103, 1001, 1015
+      ]
+    },
+    {
+      "name": "owned_games",
+      "sort": {
+        "keys": "owned_games"
+      },
+      "ids": [
+        1101, 1103, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013,
+        1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001,
+        3100000003, 3100000004, 3100000005, 3100000006, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "owned_games-reversed",
+      "sort": {
+        "keys": "owned_games",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1102, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001, 1025,
+        1024, 1023, 1022, 1021, 1020, 1019, 1018, 1017, 1016, 1015, 1014, 1013, 1012, 1011, 1010,
+        1009, 1008, 1007, 1006, 1005, 1004, 1003, 1002, 1001, 1103, 1101
+      ]
+    },
+    {
+      "name": "family_shared_games",
+      "sort": {
+        "keys": "family_shared_games"
+      },
+      "ids": [
+        1102, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014,
+        1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "family_shared_games-reversed",
+      "sort": {
+        "keys": "family_shared_games",
+        "reverse": true
+      },
+      "ids": [
+        3100000101, 1104, 1103, 1101, 3100000006, 3100000005, 3100000004, 3100000003, 3100000001,
+        1025, 1024, 1023, 1022, 1021, 1020, 1019, 1018, 1017, 1016, 1015, 1014, 1013, 1012, 1011,
+        1010, 1009, 1008, 1007, 1006, 1005, 1004, 1003, 1002, 1001, 1102
+      ]
+    }
+  ]
+}

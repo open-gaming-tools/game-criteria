@@ -1,0 +1,89 @@
+{
+  "name": "@shelveslabs/game-criteria",
+  "version": "0.0.0",
+  "description": "The fields of games, filter types and sort keys over them, option metadata for editors and the normalizations from a platform's raw values, as data for @santojon/resolver.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./contract": {
+      "import": {
+        "types": "./dist/contract.d.ts",
+        "default": "./dist/contract.js"
+      },
+      "require": {
+        "types": "./dist/contract.d.cts",
+        "default": "./dist/contract.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "PROVENANCE.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json",
+    "lint": "biome lint",
+    "format": "biome format --write",
+    "format:check": "biome format",
+    "test": "vitest run --project unit",
+    "test:coverage": "vitest run --project unit --coverage",
+    "check:pack": "publint && attw --pack . --profile node16 && vitest run --project package",
+    "check": "pnpm run format:check && pnpm run typecheck && pnpm run lint && pnpm run test:coverage"
+  },
+  "keywords": [
+    "games",
+    "library",
+    "filter",
+    "sort",
+    "criteria"
+  ],
+  "author": "Jonathan Santos",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shelveslabs/game-criteria.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shelveslabs/game-criteria/issues"
+  },
+  "homepage": "https://github.com/shelveslabs/game-criteria#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "peerDependencies": {
+    "@santojon/resolver": "^0.1.0"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
+    "@biomejs/biome": "~2.6.7",
+    "@santojon/resolver": "link:../resolver",
+    "@types/node": "^26.6.6",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "@vitest/coverage-v8": "^5.1.0",
+    "publint": "^0.3.25",
+    "tsdown": "^0.23.7",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vitest": "^5.1.0"
+  },
+  "packageManager": "pnpm@12.21.0"
+}

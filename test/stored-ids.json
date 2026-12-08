@@ -1,0 +1,262 @@
+{
+  "fields": [
+    "game.appId",
+    "game.inLibrary",
+    "game.name",
+    "game.sortName",
+    "game.installed",
+    "game.installedElsewhere",
+    "game.favorite",
+    "game.hidden",
+    "game.nonSteam",
+    "game.updatePending",
+    "game.cloudSaves",
+    "game.familyShared",
+    "game.owned",
+    "game.availableHere",
+    "game.streamed",
+    "game.friendsPlayedRecently",
+    "game.kind",
+    "game.deckCompatibility",
+    "game.steamosCompatibility",
+    "game.machineCompatibility",
+    "game.frameCompatibility",
+    "game.deviceCompatibility",
+    "game.controllerSupport",
+    "game.vr",
+    "game.storage",
+    "game.libraryFolder",
+    "game.playtime",
+    "game.playtimeTwoWeeks",
+    "game.lastPlayed",
+    "game.purchaseDate",
+    "game.recentActivity",
+    "game.added",
+    "game.releaseDate",
+    "game.sizeOnDisk",
+    "game.metacritic",
+    "game.reviewPercent",
+    "game.achievementPercent",
+    "game.achievementsUnlocked",
+    "game.friendsPlayingNow",
+    "game.friendsOwning",
+    "game.friendsTrend",
+    "game.price",
+    "game.originalPrice",
+    "game.discount",
+    "game.genres",
+    "game.storeCategories",
+    "game.storeCategoryIds",
+    "game.storeTags",
+    "game.playModes",
+    "game.franchise",
+    "game.launcher",
+    "game.developers",
+    "game.publishers",
+    "game.collections",
+    "game.statusGroups",
+    "game.displayStatus",
+    "game.friendOwners",
+    "game.launcherTags"
+  ],
+  "filters": {
+    "installed": {},
+    "favorites": {},
+    "nonSteam": {},
+    "updatePending": {},
+    "cloudAvailable": {},
+    "familySharing": {},
+    "hidden": {
+      "mode": ["exclude", "only"]
+    },
+    "isNew": {},
+    "deckCompatibility": {
+      "levels": ["unknown", "unsupported", "playable", "verified"]
+    },
+    "steamosCompatibility": {
+      "levels": ["unknown", "unsupported", "playable", "verified"]
+    },
+    "machineCompatibility": {
+      "levels": ["unknown", "unsupported", "playable", "verified"]
+    },
+    "frameCompatibility": {
+      "levels": ["unknown", "unsupported", "playable", "verified"]
+    },
+    "deviceCompatibility": {
+      "levels": ["unknown", "unsupported", "playable", "verified"]
+    },
+    "systemCompatibility": {},
+    "playedWithinDays": {
+      "days": []
+    },
+    "neglected": {
+      "days": []
+    },
+    "playtimeRange": {
+      "minHours": [],
+      "maxHours": []
+    },
+    "recentlyActive": {
+      "minMinutes": []
+    },
+    "playedOnce": {
+      "maxMinutes": []
+    },
+    "nameIncludes": {
+      "text": []
+    },
+    "nameRegex": {
+      "pattern": []
+    },
+    "collection": {
+      "collectionId": []
+    },
+    "developer": {
+      "developers": []
+    },
+    "publisher": {
+      "publishers": []
+    },
+    "appIdList": {
+      "appIds": []
+    },
+    "controllerSupport": {
+      "min": ["0", "1", "2"]
+    },
+    "remotePlayLocation": {
+      "mode": ["local", "local-only", "remote", "remote-only", "both"]
+    },
+    "libraryLocation": {
+      "libraryIds": [],
+      "category": ["internal", "external", "network"]
+    },
+    "shortcutType": {
+      "kinds": [
+        "game",
+        "software",
+        "application",
+        "tool",
+        "demo",
+        "dlc",
+        "video",
+        "soundtrack",
+        "music",
+        "config",
+        "beta",
+        "other",
+        "shortcut",
+        "link"
+      ]
+    },
+    "appStatus": {
+      "groups": [
+        "downloading",
+        "queued",
+        "installing",
+        "running",
+        "launching",
+        "reconfiguring",
+        "validating",
+        "downloading_only",
+        "staging",
+        "committing",
+        "update_queued",
+        "update_paused",
+        "not_installed",
+        "installed_idle"
+      ]
+    },
+    "discount": {
+      "minDiscount": [],
+      "maxDiscount": []
+    },
+    "priceRange": {
+      "minPrice": [],
+      "maxPrice": []
+    },
+    "friendsPlayingNow": {},
+    "friendsPlayedRecently": {
+      "days": []
+    },
+    "friends": {
+      "friends": [],
+      "min": []
+    },
+    "vrSupport": {
+      "levels": ["none", "supported", "only"]
+    },
+    "genres": {
+      "genres": []
+    },
+    "categories": {
+      "categories": []
+    },
+    "franchise": {
+      "franchise": []
+    },
+    "multiplayerType": {
+      "kind": ["any", "single", "multi", "coop", "online", "local", "local_coop", "local_versus"]
+    },
+    "installedSizeRange": {
+      "minMB": [],
+      "maxMB": []
+    },
+    "parserCategories": {
+      "tags": []
+    },
+    "storeTag": {
+      "tags": [],
+      "mode": ["all", "any"]
+    },
+    "storeCategory": {
+      "ids": [],
+      "mode": ["all", "any"]
+    },
+    "reviewScore": {
+      "source": ["steam", "metacritic"],
+      "op": ["<=", ">="],
+      "value": []
+    },
+    "releaseDate": {
+      "op": ["unknown", "before", "after"],
+      "ts": []
+    },
+    "purchaseDate": {
+      "op": ["unknown", "before", "after"],
+      "ts": []
+    },
+    "comingSoon": {},
+    "achievements": {
+      "min": [],
+      "max": []
+    },
+    "achievementPercentRange": {
+      "min": [],
+      "max": []
+    },
+    "neverCompleted": {}
+  },
+  "sorts": [
+    "alphabetical",
+    "recent",
+    "playtime",
+    "release_date",
+    "size_on_disk",
+    "metacritic",
+    "review_score",
+    "added",
+    "app_status",
+    "deck_compat",
+    "controller_support",
+    "price_low",
+    "discount_high",
+    "original_price_high",
+    "friends_playing_now",
+    "most_friends_owning",
+    "trending_among_friends",
+    "owned_games",
+    "family_shared_games",
+    "completion_percent",
+    "closest_to_completion"
+  ]
+}
