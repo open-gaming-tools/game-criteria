@@ -1192,6 +1192,7 @@
         "game.genres": ["RPG", "Strategy"],
         "game.storeCategories": ["Single-player", "Online Co-op"],
         "game.storeCategoryIds": ["2", "38"],
+        "game.storeTags": ["9", "Стратегия"],
         "game.playModes": ["any", "single", "coop", "online"],
         "game.franchise": "Meridian",
         "game.developers": ["Ash Works"],
@@ -1240,6 +1241,7 @@
         "game.genres": ["Puzzle"],
         "game.storeCategories": ["Single-player", "Shared/Split Screen Co-op"],
         "game.storeCategoryIds": ["2", "24", "39"],
+        "game.storeTags": ["1664", "Головоломка"],
         "game.playModes": ["single", "local", "local_coop"],
         "game.franchise": "Signal Saga",
         "game.collections": [],
@@ -1638,11 +1640,7 @@
           "pattern": "("
         }
       },
-      "ids": [
-        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
-        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
-        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
-      ]
+      "ids": []
     },
     {
       "name": "name-regex-racer",
@@ -2586,6 +2584,16 @@
         }
       },
       "ids": [1103]
+    },
+    {
+      "name": "store tag in another script",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["стратегия"]
+        }
+      },
+      "ids": [1101]
     },
     {
       "name": "genres action or puzzle",
@@ -4246,6 +4254,21 @@
         1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
         1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
         3100000004, 3100000005, 3100000006, 1101, 1102, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "store tag in another script, negated",
+      "condition": {
+        "filter": "storeTag",
+        "options": {
+          "tags": ["стратегия"]
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1102, 1103, 1104, 3100000101
       ]
     },
     {
