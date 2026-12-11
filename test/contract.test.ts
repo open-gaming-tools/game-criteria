@@ -1,35 +1,26 @@
 // A consumer that holds only the Engine and the package's entries runs the contract fixture.
 import {
-  type Cell,
   type Condition,
   type ItemId,
   type Request,
   resolve,
   type Snapshot,
   type Sort,
+  snapshotFrom,
 } from "@santojon/resolver";
 import { describe, expect, it } from "vitest";
 import { CONTRACT, type ContractGame } from "../src/contract";
-import { FIELDS, FILTERS, SORTS } from "../src/index";
+import { FIELDS, FILTERS, SCHEMA, SORTS } from "../src/index";
 
 const SOCIAL_AND_PRICE = FIELDS.filter((f) => f.dependsOnAccount).map((f) => f.id);
 
-function cellsOf(field: string, games: readonly ContractGame[]): Map<ItemId, Cell> {
-  return new Map(
-    games.map((g) => {
-      const value = g.values[field];
-      const cell: Cell = value === undefined ? { state: "unknown" } : { state: "known", value };
-      return [g.id, cell];
-    }),
-  );
-}
-
 function snapshotOf(games: readonly ContractGame[]): Snapshot {
-  return {
-    items: games.map((g) => g.id),
-    fields: Object.fromEntries(FIELDS.map((f) => [f.id, f.type])),
-    cells: new Map(FIELDS.map((f) => [f.id, cellsOf(f.id, games)])),
-  };
+  const { snapshot, diagnostics } = snapshotFrom(
+    games.map((g) => ({ id: g.id, ...g.values })),
+    SCHEMA,
+  );
+  expect(diagnostics).toEqual([]);
+  return snapshot ?? expect.unreachable();
 }
 
 function ids(snapshot: Snapshot, more: Partial<Request>): readonly ItemId[] {

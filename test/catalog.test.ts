@@ -1,14 +1,22 @@
-import { OPERATORS } from "@santojon/resolver";
+import { type Condition, type Request, type Schema, validateRequest } from "@santojon/resolver";
 import { describe, expect, it } from "vitest";
 import * as achievements from "../src/achievements";
 import * as activity from "../src/activity";
 import * as compatibility from "../src/compatibility";
-import { FIELDS, FILTERS, type GameField, SORTS, type Use } from "../src/index";
+import { CONTRACT } from "../src/contract";
+import {
+  FIELDS,
+  FILTERS,
+  type GameField,
+  OPTIONS,
+  SORTS,
+  type StoredOption,
+  type Use,
+} from "../src/index";
 import * as library from "../src/library";
 import * as social from "../src/social";
 import * as storage from "../src/storage";
 import * as store from "../src/store";
-import { nodes } from "./walk";
 
 const FAMILIES = [library, activity, compatibility, storage, store, social, achievements];
 
@@ -168,25 +176,54 @@ function described(field: GameField): string {
   return `${field.id.slice("game.".length)} ${typeText(field)} ${uses} ${field.family}${account}`;
 }
 
-const byId = new Map(FIELDS.map((f) => [f.id, f] as const));
+// The fields one use may read: a field read for another use is not declared there.
+const schemaFor = (use: Use): Schema => ({
+  fields: Object.fromEntries(FIELDS.filter((f) => f.uses.includes(use)).map((f) => [f.id, f.type])),
+});
 
-// What is wrong with a condition or a sort part on a field: not in the catalog, without the use
-// its reader needs, or with an operator its type does not offer.
-function fieldProblem(node: Readonly<Record<string, unknown>>, use: Use): string | undefined {
-  const field = byId.get(String(node.field));
-  if (!field?.uses.includes(use)) return `${String(node.field)} for ${use}`;
-  const offered: readonly string[] = [...OPERATORS[field.type.kind], "isKnown", "isUnknown"];
-  const operator = node.operator;
-  return operator === undefined || offered.includes(String(operator))
-    ? undefined
-    : `${field.id} ${String(operator)}`;
+const SAMPLES: Record<Exclude<StoredOption["kind"], "choice">, unknown> = {
+  number: 1,
+  numbers: [1],
+  text: "a",
+  texts: ["a"],
+};
+
+const storedValues = (o: StoredOption): readonly unknown[] => {
+  if (o.kind === "choice") return o.values ?? [];
+  if (o.values) return [o.kind === "texts" ? o.values : o.values[0]];
+  return [SAMPLES[o.kind]];
+};
+
+// Every branch a definition can take: each choice's values crossed, every other option stored,
+// and none stored at all.
+function storedForms(filter: string): Condition[] {
+  const forms = (OPTIONS[filter] ?? []).reduce<Record<string, unknown>[]>(
+    (all, o) => all.flatMap((form) => storedValues(o).map((v) => ({ ...form, [o.name]: v }))),
+    [{}],
+  );
+  return [{ filter }, ...forms.map((options) => ({ filter, options }))];
 }
 
-function problems(definitions: Readonly<Record<string, unknown>>, use: Use): string[] {
-  return nodes(Object.values(definitions))
-    .filter((node) => typeof node.field === "string")
-    .flatMap((node) => fieldProblem(node, use) ?? []);
+function findings(more: Partial<Request>, use: Use): string[] {
+  const request: Request = {
+    source: { kind: "filter" },
+    limit: 1,
+    viewId: "catalog",
+    seed: 1,
+    clock: CONTRACT.clock,
+    definitions: { filters: FILTERS, sorts: SORTS },
+    ...more,
+  };
+  return validateRequest(request, schemaFor(use)).map((d) => `${d.code} at ${d.path.join(".")}`);
 }
+
+const everyFilter = (): Partial<Request> => ({
+  source: {
+    kind: "filter",
+    condition: { match: "any", conditions: Object.keys(FILTERS).flatMap(storedForms) },
+  },
+});
+const everySort = (): Partial<Request> => ({ sort: { keys: Object.keys(SORTS) } });
 
 describe("the catalog", () => {
   it("holds the fields of the table, in its order", () => {
@@ -197,9 +234,13 @@ describe("the catalog", () => {
   });
 
   it("reads only its own fields, each for its use and with an operator its type offers", () => {
-    expect(problems(FILTERS, "filter")).toEqual([]);
-    expect(problems(SORTS, "sort")).toEqual([]);
-    expect(nodes(Object.values(FILTERS)).filter((n) => "field" in n).length).toBeGreaterThan(60);
+    expect(findings(everyFilter(), "filter")).toEqual([]);
+    expect(findings(everySort(), "sort")).toEqual([]);
+    expect(findings(everySort(), "filter").length).toBeGreaterThan(0);
+    const offered = { field: "game.name", operator: "greaterThan", value: 1 } as const;
+    expect(findings({ source: { kind: "filter", condition: offered } }, "filter")).toEqual([
+      "operator.notOffered at source.condition.operator",
+    ]);
   });
 
   it("lists the filter types and sort keys in order, joined where a composite reads them", () => {

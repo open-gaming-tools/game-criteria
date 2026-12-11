@@ -25,8 +25,6 @@ jobs:
     with:
       scripts: "check build"
       pack-checks: true
-      # Repositories this package links as `link:../<repo>`, in build order.
-      siblings: "resolver"
       app-client-id: ${{ vars.ORG_BOT_CLIENT_ID }}
     secrets:
       app-private-key: ${{ secrets.ORG_BOT_PRIVATE_KEY }}
