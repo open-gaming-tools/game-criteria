@@ -1,6 +1,6 @@
 {
   "name": "@open-gaming-tools/game-criteria",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "The fields of games, filter types and sort keys over them, option metadata for editors and the normalizations from a platform's raw values, as data for @santojon/resolver.",
   "type": "module",
   "main": "./dist/index.cjs",
