@@ -8,7 +8,7 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 
 const root = join(import.meta.dirname, "..", "..");
 const folder = mkdtempSync(join(tmpdir(), "game-criteria-packed-"));
-const installed = join(folder, "node_modules", "@shelveslabs", "game-criteria");
+const installed = join(folder, "node_modules", "@open-gaming-tools", "game-criteria");
 
 const VALUES = [
   "FIELDS",
@@ -56,8 +56,8 @@ const CONTRACT_TYPES = [
 // Each case of the fixture through the Engine, with nothing but the two installed packages.
 const RUN = `
 import { resolve, snapshotFrom } from "@santojon/resolver";
-import { FILTERS, SCHEMA, SORTS } from "@shelveslabs/game-criteria";
-import { CONTRACT } from "@shelveslabs/game-criteria/contract";
+import { FILTERS, SCHEMA, SORTS } from "@open-gaming-tools/game-criteria";
+import { CONTRACT } from "@open-gaming-tools/game-criteria/contract";
 
 const { snapshot } = snapshotFrom(CONTRACT.games.map((g) => ({ id: g.id, ...g.values })), SCHEMA);
 const definitions = { filters: FILTERS, sorts: SORTS };
@@ -73,8 +73,8 @@ console.log(JSON.stringify({ cases: CONTRACT.filters.length + CONTRACT.sorts.len
 
 const CONSUMER = `
 import { resolve, type Schema } from "@santojon/resolver";
-import { FIELDS, FILTERS, type StoredOption, type GameField, OPTIONS, SCHEMA, SORTS, VERSION } from "@shelveslabs/game-criteria";
-import { CONTRACT, type ContractFixture } from "@shelveslabs/game-criteria/contract";
+import { FIELDS, FILTERS, type StoredOption, type GameField, OPTIONS, SCHEMA, SORTS, VERSION } from "@open-gaming-tools/game-criteria";
+import { CONTRACT, type ContractFixture } from "@open-gaming-tools/game-criteria/contract";
 
 const fields: readonly GameField[] = FIELDS;
 const options: readonly StoredOption[] = OPTIONS.installed ?? [];
@@ -150,14 +150,14 @@ describe("the packed package", () => {
   });
 
   it("gives the same names to import and require, and no deep path", () => {
-    const names = `const m = await import("@shelveslabs/game-criteria"); const c = await import("@shelveslabs/game-criteria/contract");
+    const names = `const m = await import("@open-gaming-tools/game-criteria"); const c = await import("@open-gaming-tools/game-criteria/contract");
       console.log(JSON.stringify([Object.keys(m).sort(), Object.keys(c).sort()]));`;
-    const required = `const m = require("@shelveslabs/game-criteria"); const c = require("@shelveslabs/game-criteria/contract");
+    const required = `const m = require("@open-gaming-tools/game-criteria"); const c = require("@open-gaming-tools/game-criteria/contract");
       console.log(JSON.stringify([Object.keys(m).sort(), Object.keys(c).sort()]));`;
     const expected = [VALUES, ["CONTRACT"]];
     expect(JSON.parse(node(["--input-type=module", "-e", names]))).toEqual(expected);
     expect(JSON.parse(node(["--input-type=commonjs", "-e", required]))).toEqual(expected);
-    const deep = `require.resolve("@shelveslabs/game-criteria/dist/index.js")`;
+    const deep = `require.resolve("@open-gaming-tools/game-criteria/dist/index.js")`;
     expect(() => node(["--input-type=commonjs", "-e", deep])).toThrow();
   });
 

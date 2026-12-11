@@ -13,4 +13,4 @@ concurrency:
 
 jobs:
   pr-title:
-    uses: shelveslabs/.github/.github/workflows/pr-title.yml@main
+    uses: open-gaming-tools/.github/.github/workflows/pr-title.yml@main

@@ -1,13 +1,12 @@
-# @shelveslabs/game-criteria
+# @open-gaming-tools/game-criteria
 
-[![CI](https://github.com/shelveslabs/game-criteria/actions/workflows/ci.yml/badge.svg)](https://github.com/shelveslabs/game-criteria/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/@shelveslabs/game-criteria?logo=npm&color=cb3837)](https://www.npmjs.com/package/@shelveslabs/game-criteria)
+[![CI](https://github.com/open-gaming-tools/game-criteria/actions/workflows/ci.yml/badge.svg)](https://github.com/open-gaming-tools/game-criteria/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/@open-gaming-tools/game-criteria?logo=npm&color=cb3837)](https://www.npmjs.com/package/@open-gaming-tools/game-criteria)
 
 The fields a game has in a player's library, the filter types and sort keys over them, and the
 functions that read a platform's raw values as those fields. Two products that show the same
 library through stored conditions and sorts read their meaning from this one catalog, so the same
-condition over the same games, data and clock gives the same games in the same order in both. It is
-the catalog [Deck Shelves](https://github.com/santojon/Deck-Shelves) reads.
+condition over the same games, data and clock gives the same games in the same order in both.
 
 Everything here is data and pure functions in the shapes of
 [@santojon/resolver](https://github.com/santojon/resolver), the engine that evaluates and sorts.
@@ -22,14 +21,14 @@ The package reads no storage, network or clock, keeps no state and registers not
   values, unit, bounds and default. Texts and controls belong to each product's editor.
 - **Normalizations:** times, sizes, kinds, ratings, display statuses, store categories, friends'
   activity and prices, from a platform's raw values to a field's value or unknown.
-- **Contract fixture:** `@shelveslabs/game-criteria/contract`, an invented library with filter and
-  sort cases and the ids the engine gives for each, so a product can check it reads the catalog as
-  this package does.
+- **Contract fixture:** `@open-gaming-tools/game-criteria/contract`, an invented library with
+  filter and sort cases and the ids the engine gives for each, so a product can check it reads the
+  catalog as this package does.
 
 ## Install
 
 ```bash
-pnpm add @shelveslabs/game-criteria @santojon/resolver
+pnpm add @open-gaming-tools/game-criteria @santojon/resolver
 ```
 
 The engine is a peer dependency: the definitions are written in its types. The package has no
@@ -39,7 +38,7 @@ runtime dependencies and ships ESM and CJS builds, each with its type declaratio
 
 ```ts
 import { resolve, snapshotFrom } from "@santojon/resolver";
-import { FILTERS, knownTime, SCHEMA, SORTS } from "@shelveslabs/game-criteria";
+import { FILTERS, knownTime, SCHEMA, SORTS } from "@open-gaming-tools/game-criteria";
 
 // Four games as a platform lists them; a last-played time of 0 means never.
 const games = [
@@ -105,8 +104,8 @@ pnpm check:pack   # package lint, type resolution, the built files and the packe
 ```
 
 Contributing, releases and security reports follow the organization's
-[defaults](https://github.com/shelveslabs/.github).
+[defaults](https://github.com/open-gaming-tools/.github).
 
 ## License
 
-[MIT](LICENSE) © [santojon](https://github.com/santojon). See [PROVENANCE.md](PROVENANCE.md).
+MIT. See [PROVENANCE.md](PROVENANCE.md) for where the code comes from.

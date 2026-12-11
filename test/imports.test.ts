@@ -32,7 +32,7 @@ function refused(path: string, from: string): boolean {
 
 describe("the import rule", () => {
   it("keeps the source on the Engine's types and its own files", () => {
-    const outside = ["../package.json", "react", "node:fs", "@deck-shelves/api", "@shelveslabs/ui"];
+    const outside = ["../package.json", "react", "node:fs", "@open-gaming-tools/steam"];
     expect(outside.filter((from) => !refused("src/sample.ts", from))).toEqual([]);
     const inside = ["@santojon/resolver", "./conditions"];
     expect(inside.filter((from) => refused("src/sample.ts", from))).toEqual([]);
