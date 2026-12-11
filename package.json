@@ -1,5 +1,5 @@
 {
-  "name": "@shelveslabs/game-criteria",
+  "name": "@open-gaming-tools/game-criteria",
   "version": "0.0.0",
   "description": "The fields of games, filter types and sort keys over them, option metadata for editors and the normalizations from a platform's raw values, as data for @santojon/resolver.",
   "type": "module",
@@ -57,12 +57,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shelveslabs/game-criteria.git"
+    "url": "git+https://github.com/open-gaming-tools/game-criteria.git"
   },
   "bugs": {
-    "url": "https://github.com/shelveslabs/game-criteria/issues"
+    "url": "https://github.com/open-gaming-tools/game-criteria/issues"
   },
-  "homepage": "https://github.com/shelveslabs/game-criteria#readme",
+  "homepage": "https://github.com/open-gaming-tools/game-criteria#readme",
   "publishConfig": {
     "access": "public",
     "provenance": true

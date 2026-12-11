@@ -19,12 +19,4 @@ jobs:
     permissions:
       contents: write
       id-token: write
-      attestations: write
-      artifact-metadata: write
-    uses: shelveslabs/.github/.github/workflows/release-npm.yml@main
-    with:
-      scripts: "check build"
-      pack-checks: true
-      app-client-id: ${{ vars.ORG_BOT_CLIENT_ID }}
-    secrets:
-      app-private-key: ${{ secrets.ORG_BOT_PRIVATE_KEY }}
+    uses: open-gaming-tools/.github/.github/workflows/release-npm.yml@7bf5b7a131885e3b91d76a34f001a3a5fe890991 # main, 2026-12-11
