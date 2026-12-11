@@ -1,6 +1,6 @@
 // The fields of a game, in the order a consumer lists them. The families interleave in that
 // order, so the fields are one list, each with its family as data.
-import type { FieldType } from "@santojon/resolver";
+import type { FieldType, Schema } from "@santojon/resolver";
 
 export type Family =
   | "library"
@@ -132,3 +132,8 @@ export const FIELDS: readonly GameField[] = [
   perAccount(field("friendOwners", SET, "social", FILTER)),
   field("launcherTags", SET, "library"),
 ];
+
+/** Each field's type by id, as `snapshotFrom`, `validateRequest` and `dependencies` read a schema. */
+export const SCHEMA: Schema = {
+  fields: Object.fromEntries(FIELDS.map((f) => [f.id, f.type])),
+};

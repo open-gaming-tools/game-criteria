@@ -15,6 +15,7 @@ const VALUES = [
   "FILTERS",
   "OPTIONS",
   "PLAY_MODE_CATEGORIES",
+  "SCHEMA",
   "SORTS",
   "STATUS_GROUPS",
   "VERSION",
@@ -54,16 +55,11 @@ const CONTRACT_TYPES = [
 
 // Each case of the fixture through the Engine, with nothing but the two installed packages.
 const RUN = `
-import { resolve } from "@santojon/resolver";
-import { FIELDS, FILTERS, SORTS } from "@shelveslabs/game-criteria";
+import { resolve, snapshotFrom } from "@santojon/resolver";
+import { FILTERS, SCHEMA, SORTS } from "@shelveslabs/game-criteria";
 import { CONTRACT } from "@shelveslabs/game-criteria/contract";
 
-const cell = (value) => (value === undefined ? { state: "unknown" } : { state: "known", value });
-const snapshot = {
-  items: CONTRACT.games.map((g) => g.id),
-  fields: Object.fromEntries(FIELDS.map((f) => [f.id, f.type])),
-  cells: new Map(FIELDS.map((f) => [f.id, new Map(CONTRACT.games.map((g) => [g.id, cell(g.values[f.id])]))])),
-};
+const { snapshot } = snapshotFrom(CONTRACT.games.map((g) => ({ id: g.id, ...g.values })), SCHEMA);
 const definitions = { filters: FILTERS, sorts: SORTS };
 const run = (more) =>
   resolve({ source: { kind: "filter" }, limit: 10000, viewId: "contract", seed: 1, clock: CONTRACT.clock, definitions, ...more }, snapshot).ids;
@@ -76,14 +72,15 @@ console.log(JSON.stringify({ cases: CONTRACT.filters.length + CONTRACT.sorts.len
 `;
 
 const CONSUMER = `
-import { resolve } from "@santojon/resolver";
-import { FIELDS, FILTERS, type StoredOption, type GameField, OPTIONS, SORTS, VERSION } from "@shelveslabs/game-criteria";
+import { resolve, type Schema } from "@santojon/resolver";
+import { FIELDS, FILTERS, type StoredOption, type GameField, OPTIONS, SCHEMA, SORTS, VERSION } from "@shelveslabs/game-criteria";
 import { CONTRACT, type ContractFixture } from "@shelveslabs/game-criteria/contract";
 
 const fields: readonly GameField[] = FIELDS;
 const options: readonly StoredOption[] = OPTIONS.installed ?? [];
 const fixture: ContractFixture = CONTRACT;
-export const used = [fields, options, fixture, { filters: FILTERS, sorts: SORTS }, VERSION, resolve];
+const schema: Schema = SCHEMA;
+export const used = [fields, options, fixture, schema, { filters: FILTERS, sorts: SORTS }, VERSION, resolve];
 `;
 
 const node = (args: string[]) =>

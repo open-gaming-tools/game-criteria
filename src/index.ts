@@ -11,7 +11,7 @@ import * as social from "./social";
 import * as storage from "./storage";
 import * as store from "./store";
 
-export { FIELDS, type Family, type GameField, type Use } from "./fields";
+export { FIELDS, type Family, type GameField, SCHEMA, type Use } from "./fields";
 export {
   addedTime,
   deviceRating,

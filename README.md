@@ -14,7 +14,8 @@ Everything here is data and pure functions in the shapes of
 The package reads no storage, network or clock, keeps no state and registers nothing.
 
 - **Fields:** 58 fields under `game.`, each with its type, unit, uses (`filter`, `sort`), family and
-  whether it depends on the account, in the order a product lists them.
+  whether it depends on the account, in the order a product lists them. `SCHEMA` gives their types
+  as the engine's schema, for building snapshots, validating requests and finding what one reads.
 - **Filter types and sort keys:** 51 filter types and 21 sort keys, as definitions an engine
   request takes as they are.
 - **Options:** for each filter type, the stored options its definition reads, with their kind,
@@ -37,8 +38,8 @@ runtime dependencies and ships ESM and CJS builds, each with its type declaratio
 ## Quick start
 
 ```ts
-import { type Cell, resolve, type Snapshot } from "@santojon/resolver";
-import { FIELDS, FILTERS, knownTime, SORTS } from "@shelveslabs/game-criteria";
+import { resolve, snapshotFrom } from "@santojon/resolver";
+import { FILTERS, knownTime, SCHEMA, SORTS } from "@shelveslabs/game-criteria";
 
 // Four games as a platform lists them; a last-played time of 0 means never.
 const games = [
@@ -48,20 +49,17 @@ const games = [
   { id: 40, installed: false, lastPlayed: Date.parse("2025-07-14T18:00:00Z"), playtime: 1200 },
 ];
 
-const cell = (value: boolean | number | undefined): Cell =>
-  value === undefined ? { state: "unknown" } : { state: "known", value };
-const column = (read: (game: (typeof games)[number]) => boolean | number | undefined) =>
-  new Map(games.map((game) => [game.id, cell(read(game))]));
-
-const snapshot: Snapshot = {
-  items: games.map((game) => game.id),
-  fields: Object.fromEntries(FIELDS.map((field) => [field.id, field.type])),
-  cells: new Map([
-    ["game.installed", column((game) => game.installed)],
-    ["game.lastPlayed", column((game) => knownTime(game.lastPlayed))],
-    ["game.playtime", column((game) => game.playtime)],
-  ]),
-};
+// A field without a value gets no cell, so it reads as not known.
+const { snapshot, diagnostics } = snapshotFrom(
+  games.map((game) => ({
+    id: game.id,
+    "game.installed": game.installed,
+    "game.lastPlayed": knownTime(game.lastPlayed),
+    "game.playtime": game.playtime,
+  })),
+  SCHEMA,
+);
+if (!snapshot) throw new Error(JSON.stringify(diagnostics));
 
 // Installed games not played for a month, the most played first.
 const result = resolve(
