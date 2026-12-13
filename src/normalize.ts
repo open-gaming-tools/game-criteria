@@ -1,7 +1,7 @@
 // How a platform's raw values read as field values, each from its arguments alone. Undefined is
 // unknown, never zero or false.
 
-// A time of 0 is how a platform says it has none.
+/** A time, or undefined for 0, which is how a platform says it has none. */
 export const knownTime = (time: number | undefined) =>
   typeof time === "number" && time > 0 ? time : undefined;
 
@@ -17,9 +17,11 @@ export function sizeInMiB(bytes: number | undefined, installed: boolean | undefi
 
 const KIND: Readonly<Record<string, string>> = { music: "soundtrack", application: "software" };
 
+/** The kind under the catalog's name: `soundtrack` for `music`, `software` for `application`. */
 export const kindOf = (kind: string | undefined) =>
   kind === undefined ? undefined : (KIND[kind] ?? kind);
 
+/** Whether the kind is a shortcut. */
 export const isShortcut = (kind: string | undefined) => kind === "shortcut";
 
 /** A shortcut the platform gives no flag for is installed when it takes space on the disk. */
@@ -29,7 +31,7 @@ export const installedOf = (
   bytes: number | undefined,
 ) => (isShortcut(kind) && installed === undefined ? (bytes ?? 0) > 0 : installed === true);
 
-// The platform rates every game, its unknown category included.
+/** A compatibility rating; `unknown` when the platform gives none, as it rates every game. */
 export const ratingOf = (rating: string | undefined) => rating ?? "unknown";
 
 /** This device's rating: its family's from a platform that rates by family, else the Deck's. */
@@ -71,6 +73,7 @@ export const STATUS_GROUPS: Readonly<Record<string, readonly number[]>> = {
   installed_idle: [READY_TO_LAUNCH],
 };
 
+/** The status groups a display status falls in. */
 export const groupsOf = (status: number): string[] =>
   Object.entries(STATUS_GROUPS)
     .filter(([, statuses]) => statuses.includes(status))
@@ -134,21 +137,26 @@ export interface FriendsActivity {
   readonly owners?: Readonly<Record<string, readonly string[]>>;
 }
 
+/** How many friends play the game now. */
 export const friendsPlayingNow = (friends: FriendsActivity | undefined, appId: number) =>
   friends ? (friends.playingNow[String(appId)] ?? 0) : undefined;
 
+/** Whether friends played the game recently. */
 export const friendsPlayedRecently = (friends: FriendsActivity | undefined, appId: number) =>
   friends?.playedRecently.includes(appId);
 
+/** How many friends own the game. */
 export function friendsOwning(friends: FriendsActivity | undefined, appId: number) {
   return friendOwners(friends, appId)?.length;
 }
 
+/** The friends who own the game, as opaque account ids, each once. */
 export function friendOwners(friends: FriendsActivity | undefined, appId: number) {
   const owners = friends?.owners;
   return owners ? [...new Set(owners[String(appId)] ?? [])] : undefined;
 }
 
+/** A number that ranks games by the friends playing them, then by the friends owning them. */
 export function friendsTrend(friends: FriendsActivity | undefined, appId: number) {
   if (!friends) return undefined;
   const playing = friends.playingNow[String(appId)] ?? 0;
