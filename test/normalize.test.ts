@@ -5,6 +5,7 @@ import {
   discountOf,
   type FriendsActivity,
   friendOwners,
+  friendsLastPlayed,
   friendsOwning,
   friendsPlayedRecently,
   friendsPlayingNow,
@@ -28,6 +29,7 @@ const friends: FriendsActivity = {
   playingNow: { "7": 2 },
   playedRecently: [7],
   owners: { "7": ["a", "b", "a"] },
+  lastPlayed: { "7": 1_790_000_000_000, "9": 0 },
 };
 const noOwners: FriendsActivity = { playingNow: {}, playedRecently: [] };
 
@@ -99,6 +101,11 @@ const CASES: [string, () => unknown, unknown][] = [
   ["played recently", () => friendsPlayedRecently(friends, 7), true],
   ["not played recently", () => friendsPlayedRecently(friends, 8), false],
   ["recently, no activity", () => friendsPlayedRecently(undefined, 7), undefined],
+  ["last played by friends", () => friendsLastPlayed(friends, 7), 1_790_000_000_000],
+  ["never played by friends", () => friendsLastPlayed(friends, 8), undefined],
+  ["played by friends at 0", () => friendsLastPlayed(friends, 9), undefined],
+  ["last played, no times", () => friendsLastPlayed(noOwners, 7), undefined],
+  ["last played, no activity", () => friendsLastPlayed(undefined, 7), undefined],
   // A repeated owner counts once.
   ["owning", () => friendsOwning(friends, 7), 2],
   ["owned by none", () => friendsOwning(friends, 8), 0],

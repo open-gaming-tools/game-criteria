@@ -23,6 +23,7 @@ const VALUES = [
   "deviceRating",
   "discountOf",
   "friendOwners",
+  "friendsLastPlayed",
   "friendsOwning",
   "friendsPlayedRecently",
   "friendsPlayingNow",

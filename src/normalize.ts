@@ -135,6 +135,11 @@ export interface FriendsActivity {
   readonly playedRecently: readonly number[];
   /** The friends who own each game, by app id, as opaque account ids. */
   readonly owners?: Readonly<Record<string, readonly string[]>>;
+  /**
+   * The last time any friend played each game, by app id, in milliseconds since the epoch.
+   * @since 0.2.0
+   */
+  readonly lastPlayed?: Readonly<Record<string, number>>;
 }
 
 /** How many friends play the game now. */
@@ -144,6 +149,14 @@ export const friendsPlayingNow = (friends: FriendsActivity | undefined, appId: n
 /** Whether friends played the game recently. */
 export const friendsPlayedRecently = (friends: FriendsActivity | undefined, appId: number) =>
   friends?.playedRecently.includes(appId);
+
+/**
+ * The last time any friend played the game; unknown without the times, or for a game they hold
+ * none for.
+ * @since 0.2.0
+ */
+export const friendsLastPlayed = (friends: FriendsActivity | undefined, appId: number) =>
+  knownTime(friends?.lastPlayed?.[String(appId)]);
 
 /** How many friends own the game. */
 export function friendsOwning(friends: FriendsActivity | undefined, appId: number) {

@@ -18,6 +18,7 @@ export {
   discountOf,
   type FriendsActivity,
   friendOwners,
+  friendsLastPlayed,
   friendsOwning,
   friendsPlayedRecently,
   friendsPlayingNow,

@@ -25,6 +25,7 @@ const CALLS: [string, unknown[]][] = [
   ["playModesOf", [{ categories: ["Online Co-op"], categoryIds: [24] }]],
   ["friendsPlayingNow", [{ playingNow: { "1": 2 }, playedRecently: [] }, 1]],
   ["friendsPlayedRecently", [{ playingNow: {}, playedRecently: [1] }, 1]],
+  ["friendsLastPlayed", [{ playingNow: {}, playedRecently: [], lastPlayed: { "1": 5 } }, 1]],
   ["friendsOwning", [{ playingNow: {}, playedRecently: [], owners: { "1": ["a"] } }, 1]],
   ["friendOwners", [{ playingNow: {}, playedRecently: [], owners: { "1": ["a"] } }, 1]],
   ["friendsTrend", [{ playingNow: { "1": 1 }, playedRecently: [] }, 1]],

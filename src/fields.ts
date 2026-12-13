@@ -86,6 +86,7 @@ export const FIELDS: readonly GameField[] = [
   field("availableHere", BOOLEAN, "compatibility"),
   field("streamed", BOOLEAN, "library"),
   perAccount(field("friendsPlayedRecently", BOOLEAN, "social")),
+  perAccount(field("friendsLastPlayed", DATETIME, "social", FILTER)),
   field("kind", KIND, "library"),
   field("deckCompatibility", RATING, "compatibility"),
   field("steamosCompatibility", RATING, "compatibility"),

@@ -12,7 +12,7 @@ Everything here is data and pure functions in the shapes of
 [@santojon/resolver](https://github.com/santojon/resolver), the engine that evaluates and sorts.
 The package reads no storage, network or clock, keeps no state and registers nothing.
 
-- **Fields:** 58 fields under `game.`, each with its type, unit, uses (`filter`, `sort`), family and
+- **Fields:** 59 fields under `game.`, each with its type, unit, uses (`filter`, `sort`), family and
   whether it depends on the account, in the order a product lists them. `SCHEMA` gives their types
   as the engine's schema, for building snapshots, validating requests and finding what one reads.
 - **Filter types and sort keys:** 51 filter types and 21 sort keys, as definitions an engine
