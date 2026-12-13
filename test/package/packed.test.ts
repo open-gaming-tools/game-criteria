@@ -140,12 +140,12 @@ beforeAll(() => {
 afterAll(() => rmSync(folder, { recursive: true, force: true }));
 
 describe("the packed package", () => {
-  it("holds the builds, the readme, the license and the provenance, and no source or test", () => {
+  it("holds the builds, the readme, the changelog, the license and the provenance, and no source or test", () => {
     const dist = ["contract", "index"].flatMap((e) =>
       ["cjs", "d.cts", "d.ts", "js"].map((x) => `dist/${e}.${x}`),
     );
     expect(packed).toEqual(
-      ["LICENSE", "PROVENANCE.md", "README.md", ...dist, "package.json"].sort(),
+      ["CHANGELOG.md", "LICENSE", "PROVENANCE.md", "README.md", ...dist, "package.json"].sort(),
     );
   });
 

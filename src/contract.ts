@@ -24,6 +24,7 @@ export interface ContractSortCase {
   readonly ids: readonly ItemId[];
 }
 
+/** The fixture's shape: the clock, the games, and the filter and sort cases. */
 export interface ContractFixture {
   readonly clock: Clock;
   /** In library order. */
@@ -32,4 +33,5 @@ export interface ContractFixture {
   readonly sorts: readonly ContractSortCase[];
 }
 
+/** The fixture. */
 export const CONTRACT: ContractFixture = fixture;

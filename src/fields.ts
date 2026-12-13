@@ -2,6 +2,7 @@
 // order, so the fields are one list, each with its family as data.
 import type { FieldType, Schema } from "@santojon/resolver";
 
+/** The groups the fields, filter types and sort keys fall into. */
 export type Family =
   | "library"
   | "activity"
@@ -11,6 +12,7 @@ export type Family =
   | "social"
   | "achievements";
 
+/** What a field is read for. */
 export type Use = "filter" | "sort";
 
 /** A value a game may have. */
@@ -66,6 +68,7 @@ function field(name: string, type: FieldType, family: Family, uses = BOTH): Game
 const perAccount = (f: GameField): GameField => ({ ...f, dependsOnAccount: true });
 const inUnit = (f: GameField, unit: GameField["unit"]): GameField => ({ ...f, unit });
 
+/** The fields of a game, under `game.`, in the order a product lists them. */
 export const FIELDS: readonly GameField[] = [
   field("appId", NUMBER, "library"),
   field("inLibrary", BOOLEAN, "library", FILTER),
