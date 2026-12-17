@@ -6,7 +6,7 @@ import type {
   FilterDefinition,
   SortDefinition,
 } from "@santojon/resolver";
-import { descending, FAILS, flag } from "./conditions";
+import { all, DAY, descending, FAILS, flag } from "./conditions";
 import type { StoredOption } from "./options";
 
 // At least one of the friends, or as many as `min` asks.
@@ -20,6 +20,24 @@ function ownedBy(min?: number): Definition {
     threshold: min ?? { option: "min", default: 1 },
   };
 }
+
+// Within `days` of the last time friends played the game; a platform that gives no times says
+// only whether friends played it lately, and `days` then sets no window.
+const playedWithin: Definition = {
+  match: "any",
+  conditions: [
+    {
+      field: "game.friendsLastPlayed",
+      operator: "greaterThanOrEqual",
+      value: { secondsAgo: { option: "days", default: 14, times: DAY } },
+      ifUnknown: false,
+    },
+    all(
+      { field: "game.friendsLastPlayed", operator: "isUnknown" },
+      flag("game.friendsPlayedRecently"),
+    ),
+  ],
+};
 
 function owning(min?: number): DefinedField {
   return {
@@ -43,7 +61,7 @@ export const FILTERS = {
     condition: {
       option: "days",
       cases: { "0": FAILS },
-      otherwise: flag("game.friendsPlayedRecently"),
+      otherwise: playedWithin,
     },
   },
   friends: {
@@ -57,8 +75,8 @@ export const FILTERS = {
 } satisfies Readonly<Record<string, FilterDefinition>>;
 
 export const OPTIONS = {
-  // 0 days passes no game.
-  friendsPlayedRecently: [{ name: "days", kind: "number", unit: "days" }],
+  // 0 days passes no game; a fraction of a day is a window of hours or minutes.
+  friendsPlayedRecently: [{ name: "days", kind: "number", unit: "days", default: 14 }],
   friends: [
     { name: "friends", kind: "texts" },
     // 0 reads as 1.

@@ -41,6 +41,7 @@ owned boolean both library
 availableHere boolean both compatibility
 streamed boolean both library
 friendsPlayedRecently boolean both social account
+friendsLastPlayed datetime filter social account
 kind enum:game,software,tool,demo,dlc,video,soundtrack,config,beta,other,shortcut both library
 deckCompatibility ${RATING} both compatibility
 steamosCompatibility ${RATING} both compatibility
@@ -229,7 +230,7 @@ describe("the catalog", () => {
   it("holds the fields of the table, in its order", () => {
     const table = TABLE.trim().split("\n");
     expect(FIELDS.map(described)).toEqual(table);
-    expect(new Set(FIELDS.map((f) => f.id)).size).toBe(58);
+    expect(new Set(FIELDS.map((f) => f.id)).size).toBe(59);
     expect(FIELDS.filter((f) => !/^game\.[a-zA-Z]+$/.test(f.id))).toEqual([]);
   });
 
