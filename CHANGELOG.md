@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 - 2026-12-17
+
+- Describe every export and ship the changelog
+- Let the friends filter decide how recent counts
+
 ## 0.1.0 - 2026-12-11
 
 - The shared catalog of game fields, filters and sorts
