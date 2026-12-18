@@ -54,6 +54,10 @@ const DOWNLOAD_PAUSED = 22;
 const DOWNLOAD_QUEUED = 23;
 const READY_TO_INSTALL = 9;
 const READY_TO_LAUNCH = 11;
+const FAMILY_SHARING_UNAVAILABLE = 17;
+const LICENSE_EXPIRED = 27;
+const GUEST_PASS_AVAILABLE = 30;
+const FOR_PURCHASE = 31;
 
 /** The display statuses in each status group. */
 export const STATUS_GROUPS: Readonly<Record<string, readonly number[]>> = {
@@ -71,6 +75,7 @@ export const STATUS_GROUPS: Readonly<Record<string, readonly number[]>> = {
   update_paused: [UPDATE_PAUSED],
   not_installed: [READY_TO_INSTALL],
   installed_idle: [READY_TO_LAUNCH],
+  unavailable: [FAMILY_SHARING_UNAVAILABLE, LICENSE_EXPIRED, GUEST_PASS_AVAILABLE, FOR_PURCHASE],
 };
 
 /** The status groups a display status falls in. */
