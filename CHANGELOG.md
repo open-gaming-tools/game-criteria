@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 - 2026-12-18
+
+- Add the unavailable status group
+
 ## 0.2.0 - 2026-12-17
 
 - Describe every export and ship the changelog
