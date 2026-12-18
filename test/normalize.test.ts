@@ -71,6 +71,7 @@ const CASES: [string, () => unknown, unknown][] = [
   ],
   ["launching", () => groupsOf(1), ["running", "launching"]],
   ["a status in no group", () => groupsOf(99), []],
+  ["an expired license", () => groupsOf(27), ["unavailable"]],
   ["a status", () => statusGroupsOf(11, "game", true), ["installed_idle"]],
   ["a shortcut installed", () => statusGroupsOf(undefined, "shortcut", true), ["installed_idle"]],
   [
@@ -129,8 +130,9 @@ describe("the normalizations", () => {
   });
 
   it("give the status groups and the store's categories for local play", () => {
-    expect(Object.keys(STATUS_GROUPS)).toHaveLength(14);
+    expect(Object.keys(STATUS_GROUPS)).toHaveLength(15);
     expect(STATUS_GROUPS.queued).toEqual([19, 18, 23, 22]);
+    expect(STATUS_GROUPS.unavailable).toEqual([17, 27, 30, 31]);
     expect(PLAY_MODE_CATEGORIES).toEqual({
       local: [24, 37, 39],
       local_coop: [39],

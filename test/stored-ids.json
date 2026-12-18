@@ -163,7 +163,8 @@
         "update_queued",
         "update_paused",
         "not_installed",
-        "installed_idle"
+        "installed_idle",
+        "unavailable"
       ]
     },
     "discount": {
