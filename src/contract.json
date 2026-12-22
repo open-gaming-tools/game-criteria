@@ -4867,5 +4867,90 @@
         1010, 1009, 1008, 1007, 1006, 1005, 1004, 1003, 1002, 1001, 1102
       ]
     }
+  ],
+  "outside": [
+    {
+      "id": 2201,
+      "values": {
+        "game.appId": 2201,
+        "game.inLibrary": false,
+        "game.name": "Lichen Court",
+        "game.sortName": "Lichen Court",
+        "game.price": 15,
+        "game.discount": 50,
+        "game.originalPrice": 30,
+        "game.genres": ["RPG", "Puzzle"],
+        "game.storeCategories": ["Single-player", "Shared/Split Screen Co-op"],
+        "game.storeCategoryIds": ["2", "24", "39"],
+        "game.vr": "none",
+        "game.playModes": ["any", "single", "coop", "local", "local_coop"]
+      }
+    },
+    {
+      "id": 2202,
+      "values": {
+        "game.appId": 2202,
+        "game.inLibrary": false,
+        "game.name": "Marrow Tide",
+        "game.sortName": "Marrow Tide",
+        "game.price": 40,
+        "game.discount": 0,
+        "game.originalPrice": 40,
+        "game.genres": ["Strategy"],
+        "game.storeCategories": ["Multi-player", "Online PvP"],
+        "game.storeCategoryIds": ["1", "36"],
+        "game.vr": "supported",
+        "game.playModes": ["any", "multi", "online"]
+      }
+    },
+    {
+      "id": 2203,
+      "values": {
+        "game.appId": 2203,
+        "game.inLibrary": false,
+        "game.name": "Nettle Parade",
+        "game.sortName": "Nettle Parade",
+        "game.price": 0,
+        "game.discount": 0,
+        "game.genres": ["Action"],
+        "game.storeCategories": ["Single-player"],
+        "game.storeCategoryIds": ["2"],
+        "game.vr": "none",
+        "game.playModes": ["any", "single"]
+      }
+    },
+    {
+      "id": 2204,
+      "values": {
+        "game.appId": 2204,
+        "game.inLibrary": false,
+        "game.name": "Opal Semaphore",
+        "game.sortName": "Opal Semaphore",
+        "game.price": 9,
+        "game.discount": 25,
+        "game.originalPrice": 12
+      }
+    },
+    {
+      "id": 2205,
+      "values": {
+        "game.appId": 2205,
+        "game.inLibrary": false,
+        "game.name": "Plover Station",
+        "game.sortName": "Plover Station",
+        "game.genres": ["RPG"],
+        "game.storeCategories": ["Online Co-op"],
+        "game.storeCategoryIds": ["38"],
+        "game.vr": "supported",
+        "game.playModes": ["any", "coop", "online"]
+      }
+    },
+    {
+      "id": 2206,
+      "values": {
+        "game.appId": 2206,
+        "game.inLibrary": false
+      }
+    }
   ]
 }

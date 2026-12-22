@@ -1,6 +1,7 @@
-// The contract fixture: an invented library with each game's field values, the clock, and filter
-// and sort cases with the ids and order the Engine gives with this catalog. A consumer runs the
-// cases through its own path to prove it reads the catalog as this package does.
+// The contract fixture: an invented library with each game's field values, a few games outside it,
+// the clock, and filter and sort cases with the ids and order the Engine gives with this catalog.
+// A consumer runs the cases through its own path to prove it reads the catalog as this package
+// does.
 import type { Clock, FieldValue, FilterCondition, ItemId, Sort } from "@santojon/resolver";
 import fixture from "./contract.json";
 
@@ -24,13 +25,19 @@ export interface ContractSortCase {
   readonly ids: readonly ItemId[];
 }
 
-/** The fixture's shape: the clock, the games, and the filter and sort cases. */
+/** The fixture's shape: the clock, the games in the library and outside it, and the cases. */
 export interface ContractFixture {
   readonly clock: Clock;
   /** In library order. */
   readonly games: readonly ContractGame[];
   readonly filters: readonly ContractFilterCase[];
   readonly sorts: readonly ContractSortCase[];
+  /**
+   * Games the library does not list, with only what a store gives of them. No filter or sort case
+   * holds one.
+   * @since 0.4.0
+   */
+  readonly outside: readonly ContractGame[];
 }
 
 /** The fixture. */

@@ -10,15 +10,19 @@ import {
 } from "@santojon/resolver";
 import { describe, expect, it } from "vitest";
 import { CONTRACT, type ContractGame } from "../src/contract";
-import { FIELDS, FILTERS, SCHEMA, SORTS } from "../src/index";
+import { FIELDS, FILTERS, playModesOf, SCHEMA, SORTS } from "../src/index";
 
 const SOCIAL_AND_PRICE = FIELDS.filter((f) => f.dependsOnAccount).map((f) => f.id);
 
-function snapshotOf(games: readonly ContractGame[]): Snapshot {
-  const { snapshot, diagnostics } = snapshotFrom(
-    games.map((g) => ({ id: g.id, ...g.values })),
-    SCHEMA,
-  );
+const records = (games: readonly ContractGame[]) => games.map((g) => ({ id: g.id, ...g.values }));
+
+function snapshotOf(
+  games: readonly ContractGame[],
+  outside: readonly ContractGame[] = [],
+): Snapshot {
+  const { snapshot, diagnostics } = snapshotFrom(records(games), SCHEMA, {
+    outside: records(outside),
+  });
   expect(diagnostics).toEqual([]);
   return snapshot ?? expect.unreachable();
 }
@@ -48,6 +52,20 @@ const withoutAccountData = CONTRACT.games.map((g) => ({
     Object.entries(g.values).filter(([field]) => !SOCIAL_AND_PRICE.includes(field)),
   ),
 }));
+
+// What a store gives of a game the library does not list, besides its id and name.
+const STORE_FIELDS = [
+  "game.price",
+  "game.originalPrice",
+  "game.discount",
+  "game.genres",
+  "game.storeCategories",
+  "game.storeCategoryIds",
+  "game.vr",
+  "game.playModes",
+];
+
+const texts = (value: ContractGame["values"][string]) => (Array.isArray(value) ? value : []);
 
 describe("the contract fixture", () => {
   const snapshot = snapshotOf(CONTRACT.games);
@@ -103,5 +121,44 @@ describe("the contract fixture", () => {
     expect(owned.slice(2)).toEqual(
       CONTRACT.games.map((g) => g.id).filter((id) => !owned.slice(0, 2).includes(id)),
     );
+  });
+});
+
+describe("the games outside the library", () => {
+  const { outside } = CONTRACT;
+
+  it("have ids of their own and only what a store gives, one of them almost nothing", () => {
+    const listed = new Set(CONTRACT.games.map((g) => g.id));
+    expect(outside.filter((g) => listed.has(g.id))).toEqual([]);
+    const allowed = ["game.appId", "game.name", "game.sortName", "game.inLibrary", ...STORE_FIELDS];
+    const fields = new Set(outside.flatMap((g) => Object.keys(g.values)));
+    expect([...fields].sort()).toEqual(allowed.sort());
+    expect(outside.map((g) => g.values["game.appId"])).toEqual(outside.map((g) => g.id));
+    expect(outside.filter((g) => g.values["game.inLibrary"] !== false)).toEqual([]);
+    expect(Math.min(...outside.map((g) => Object.keys(g.values).length))).toBe(2);
+  });
+
+  it("have a discount with each price, and the play modes their categories give", () => {
+    for (const { values } of outside) {
+      expect(values["game.discount"] === undefined).toBe(values["game.price"] === undefined);
+      const modes = playModesOf({
+        categories: texts(values["game.storeCategories"]),
+        categoryIds: texts(values["game.storeCategoryIds"]).map(Number),
+      });
+      expect(texts(values["game.playModes"])).toEqual(modes);
+    }
+  });
+
+  it("change no filter or sort case", () => {
+    const wider = snapshotOf(CONTRACT.games, outside);
+    const wrong = [
+      ...CONTRACT.filters.filter(
+        (c) => JSON.stringify(filtered(wider, c.condition)) !== JSON.stringify(c.ids),
+      ),
+      ...CONTRACT.sorts.filter(
+        (c) => JSON.stringify(sorted(wider, c.sort)) !== JSON.stringify(c.ids),
+      ),
+    ];
+    expect(wrong.map((c) => c.name)).toEqual([]);
   });
 });
