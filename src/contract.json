@@ -4952,5 +4952,2220 @@
         "game.inLibrary": false
       }
     }
+  ],
+  "sources": [
+    {
+      "name": "union-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 1102, 1003, 1103]
+    },
+    {
+      "name": "union-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 2201, 1003, 2204, 1102, 2203]
+    },
+    {
+      "name": "union-outside",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "fresh",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2204, 2201, 2206]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "soon",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2206, 2201, 2203]
+            }
+          }
+        ]
+      },
+      "ids": [2204, 2206, 2201, 2203]
+    },
+    {
+      "name": "union-library-membership",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ]
+      },
+      "ids": [1003, 2205, 2201, 1101, 2206, 2202]
+    },
+    {
+      "name": "union-empty-child",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "nothing",
+              "policy": {
+                "membership": "library"
+              },
+              "items": []
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 1003, 1102]
+    },
+    {
+      "name": "union-empty-child-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "nothing",
+              "policy": {
+                "membership": "library"
+              },
+              "items": []
+            }
+          }
+        ]
+      },
+      "ids": [2201, 1003, 2204, 2203]
+    },
+    {
+      "name": "union-filter-child",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "filter",
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              },
+              "sort": {
+                "keys": "alphabetical"
+              }
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 2201, 1103, 1003, 2204, 2203]
+    },
+    {
+      "name": "union-price-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "price_low"
+      },
+      "ids": [1102, 1003, 1101, 1103]
+    },
+    {
+      "name": "union-price-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "price_low"
+      },
+      "ids": [1102, 2201, 1003, 1101, 2202, 2206, 2205]
+    },
+    {
+      "name": "union-discount-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "discount_high"
+      },
+      "ids": [1101, 2201, 1003, 2204, 1102, 2203]
+    },
+    {
+      "name": "union-original-price-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "original_price_high"
+      },
+      "ids": [1101, 2201, 1102, 2204, 1003, 2203]
+    },
+    {
+      "name": "union-name-reversed-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "alphabetical",
+        "reverse": true
+      },
+      "ids": [2204, 2203, 2201, 1003, 1102, 1101]
+    },
+    {
+      "name": "union-source-order-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "source_order"
+      },
+      "ids": [1101, 1003, 1102, 1103]
+    },
+    {
+      "name": "union-source-order-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "source_order"
+      },
+      "ids": [1101, 1003, 1102, 2201, 2204, 2203]
+    },
+    {
+      "name": "union-child-pick-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            },
+            "sort": {
+              "keys": "price_low"
+            },
+            "limit": 2
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "ids": [2203, 1101, 2204, 1003, 1102]
+    },
+    {
+      "name": "intersection-library",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 1102]
+    },
+    {
+      "name": "intersection-library-swapped",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "ids": [1102, 1101]
+    },
+    {
+      "name": "intersection-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ]
+      },
+      "ids": [2201, 1101, 2202]
+    },
+    {
+      "name": "intersection-outside",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "fresh",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2204, 2201, 2206]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "soon",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2206, 2201, 2203]
+            }
+          }
+        ]
+      },
+      "ids": [2201, 2206]
+    },
+    {
+      "name": "intersection-three-children",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ]
+      },
+      "ids": [2201, 2202]
+    },
+    {
+      "name": "intersection-library-membership",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          }
+        ]
+      },
+      "ids": [1101]
+    },
+    {
+      "name": "intersection-filter-child",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "filter",
+              "condition": {
+                "filter": "discount",
+                "options": {
+                  "minDiscount": 25
+                }
+              },
+              "sort": {
+                "keys": "alphabetical"
+              }
+            }
+          }
+        ]
+      },
+      "ids": [1003]
+    },
+    {
+      "name": "intersection-empty-child",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "nothing",
+              "policy": {
+                "membership": "library"
+              },
+              "items": []
+            }
+          }
+        ]
+      },
+      "ids": []
+    },
+    {
+      "name": "intersection-empty-child-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "nothing",
+              "policy": {
+                "membership": "library"
+              },
+              "items": []
+            }
+          }
+        ]
+      },
+      "ids": []
+    },
+    {
+      "name": "intersection-name-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "alphabetical"
+      },
+      "ids": [1101, 2201, 2202]
+    },
+    {
+      "name": "nested-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "composite",
+              "combine": "intersection",
+              "children": [
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "saved",
+                    "policy": {
+                      "membership": "library"
+                    },
+                    "items": [1101, 1003, 1102]
+                  }
+                },
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "queue",
+                    "policy": {
+                      "membership": "library"
+                    },
+                    "items": [1102, 1103, 1101]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 1102, 1103, 1104]
+    },
+    {
+      "name": "nested-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "composite",
+              "combine": "intersection",
+              "children": [
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "offers",
+                    "policy": {
+                      "membership": "given"
+                    },
+                    "items": [2201, 1003, 2204, 2203]
+                  }
+                },
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "wished",
+                    "policy": {
+                      "membership": "given"
+                    },
+                    "items": [2205, 2201, 1101, 2206, 2202]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "ids": [2201, 1101, 1003, 1102]
+    },
+    {
+      "name": "nested-union-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "composite",
+              "combine": "union",
+              "children": [
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "saved",
+                    "policy": {
+                      "membership": "library"
+                    },
+                    "items": [1101, 1003, 1102]
+                  }
+                },
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "offers",
+                    "policy": {
+                      "membership": "given"
+                    },
+                    "items": [2201, 1003, 2204, 2203]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 2201]
+    },
+    {
+      "name": "child-filter-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          }
+        }
+      },
+      "ids": [1101, 1103]
+    },
+    {
+      "name": "child-filter-library-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [1003, 1102]
+    },
+    {
+      "name": "child-filter-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "discount",
+          "options": {
+            "minDiscount": 40
+          }
+        }
+      },
+      "ids": [1101, 2201, 1003]
+    },
+    {
+      "name": "child-filter-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [1003, 2206, 1102, 2202]
+    },
+    {
+      "name": "child-filter-installed-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "installed"
+        }
+      },
+      "ids": [1101]
+    },
+    {
+      "name": "child-filter-installed-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "installed",
+          "negate": true
+        }
+      },
+      "ids": [1003, 2201, 1102, 2204, 2203]
+    },
+    {
+      "name": "child-filter-hidden-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "hidden",
+          "options": {
+            "mode": "exclude"
+          }
+        }
+      },
+      "ids": [1101, 2201, 1003, 2204, 1102, 2203]
+    },
+    {
+      "name": "child-filter-name-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "nameIncludes",
+          "options": {
+            "text": "RO"
+          }
+        }
+      },
+      "ids": [1102, 2202]
+    },
+    {
+      "name": "child-filter-name-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "nameIncludes",
+          "options": {
+            "text": "RO"
+          },
+          "negate": true
+        }
+      },
+      "ids": [1101, 2205, 1003, 2201, 2206]
+    },
+    {
+      "name": "child-filter-store-category-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "storeCategory",
+          "options": {
+            "ids": ["2"]
+          }
+        }
+      },
+      "ids": [1101, 2201, 1102]
+    },
+    {
+      "name": "child-filter-both-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203],
+              "childFilter": {
+                "filter": "priceRange",
+                "options": {
+                  "maxPrice": 10
+                }
+              }
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "discount",
+          "options": {
+            "minDiscount": 25
+          }
+        }
+      },
+      "ids": [1101, 2204, 1003]
+    },
+    {
+      "name": "child-filter-intersection-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          }
+        }
+      },
+      "ids": [2201, 1101]
+    },
+    {
+      "name": "joined-discount",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "discount",
+          "options": {
+            "minDiscount": 25
+          }
+        }
+      },
+      "ids": [1101, 2201, 2204]
+    },
+    {
+      "name": "joined-discount-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "discount",
+          "options": {
+            "minDiscount": 25
+          },
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 2203]
+    },
+    {
+      "name": "joined-price",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "priceRange",
+          "options": {
+            "maxPrice": 15
+          }
+        }
+      },
+      "ids": [2201, 1102, 2203, 2204]
+    },
+    {
+      "name": "joined-price-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "priceRange",
+          "options": {
+            "maxPrice": 15
+          },
+          "negate": true
+        }
+      },
+      "ids": [1101, 2202]
+    },
+    {
+      "name": "joined-vr",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "vrSupport"
+        }
+      },
+      "ids": [1102, 2202, 1103, 2205]
+    },
+    {
+      "name": "joined-vr-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "vrSupport",
+          "negate": true
+        }
+      },
+      "ids": [1101, 2201, 2203]
+    },
+    {
+      "name": "joined-genres",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          }
+        }
+      },
+      "ids": [1101, 2201, 1103, 2205]
+    },
+    {
+      "name": "joined-genres-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 2203]
+    },
+    {
+      "name": "joined-categories",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "categories",
+          "options": {
+            "categories": ["Single-player"]
+          }
+        }
+      },
+      "ids": [1101, 2201, 1102, 2203]
+    },
+    {
+      "name": "joined-categories-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "categories",
+          "options": {
+            "categories": ["Single-player"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [2202, 1103, 2205]
+    },
+    {
+      "name": "joined-play-modes",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "multiplayerType",
+          "options": {
+            "kind": "coop"
+          }
+        }
+      },
+      "ids": [1101, 2201, 2205]
+    },
+    {
+      "name": "joined-play-modes-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "multiplayerType",
+          "options": {
+            "kind": "coop"
+          },
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 1103, 2203]
+    },
+    {
+      "name": "joined-genres-blank",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres"
+        }
+      },
+      "ids": [1101, 2201, 1102, 2202, 1103, 2203, 1104, 2204, 2205, 2206]
+    },
+    {
+      "name": "joined-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          }
+        }
+      },
+      "ids": [1101, 1103]
+    },
+    {
+      "name": "joined-library-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [1102]
+    },
+    {
+      "name": "joined-intersection-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "priceRange",
+          "options": {
+            "maxPrice": 30
+          }
+        }
+      },
+      "ids": [2201, 1101]
+    },
+    {
+      "name": "joined-intersection-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "priceRange",
+          "options": {
+            "maxPrice": 30
+          },
+          "negate": true
+        }
+      },
+      "ids": [2202]
+    },
+    {
+      "name": "joined-any",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "any",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ]
+        }
+      },
+      "ids": [1101, 2201, 1103, 2204, 2205]
+    },
+    {
+      "name": "joined-any-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "any",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ],
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 2203]
+    },
+    {
+      "name": "joined-all",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "all",
+          "conditions": [
+            {
+              "filter": "priceRange",
+              "options": {
+                "maxPrice": 20
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ]
+        }
+      },
+      "ids": [2201]
+    },
+    {
+      "name": "joined-all-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "all",
+          "conditions": [
+            {
+              "filter": "priceRange",
+              "options": {
+                "maxPrice": 20
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ],
+          "negate": true
+        }
+      },
+      "ids": [1101, 1102, 2202, 2203]
+    },
+    {
+      "name": "joined-in-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "field": "game.inLibrary",
+          "operator": "equals",
+          "value": false
+        }
+      },
+      "ids": [2201, 2202, 2203, 2204, 2205, 2206]
+    }
   ]
 }

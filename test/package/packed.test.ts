@@ -52,6 +52,7 @@ const CONTRACT_TYPES = [
   "ContractFixture",
   "ContractGame",
   "ContractSortCase",
+  "ContractSourceCase",
 ];
 
 // Each case of the fixture through the Engine, with nothing but the two installed packages.
@@ -60,7 +61,8 @@ import { resolve, snapshotFrom } from "@santojon/resolver";
 import { FILTERS, SCHEMA, SORTS } from "@open-gaming-tools/game-criteria";
 import { CONTRACT } from "@open-gaming-tools/game-criteria/contract";
 
-const { snapshot } = snapshotFrom(CONTRACT.games.map((g) => ({ id: g.id, ...g.values })), SCHEMA);
+const records = (games) => games.map((g) => ({ id: g.id, ...g.values }));
+const { snapshot } = snapshotFrom(records(CONTRACT.games), SCHEMA, { outside: records(CONTRACT.outside) });
 const definitions = { filters: FILTERS, sorts: SORTS };
 const run = (more) =>
   resolve({ source: { kind: "filter" }, limit: 10000, viewId: "contract", seed: 1, clock: CONTRACT.clock, definitions, ...more }, snapshot).ids;
@@ -68,8 +70,10 @@ const same = (ids, c) => JSON.stringify(ids) === JSON.stringify(c.ids);
 const wrong = [
   ...CONTRACT.filters.filter((c) => !same(run({ source: { kind: "filter", condition: c.condition } }), c)),
   ...CONTRACT.sorts.filter((c) => !same(run({ sort: c.sort }), c)),
+  ...CONTRACT.sources.filter(({ source, sort, ids }) => !same(run({ source, sort }), { ids })),
 ];
-console.log(JSON.stringify({ cases: CONTRACT.filters.length + CONTRACT.sorts.length, wrong: wrong.map((c) => c.name) }));
+const cases = CONTRACT.filters.length + CONTRACT.sorts.length + CONTRACT.sources.length;
+console.log(JSON.stringify({ cases, wrong: wrong.map((c) => c.name) }));
 `;
 
 const CONSUMER = `
@@ -181,6 +185,6 @@ describe("the packed package", () => {
     writeFileSync(join(folder, "run.mjs"), RUN);
     const { cases, wrong } = JSON.parse(node(["run.mjs"]));
     expect(wrong).toEqual([]);
-    expect(cases).toBeGreaterThan(250);
+    expect(cases).toBeGreaterThan(350);
   });
 });

@@ -6,10 +6,12 @@ import {
   resolve,
   type Snapshot,
   type Sort,
+  type Source,
   snapshotFrom,
+  validateRequest,
 } from "@santojon/resolver";
 import { describe, expect, it } from "vitest";
-import { CONTRACT, type ContractGame } from "../src/contract";
+import { CONTRACT, type ContractGame, type ContractSourceCase } from "../src/contract";
 import { FIELDS, FILTERS, playModesOf, SCHEMA, SORTS } from "../src/index";
 
 const SOCIAL_AND_PRICE = FIELDS.filter((f) => f.dependsOnAccount).map((f) => f.id);
@@ -27,18 +29,18 @@ function snapshotOf(
   return snapshot ?? expect.unreachable();
 }
 
-function ids(snapshot: Snapshot, more: Partial<Request>): readonly ItemId[] {
-  const request: Request = {
-    source: { kind: "filter" },
-    limit: 10_000,
-    viewId: "contract",
-    seed: 1,
-    clock: CONTRACT.clock,
-    definitions: { filters: FILTERS, sorts: SORTS },
-    ...more,
-  };
-  return resolve(request, snapshot).ids;
-}
+const requestOf = (more: Partial<Request>): Request => ({
+  source: { kind: "filter" },
+  limit: 10_000,
+  viewId: "contract",
+  seed: 1,
+  clock: CONTRACT.clock,
+  definitions: { filters: FILTERS, sorts: SORTS },
+  ...more,
+});
+
+const ids = (snapshot: Snapshot, more: Partial<Request>): readonly ItemId[] =>
+  resolve(requestOf(more), snapshot).ids;
 
 const filtered = (snapshot: Snapshot, condition: Condition) =>
   ids(snapshot, { source: { kind: "filter", condition } });
@@ -160,5 +162,49 @@ describe("the games outside the library", () => {
       ),
     ];
     expect(wrong.map((c) => c.name)).toEqual([]);
+  });
+});
+
+const sourced = ({ source, sort }: ContractSourceCase) => ({ source, sort });
+const childrenOf = (source: Source): Source[] =>
+  source.kind === "composite" ? source.children.map((c) => c.source) : [];
+const itemsOf = (source: Source): readonly ItemId[] =>
+  source.kind === "provided" ? (source.items ?? []) : childrenOf(source).flatMap(itemsOf);
+
+// The filter type a source's joined games are read by alone, with its negation.
+function joinedType(source: Source): string[] {
+  const condition = source.kind === "composite" ? source.joinedFilter : undefined;
+  if (!condition || !("filter" in condition)) return [];
+  return [condition.negate ? `not ${condition.filter}` : condition.filter];
+}
+
+describe("the source cases", () => {
+  const { outside, sources } = CONTRACT;
+  const snapshot = snapshotOf(CONTRACT.games, outside);
+  const holdsOutside = (c: ContractSourceCase) =>
+    itemsOf(c.source).some((id) => outside.some((g) => g.id === id));
+
+  it("give their games in order", () => {
+    const given = sources.map((c) => ({ name: c.name, ids: ids(snapshot, sourced(c)) }));
+    expect(given).toEqual(sources.map((c) => ({ name: c.name, ids: c.ids })));
+  });
+
+  it("are requests without a finding, each under a name of its own", () => {
+    const found = sources.flatMap((c) => validateRequest(requestOf(sourced(c)), SCHEMA));
+    expect(found).toEqual([]);
+    expect(new Set(sources.map((c) => c.name)).size).toBe(sources.length);
+  });
+
+  it("join and filter games of the library alone, and with games outside it", () => {
+    for (const part of ["union", "intersection", "nested", "child-filter", "joined"]) {
+      const cases = sources.filter((c) => c.name.startsWith(part));
+      expect(new Set(cases.map(holdsOutside)), part).toEqual(new Set([true, false]));
+    }
+  });
+
+  it("read every joined type on the joined games, negated and not, without an unknown one", () => {
+    const joined = Object.keys(FILTERS).filter((type) => FILTERS[type]?.joined);
+    const read = sources.filter(holdsOutside).flatMap((c) => joinedType(c.source));
+    expect(new Set(read)).toEqual(new Set(joined.flatMap((type) => [type, `not ${type}`])));
   });
 });
