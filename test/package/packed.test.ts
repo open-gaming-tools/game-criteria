@@ -70,7 +70,7 @@ const same = (ids, c) => JSON.stringify(ids) === JSON.stringify(c.ids);
 const wrong = [
   ...CONTRACT.filters.filter((c) => !same(run({ source: { kind: "filter", condition: c.condition } }), c)),
   ...CONTRACT.sorts.filter((c) => !same(run({ sort: c.sort }), c)),
-  ...CONTRACT.sources.filter(({ source, sort, ids }) => !same(run({ source, sort }), { ids })),
+  ...CONTRACT.sources.filter(({ source, sort, rankings, ids }) => !same(run({ source, sort, rankings }), { ids })),
 ];
 const cases = CONTRACT.filters.length + CONTRACT.sorts.length + CONTRACT.sources.length;
 console.log(JSON.stringify({ cases, wrong: wrong.map((c) => c.name) }));
@@ -185,6 +185,6 @@ describe("the packed package", () => {
     writeFileSync(join(folder, "run.mjs"), RUN);
     const { cases, wrong } = JSON.parse(node(["run.mjs"]));
     expect(wrong).toEqual([]);
-    expect(cases).toBeGreaterThan(350);
+    expect(cases).toBeGreaterThan(370);
   });
 });

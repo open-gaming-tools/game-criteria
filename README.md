@@ -23,8 +23,8 @@ The package reads no storage, network or clock, keeps no state and registers not
   activity and prices, from a platform's raw values to a field's value or unknown.
 - **Contract fixture:** `@open-gaming-tools/game-criteria/contract`, an invented library with
   filter, sort and source cases and the ids the engine gives for each, so a product can check it
-  reads the catalog as this package does. The source cases join and filter the library's games and
-  a few outside it, which hold only what a store gives.
+  reads the catalog as this package does. The source cases join, filter and rank the library's games
+  and a few outside it, which hold only what a store gives.
 
 ## Install
 

@@ -165,7 +165,7 @@ describe("the games outside the library", () => {
   });
 });
 
-const sourced = ({ source, sort }: ContractSourceCase) => ({ source, sort });
+const sourced = ({ source, sort, rankings }: ContractSourceCase) => ({ source, sort, rankings });
 const childrenOf = (source: Source): Source[] =>
   source.kind === "composite" ? source.children.map((c) => c.source) : [];
 const itemsOf = (source: Source): readonly ItemId[] =>
@@ -196,7 +196,8 @@ describe("the source cases", () => {
   });
 
   it("join and filter games of the library alone, and with games outside it", () => {
-    for (const part of ["union", "intersection", "nested", "child-filter", "joined"]) {
+    const parts = ["union", "intersection", "nested", "child-filter", "joined"];
+    for (const part of [...parts, "weighted", "ranking"]) {
       const cases = sources.filter((c) => c.name.startsWith(part));
       expect(new Set(cases.map(holdsOutside)), part).toEqual(new Set([true, false]));
     }
