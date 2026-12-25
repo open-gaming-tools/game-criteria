@@ -7,6 +7,7 @@ import * as activity from "./activity";
 import * as compatibility from "./compatibility";
 import * as library from "./library";
 import type { StoredOption } from "./options";
+import * as seasonal from "./seasonal";
 import * as social from "./social";
 import * as storage from "./storage";
 import * as store from "./store";
@@ -47,6 +48,7 @@ const FAMILY_FILTERS = {
   ...store.FILTERS,
   ...social.FILTERS,
   ...achievements.FILTERS,
+  ...seasonal.FILTERS,
 };
 
 const FAMILY_OPTIONS: Readonly<Record<string, readonly StoredOption[]>> = {
@@ -57,6 +59,7 @@ const FAMILY_OPTIONS: Readonly<Record<string, readonly StoredOption[]>> = {
   ...store.OPTIONS,
   ...social.OPTIONS,
   ...achievements.OPTIONS,
+  ...seasonal.OPTIONS,
 };
 
 const FAMILY_SORTS = {
@@ -122,6 +125,7 @@ const FILTER_ORDER: readonly (keyof typeof FAMILY_FILTERS)[] = [
   "achievements",
   "achievementPercentRange",
   "neverCompleted",
+  "seasonalTheme",
 ];
 
 const SORT_ORDER: readonly (keyof typeof FAMILY_SORTS)[] = [

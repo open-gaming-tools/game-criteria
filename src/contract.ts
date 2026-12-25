@@ -48,6 +48,16 @@ export interface ContractSourceCase {
   readonly ids: readonly ItemId[];
 }
 
+/**
+ * A library of its own, with filter cases over it alone.
+ * @since 0.4.0
+ */
+export interface ContractLibrary {
+  /** In library order. */
+  readonly games: readonly ContractGame[];
+  readonly filters: readonly ContractFilterCase[];
+}
+
 /** The fixture's shape: the clock, the games in the library and outside it, and the cases. */
 export interface ContractFixture {
   readonly clock: Clock;
@@ -66,6 +76,12 @@ export interface ContractFixture {
    * @since 0.4.0
    */
   readonly sources: readonly ContractSourceCase[];
+  /**
+   * Games for each date of the seasonal theme: some pass by the words in their names, and those
+   * without a name by the rest alone.
+   * @since 0.4.0
+   */
+  readonly seasonal: ContractLibrary;
 }
 
 /** The fixture. */

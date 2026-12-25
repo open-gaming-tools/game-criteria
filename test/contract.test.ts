@@ -12,7 +12,7 @@ import {
 } from "@santojon/resolver";
 import { describe, expect, it } from "vitest";
 import { CONTRACT, type ContractGame, type ContractSourceCase } from "../src/contract";
-import { FIELDS, FILTERS, playModesOf, SCHEMA, SORTS } from "../src/index";
+import { FIELDS, FILTERS, OPTIONS, playModesOf, SCHEMA, SORTS } from "../src/index";
 
 const SOCIAL_AND_PRICE = FIELDS.filter((f) => f.dependsOnAccount).map((f) => f.id);
 
@@ -65,6 +65,32 @@ const STORE_FIELDS = [
   "game.storeCategoryIds",
   "game.vr",
   "game.playModes",
+];
+
+// The dates a name says nothing about, and those that go by the name alone.
+const NO_WORDS = ["winter-sale", "spring-sale", "summer-sale", "autumn-sale", "next-fest"];
+const NO_REST = [
+  "christmas",
+  "world-cup",
+  "brazil-independence",
+  "fourth-of-july",
+  "halloween",
+  "childrens-day",
+  "easter",
+  "thanksgiving",
+  "golden-week",
+  "diwali",
+  "hanami",
+  "desktop-companion",
+  "shop-keeper",
+  "sheep",
+  "rhythm",
+  "dinos-vs-robots",
+  "racing",
+  "witch",
+  "fighting",
+  "real-time-strategy",
+  "mountaineering",
 ];
 
 const texts = (value: ContractGame["values"][string]) => (Array.isArray(value) ? value : []);
@@ -207,5 +233,26 @@ describe("the source cases", () => {
     const joined = Object.keys(FILTERS).filter((type) => FILTERS[type]?.joined);
     const read = sources.filter(holdsOutside).flatMap((c) => joinedType(c.source));
     expect(new Set(read)).toEqual(new Set(joined.flatMap((type) => [type, `not ${type}`])));
+  });
+});
+
+describe("the seasonal library", () => {
+  const { games, filters } = CONTRACT.seasonal;
+  const snapshot = snapshotOf(games);
+  const theme = (c: (typeof filters)[number]) => String(c.condition.options?.theme);
+
+  it("gives every case's games", () => {
+    const given = filters.map((c) => ({ name: c.name, ids: filtered(snapshot, c.condition) }));
+    expect(given).toEqual(filters.map((c) => ({ name: c.name, ids: c.ids })));
+    expect(new Set(filters.map((c) => c.name)).size).toBe(filters.length);
+  });
+
+  it("has a game for the words and one for the rest of every date that has them", () => {
+    const passing = (part: string) =>
+      filters.filter((c) => c.name.endsWith(part) && c.ids.length > 0).map(theme);
+    const without = (part: string) =>
+      (OPTIONS.seasonalTheme?.[0]?.values ?? []).filter((id) => !passing(part).includes(id));
+    expect(without("by its words")).toEqual(NO_WORDS);
+    expect(without("by its rest")).toEqual(NO_REST);
   });
 });

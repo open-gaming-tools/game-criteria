@@ -51,6 +51,7 @@ const CONTRACT_TYPES = [
   "ContractFilterCase",
   "ContractFixture",
   "ContractGame",
+  "ContractLibrary",
   "ContractSortCase",
   "ContractSourceCase",
 ];
@@ -64,15 +65,18 @@ import { CONTRACT } from "@open-gaming-tools/game-criteria/contract";
 const records = (games) => games.map((g) => ({ id: g.id, ...g.values }));
 const { snapshot } = snapshotFrom(records(CONTRACT.games), SCHEMA, { outside: records(CONTRACT.outside) });
 const definitions = { filters: FILTERS, sorts: SORTS };
-const run = (more) =>
-  resolve({ source: { kind: "filter" }, limit: 10000, viewId: "contract", seed: 1, clock: CONTRACT.clock, definitions, ...more }, snapshot).ids;
+const seasonal = snapshotFrom(records(CONTRACT.seasonal.games), SCHEMA).snapshot;
+const run = (more, over = snapshot) =>
+  resolve({ source: { kind: "filter" }, limit: 10000, viewId: "contract", seed: 1, clock: CONTRACT.clock, definitions, ...more }, over).ids;
 const same = (ids, c) => JSON.stringify(ids) === JSON.stringify(c.ids);
+const filter = (condition) => ({ source: { kind: "filter", condition } });
 const wrong = [
-  ...CONTRACT.filters.filter((c) => !same(run({ source: { kind: "filter", condition: c.condition } }), c)),
+  ...CONTRACT.filters.filter((c) => !same(run(filter(c.condition)), c)),
+  ...CONTRACT.seasonal.filters.filter((c) => !same(run(filter(c.condition), seasonal), c)),
   ...CONTRACT.sorts.filter((c) => !same(run({ sort: c.sort }), c)),
   ...CONTRACT.sources.filter(({ source, sort, rankings, ids }) => !same(run({ source, sort, rankings }), { ids })),
 ];
-const cases = CONTRACT.filters.length + CONTRACT.sorts.length + CONTRACT.sources.length;
+const cases = [CONTRACT.filters, CONTRACT.seasonal.filters, CONTRACT.sorts, CONTRACT.sources].flat().length;
 console.log(JSON.stringify({ cases, wrong: wrong.map((c) => c.name) }));
 `;
 
@@ -185,6 +189,6 @@ describe("the packed package", () => {
     writeFileSync(join(folder, "run.mjs"), RUN);
     const { cases, wrong } = JSON.parse(node(["run.mjs"]));
     expect(wrong).toEqual([]);
-    expect(cases).toBeGreaterThan(370);
+    expect(cases).toBeGreaterThan(560);
   });
 });

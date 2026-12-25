@@ -14,6 +14,7 @@ import {
   type Use,
 } from "../src/index";
 import * as library from "../src/library";
+import * as seasonal from "../src/seasonal";
 import * as social from "../src/social";
 import * as storage from "../src/storage";
 import * as store from "../src/store";
@@ -138,6 +139,7 @@ const FILTER_ORDER = [
   "achievements",
   "achievementPercentRange",
   "neverCompleted",
+  "seasonalTheme",
 ];
 
 const SORT_ORDER = [
@@ -252,7 +254,7 @@ describe("the catalog", () => {
   });
 
   it("takes every family's filter types and sort keys once", () => {
-    const filters = FAMILIES.flatMap((family) => Object.keys(family.FILTERS));
+    const filters = [...FAMILIES, seasonal].flatMap((family) => Object.keys(family.FILTERS));
     const sorts = FAMILIES.flatMap((family) => Object.keys(family.SORTS));
     expect(filters.sort()).toEqual([...FILTER_ORDER].sort());
     expect(sorts.sort()).toEqual([...SORT_ORDER].sort());
