@@ -69,29 +69,7 @@ const STORE_FIELDS = [
 
 // The dates a name says nothing about, and those that go by the name alone.
 const NO_WORDS = ["winter-sale", "spring-sale", "summer-sale", "autumn-sale", "next-fest"];
-const NO_REST = [
-  "christmas",
-  "world-cup",
-  "brazil-independence",
-  "fourth-of-july",
-  "halloween",
-  "childrens-day",
-  "easter",
-  "thanksgiving",
-  "golden-week",
-  "diwali",
-  "hanami",
-  "desktop-companion",
-  "shop-keeper",
-  "sheep",
-  "rhythm",
-  "dinos-vs-robots",
-  "racing",
-  "witch",
-  "fighting",
-  "real-time-strategy",
-  "mountaineering",
-];
+const NO_REST = ["brazil-independence", "sheep", "mountaineering"];
 
 const texts = (value: ContractGame["values"][string]) => (Array.isArray(value) ? value : []);
 

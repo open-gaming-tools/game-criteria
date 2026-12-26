@@ -51,6 +51,48 @@ mountaineering: mountain*, montanha*, montaña*, climb, climbing, escalada, summ
   .map((line) => line.split(/: ?/))
   .map(([theme = "", words = ""]) => ({ theme, words: words.split(", ").filter(Boolean) }));
 
+// Each date's store tags, by the names the English store gives their ids.
+const TAGS = `
+christmas: Snow, Cozy
+carnival: Party, Music, Rhythm
+world-cup: Football (Soccer), Sports
+valentines-day: Romance
+dia-dos-namorados: Romance
+sao-joao: Party, Farming Sim
+fourth-of-july: Open World, Driving
+halloween: Horror, Psychological Horror, Atmospheric
+childrens-day: Family Friendly, Cute
+mothers-day: Family Friendly
+easter: Collectathon, Exploration, Cute
+thanksgiving: Cooking, Farming Sim, Cozy
+lunar-new-year: Party
+golden-week: RPG, Open World, Story Rich
+anniversary: Party
+fathers-day: Family Friendly
+diwali: Colorful, Relaxing, Puzzle
+eid-al-fitr: Family Friendly
+hanami: Relaxing, Nature, Beautiful
+desktop-companion: Idler
+shop-keeper: Shop Keeper, Management
+rhythm: Rhythm, Music
+dinos-vs-robots: Dinosaurs, Robots, Mechs
+racing: Racing
+witch: Magic
+fighting: Fighting
+real-time-strategy: RTS
+`;
+const TAG_IDS = `
+4166 Atmospheric, 5411 Beautiful, 5652 Collectathon, 4305 Colorful, 3920 Cooking, 97376 Cozy,
+4726 Cute, 5160 Dinosaurs, 1644 Driving, 3834 Exploration, 5350 Family Friendly, 87918 Farming Sim,
+1743 Fighting, 1254546 Football (Soccer), 1667 Horror, 615955 Idler, 4057 Magic, 12472 Management,
+4821 Mechs, 1621 Music, 30358 Nature, 1695 Open World, 7108 Party, 1721 Psychological Horror,
+1664 Puzzle, 122 RPG, 1676 RTS, 699 Racing, 1654 Relaxing, 1752 Rhythm, 5752 Robots, 4947 Romance,
+91114 Shop Keeper, 9803 Snow, 701 Sports, 1742 Story Rich
+`
+  .trim()
+  .split(/,\s+/)
+  .map((entry) => ({ id: entry.split(" ")[0] ?? "", name: entry.replace(/^\d+ /, "") }));
+
 const plain = (word: string) => word.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const bare = (word: string) => word.replace("*", "");
 const weak = (words: readonly string[]) => words.filter((w) => w.endsWith("*")).map(bare);
@@ -150,6 +192,29 @@ describe("the words of a date", () => {
     ];
     expect(named("christmas", beside)).toEqual(beside);
     expect(named("christmas", ["boneco  de neve", "bonecodeneve"])).toEqual(["boneco  de neve"]);
+  });
+});
+
+describe("the store tags of a date", () => {
+  it("pass a game by the id of one of them, whatever the language of the names", () => {
+    const dates = TAGS.trim().split("\n");
+    const games = TAG_IDS.map(({ id }) => ({ "game.storeTags": ["Outro nome", id] }));
+    const given = WORDS.map(({ theme }) => {
+      const passed = passing(games, seasonal({ theme, words: false }));
+      return `${theme}: ${passed.map((i) => TAG_IDS[i]?.name).join(", ")}`;
+    });
+    const sorted = (line: string) => line.replace(/: (.*)$/, (_, t) => `: ${t.split(", ").sort()}`);
+    expect(given.filter((line) => !line.endsWith(": ")).map(sorted)).toEqual(dates.map(sorted));
+  });
+
+  it("do not pass a game by a tag's name", () => {
+    const games = TAG_IDS.map(({ name }) => ({ "game.storeTags": [name] }));
+    expect(WORDS.flatMap(({ theme }) => passing(games, seasonal({ theme })))).toEqual([]);
+  });
+
+  it("count beside a word that says little", () => {
+    const romance = { "game.storeTags": ["4947"] };
+    expect(named("valentines-day", ["love", "gloves"], romance)).toEqual(["love"]);
   });
 });
 
