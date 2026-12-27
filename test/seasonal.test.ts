@@ -6,45 +6,45 @@ import { nodes } from "./walk";
 
 // Each date with its words, `*` on the ones that need company.
 const WORDS = `
-christmas: Christmas, Xmas, Santa, Noel, Natal, Navidad, snowman, boneco de neve, reindeer, rena*
-carnival: Carnival, Carnaval, Mardi Gras, samba, frevo, parade*, desfile*, masquerade*
-world-cup: World Cup, Copa do Mundo, Mundial*, football, futebol, fútbol, soccer
-valentines-day: Valentine, Valentine's, cupid, cupido, love*, amor*, romance*, date*
+christmas: Christmas, Xmas, Santa, Santas, Noel, Natal, Natais, Navidad, Navidades, snowman, snowmen, boneco de neve, bonecos de neve, reindeer, rena*
+carnival: Carnival, Carnivals, Carnaval, Carnavais, Carnavales, Mardi Gras, samba, sambas, frevo, frevos, parade*, desfile*, masquerade*
+world-cup: World Cup, World Cups, Copa do Mundo, Copas do Mundo, Mundial*, football, futebol, fútbol, soccer
+valentines-day: Valentine, Valentines, Valentine's, cupid, cupids, cupido, cupidos, love*, amor*, romance*, date*
 dia-dos-namorados: namorados, love*, amor*, romance*, couple*, casal*, date*, encontro*
-sao-joao: São João, festa junina, quadrilha*, forró, bonfire*, fogueira*, harvest*, colheita*
-brazil-independence: Brasil, Brazil, brasileiro, Brazilian, Rio*, Amazônia, Amazon*, sertão
+sao-joao: São João, festa junina, festas juninas, quadrilha*, forró, forrós, bonfire*, fogueira*, harvest*, colheita*
+brazil-independence: Brasil, Brazil, brasileiro, brasileiros, Brazilian, Brazilians, Rio*, Amazônia, Amazon*, sertão, sertões
 fourth-of-july: Independence Day, Fourth of July, America*, American*, USA*, fireworks*, fogos*
-halloween: Halloween, pumpkin, abóbora, witch, bruxa, ghost*, fantasma*, vampire, zombie, haunted
-childrens-day: kids, crianças, niños, toy, brinquedo, juguete, playground*, cartoon*
-mothers-day: mother*, mom, mãe, mamá, family*, família*, garden*, jardim*
-easter: Easter, Páscoa, Pascua, bunny, coelho, conejo, egg*, ovo*, chocolate*
+halloween: Halloween, pumpkin, pumpkins, abóbora, abóboras, witch, witches, bruxa, bruxas, ghost*, fantasma*, vampire, vampires, zombie, zombies, haunted
+childrens-day: kids, crianças, niños, toy, brinquedo, brinquedos, juguete, juguetes, playground*, cartoon*
+mothers-day: mother*, mom, mãe, mães, mamá, family*, família*, garden*, jardim*
+easter: Easter, Páscoa, Pascua, Pascuas, bunny, bunnies, coelho, coelhos, conejo, conejos, egg*, ovo*, chocolate*
 thanksgiving: Thanksgiving, Ação de Graças, turkey*, peru*, harvest*, colheita*, pie*, torta*, feast*
-new-year: New Year, Ano Novo, Año Nuevo, Réveillon, countdown*, contagem*, fireworks*, fogos*
+new-year: New Year, New Years, Ano Novo, Año Nuevo, Réveillon, countdown*, contagem*, fireworks*, fogos*
 lunar-new-year: Lunar New Year, Chinese New Year, Ano Novo Chinês, Tết, Seollal, dragon*, dragão*, lantern*, lanterna*
-golden-week: Golden Week, Japan, Japão, samurai, ninja, Tokyo, Kyoto, carp*, koi*
-anniversary: birthday, aniversário, cumpleaños, party*, festa*, cake*, bolo*
-fathers-day: father*, dad, pai*, papá, family*, família*, fishing, pesca, grill*, churrasco
-gamer-day: arcade, retro, pixel, 8-bit, 16-bit, classic*, clássico*
-dia-de-muertos: Día de Muertos, Day of the Dead, Dia dos Mortos, calavera, skull*, caveira*, Mexico*, México*, mariachi
+golden-week: Golden Week, Japan, Japão, samurai, samurais, ninja, ninjas, Tokyo, Kyoto, carp*, koi*
+anniversary: birthday, birthdays, aniversário, aniversários, cumpleaños, party*, festa*, cake*, bolo*
+fathers-day: father*, dad, dads, pai*, papá, family*, família*, fishing, pesca, grill*, churrasco, churrascos
+gamer-day: arcade, arcades, retro, pixel, pixels, píxeles, 8-bit, 8-bits, 16-bit, 16-bits, classic*, clássico*
+dia-de-muertos: Día de Muertos, Day of the Dead, Dia dos Mortos, calavera, calaveras, skull*, caveira*, Mexico*, México*, mariachi, mariachis
 diwali: Diwali, Deepavali, India*, Índia*, festival of lights, festival das luzes, lamp*, lâmpada*, rangoli
 eid-al-fitr: Eid, Ramadan, Ramadã, Ramadán, lantern*, lanterna*, crescent*, crescente*, desert*, deserto*
-hanami: sakura, cherry blossom, flor de cerejeira, spring*, primavera*, Japan*, Japão*, garden*, jardim*
+hanami: sakura, cherry blossom, cherry blossoms, flor de cerejeira, flores de cerejeira, spring*, primavera*, Japan*, Japão*, garden*, jardim*
 winter-sale:
 spring-sale:
 summer-sale:
 autumn-sale:
 next-fest:
-desktop-companion: companion*, desktop pet, mascot*, mascote*, mascota*, idle*
-shop-keeper: shopkeeper, shop*, loja*, tienda*, merchant, mercador, mercader
-sheep: sheep, ovelha, oveja, lamb
-couch-co-op: couch, co-op*
-rhythm: rhythm, ritmo, music*, música*, dance*, dança*
-dinos-vs-robots: dinosaur, dino, dinossauro, dinosaurio, robot, robô, mech
-racing: racing, race, corrida, carrera, rally, kart
-witch: witch, bruxa, bruja, witchcraft, coven
-fighting: fighting, fighter, luta*, lucha*, karate, boxing, boxe
+desktop-companion: companion*, desktop pet, desktop pets, mascot*, mascote*, mascota*, idle*
+shop-keeper: shopkeeper, shopkeepers, shop*, loja*, tienda*, merchant, merchants, mercador, mercadores, mercader, mercaderes
+sheep: sheep, ovelha, ovelhas, oveja, ovejas, lamb, lambs
+couch-co-op: couch, couches, co-op*
+rhythm: rhythm, ritmo, ritmos, music*, música*, dance*, dança*
+dinos-vs-robots: dinosaur, dinosaurs, dino, dinos, dinossauro, dinossauros, dinosaurio, dinosaurios, robot, robots, robô, robôs, mech, mechs
+racing: racing, race, corrida, corridas, carrera, carreras, rally, rallies, kart, karts
+witch: witch, witches, bruxa, bruxas, bruja, brujas, witchcraft, coven, covens
+fighting: fighting, fighter, fighters, luta*, lucha*, karate, boxing, boxe
 real-time-strategy: real-time strategy, RTS, estratégia*, estrategia*
-mountaineering: mountain*, montanha*, montaña*, climb, climbing, escalada, summit*
+mountaineering: mountain*, montanha*, montaña*, climb, climbs, climbing, escalada, escaladas, summit*
 `
   .trim()
   .split("\n")
@@ -137,6 +137,14 @@ describe("the words of a date", () => {
       const inside = names.map((name) => `The 2nd ${name}: a tale`);
       expect(named(theme, inside), theme).toEqual(inside);
     }
+  });
+
+  it("leave out a plural with another sense or that brings unrelated games", () => {
+    expect(named("childrens-day", ["toy box", "toys box"])).toEqual(["toy box"]);
+    expect(named("mothers-day", ["mamá osa", "mamás", "mamas", "moms"])).toEqual(["mamá osa"]);
+    expect(named("fathers-day", ["papá oso", "papás", "papas"])).toEqual(["papá oso"]);
+    expect(named("racing", ["race day", "races"])).toEqual(["race day"]);
+    expect(named("rhythm", ["rhythm road", "rhythms"])).toEqual(["rhythm road"]);
   });
 
   it("need a second one beside a word that says little", () => {

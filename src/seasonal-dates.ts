@@ -1,6 +1,8 @@
 // The dates of the year and the store's festivals, in the order an editor lists them. A date's
 // words are those a game's name may hold, and `*` marks one that says little by itself; its rest
-// is what else makes a game fit, any of it.
+// is what else makes a game fit, any of it. Firm words have their plurals beside them, less
+// those that say something else, as `races` or `mamás`, which reads as `mamas` without marks, and
+// those that bring games on other subjects, as `toys` or `rhythms`.
 import type { DefinedField, Definition } from "@santojon/resolver";
 import { all, DAY } from "./conditions";
 
@@ -66,19 +68,23 @@ const SALE: SeasonalDate = { rest: [known("game.discount", "between", [1, 99])] 
 
 export const DATES: Readonly<Record<string, SeasonalDate>> = {
   christmas: {
-    words: "Christmas, Xmas, Santa, Noel, Natal, Navidad, snowman, boneco de neve, reindeer, rena*",
+    words:
+      "Christmas, Xmas, Santa, Santas, Noel, Natal, Natais, Navidad, Navidades, snowman, snowmen, boneco de neve, bonecos de neve, reindeer, rena*",
     rest: [tagged("Snow", "Cozy")],
   },
   carnival: {
-    words: "Carnival, Carnaval, Mardi Gras, samba, frevo, parade*, desfile*, masquerade*",
+    words:
+      "Carnival, Carnivals, Carnaval, Carnavais, Carnavales, Mardi Gras, samba, sambas, frevo, frevos, parade*, desfile*, masquerade*",
     rest: [tagged("Party", "Music", "Rhythm"), playable("local")],
   },
   "world-cup": {
-    words: "World Cup, Copa do Mundo, Mundial*, football, futebol, fútbol, soccer",
+    words:
+      "World Cup, World Cups, Copa do Mundo, Copas do Mundo, Mundial*, football, futebol, fútbol, soccer",
     rest: [tagged("Football (Soccer)", "Sports")],
   },
   "valentines-day": {
-    words: "Valentine, Valentine's, cupid, cupido, love*, amor*, romance*, date*",
+    words:
+      "Valentine, Valentines, Valentine's, cupid, cupids, cupido, cupidos, love*, amor*, romance*, date*",
     rest: [tagged("Romance"), playable("coop", "local_coop")],
   },
   "dia-dos-namorados": {
@@ -86,30 +92,35 @@ export const DATES: Readonly<Record<string, SeasonalDate>> = {
     rest: [tagged("Romance"), playable("coop", "local_coop")],
   },
   "sao-joao": {
-    words: "São João, festa junina, quadrilha*, forró, bonfire*, fogueira*, harvest*, colheita*",
+    words:
+      "São João, festa junina, festas juninas, quadrilha*, forró, forrós, bonfire*, fogueira*, harvest*, colheita*",
     rest: [tagged("Party", "Farming Sim"), playable("local_coop")],
   },
   "brazil-independence": {
-    words: "Brasil, Brazil, brasileiro, Brazilian, Rio*, Amazônia, Amazon*, sertão",
+    words:
+      "Brasil, Brazil, brasileiro, brasileiros, Brazilian, Brazilians, Rio*, Amazônia, Amazon*, sertão, sertões",
   },
   "fourth-of-july": {
     words: "Independence Day, Fourth of July, America*, American*, USA*, fireworks*, fogos*",
     rest: [tagged("Open World", "Driving")],
   },
   halloween: {
-    words: "Halloween, pumpkin, abóbora, witch, bruxa, ghost*, fantasma*, vampire, zombie, haunted",
+    words:
+      "Halloween, pumpkin, pumpkins, abóbora, abóboras, witch, witches, bruxa, bruxas, ghost*, fantasma*, vampire, vampires, zombie, zombies, haunted",
     rest: [tagged("Horror", "Psychological Horror", "Atmospheric")],
   },
   "childrens-day": {
-    words: "kids, crianças, niños, toy, brinquedo, juguete, playground*, cartoon*",
+    words:
+      "kids, crianças, niños, toy, brinquedo, brinquedos, juguete, juguetes, playground*, cartoon*",
     rest: [tagged("Family Friendly", "Cute")],
   },
   "mothers-day": {
-    words: "mother*, mom, mãe, mamá, family*, família*, garden*, jardim*",
+    words: "mother*, mom, mãe, mães, mamá, family*, família*, garden*, jardim*",
     rest: [tagged("Family Friendly"), playable("local_coop")],
   },
   easter: {
-    words: "Easter, Páscoa, Pascua, bunny, coelho, conejo, egg*, ovo*, chocolate*",
+    words:
+      "Easter, Páscoa, Pascua, Pascuas, bunny, bunnies, coelho, coelhos, conejo, conejos, egg*, ovo*, chocolate*",
     rest: [tagged("Collectathon", "Exploration", "Cute")],
   },
   thanksgiving: {
@@ -118,7 +129,8 @@ export const DATES: Readonly<Record<string, SeasonalDate>> = {
     rest: [tagged("Cooking", "Farming Sim", "Cozy")],
   },
   "new-year": {
-    words: "New Year, Ano Novo, Año Nuevo, Réveillon, countdown*, contagem*, fireworks*, fogos*",
+    words:
+      "New Year, New Years, Ano Novo, Año Nuevo, Réveillon, countdown*, contagem*, fireworks*, fogos*",
     rest: [all(PLAYED, UNFINISHED)],
   },
   "lunar-new-year": {
@@ -127,24 +139,27 @@ export const DATES: Readonly<Record<string, SeasonalDate>> = {
     rest: [tagged("Party"), playable("local_coop")],
   },
   "golden-week": {
-    words: "Golden Week, Japan, Japão, samurai, ninja, Tokyo, Kyoto, carp*, koi*",
+    words: "Golden Week, Japan, Japão, samurai, samurais, ninja, ninjas, Tokyo, Kyoto, carp*, koi*",
     rest: [tagged("RPG", "Open World", "Story Rich")],
   },
   anniversary: {
-    words: "birthday, aniversário, cumpleaños, party*, festa*, cake*, bolo*",
+    words:
+      "birthday, birthdays, aniversário, aniversários, cumpleaños, party*, festa*, cake*, bolo*",
     rest: [tagged("Party"), playable("local")],
   },
   "fathers-day": {
-    words: "father*, dad, pai*, papá, family*, família*, fishing, pesca, grill*, churrasco",
+    words:
+      "father*, dad, dads, pai*, papá, family*, família*, fishing, pesca, grill*, churrasco, churrascos",
     rest: [tagged("Family Friendly"), playable("local_coop")],
   },
   "gamer-day": {
-    words: "arcade, retro, pixel, 8-bit, 16-bit, classic*, clássico*",
+    words:
+      "arcade, arcades, retro, pixel, pixels, píxeles, 8-bit, 8-bits, 16-bit, 16-bits, classic*, clássico*",
     rest: [PLAYED],
   },
   "dia-de-muertos": {
     words:
-      "Día de Muertos, Day of the Dead, Dia dos Mortos, calavera, skull*, caveira*, Mexico*, México*, mariachi",
+      "Día de Muertos, Day of the Dead, Dia dos Mortos, calavera, calaveras, skull*, caveira*, Mexico*, México*, mariachi, mariachis",
     rest: [known("game.lastPlayed", "lessThan", { secondsAgo: 180 * DAY })],
   },
   diwali: {
@@ -159,7 +174,7 @@ export const DATES: Readonly<Record<string, SeasonalDate>> = {
   },
   hanami: {
     words:
-      "sakura, cherry blossom, flor de cerejeira, spring*, primavera*, Japan*, Japão*, garden*, jardim*",
+      "sakura, cherry blossom, cherry blossoms, flor de cerejeira, flores de cerejeira, spring*, primavera*, Japan*, Japão*, garden*, jardim*",
     rest: [tagged("Relaxing", "Nature", "Beautiful")],
   },
   "winter-sale": SALE,
@@ -168,33 +183,35 @@ export const DATES: Readonly<Record<string, SeasonalDate>> = {
   "autumn-sale": SALE,
   "next-fest": { rest: [known("game.kind", "isAnyOf", ["demo"])] },
   "desktop-companion": {
-    words: "companion*, desktop pet, mascot*, mascote*, mascota*, idle*",
+    words: "companion*, desktop pet, desktop pets, mascot*, mascote*, mascota*, idle*",
     rest: [tagged("Idler")],
   },
   "shop-keeper": {
-    words: "shopkeeper, shop*, loja*, tienda*, merchant, mercador, mercader",
+    words:
+      "shopkeeper, shopkeepers, shop*, loja*, tienda*, merchant, merchants, mercador, mercadores, mercader, mercaderes",
     rest: [tagged("Shop Keeper", "Management")],
   },
-  sheep: { words: "sheep, ovelha, oveja, lamb" },
-  "couch-co-op": { words: "couch, co-op*", rest: [playable("local_coop")] },
+  sheep: { words: "sheep, ovelha, ovelhas, oveja, ovejas, lamb, lambs" },
+  "couch-co-op": { words: "couch, couches, co-op*", rest: [playable("local_coop")] },
   rhythm: {
-    words: "rhythm, ritmo, music*, música*, dance*, dança*",
+    words: "rhythm, ritmo, ritmos, music*, música*, dance*, dança*",
     rest: [tagged("Rhythm", "Music")],
   },
   "dinos-vs-robots": {
-    words: "dinosaur, dino, dinossauro, dinosaurio, robot, robô, mech",
+    words:
+      "dinosaur, dinosaurs, dino, dinos, dinossauro, dinossauros, dinosaurio, dinosaurios, robot, robots, robô, robôs, mech, mechs",
     rest: [tagged("Dinosaurs", "Robots", "Mechs")],
   },
   racing: {
-    words: "racing, race, corrida, carrera, rally, kart",
+    words: "racing, race, corrida, corridas, carrera, carreras, rally, rallies, kart, karts",
     rest: [tagged("Racing")],
   },
   witch: {
-    words: "witch, bruxa, bruja, witchcraft, coven",
+    words: "witch, witches, bruxa, bruxas, bruja, brujas, witchcraft, coven, covens",
     rest: [tagged("Magic")],
   },
   fighting: {
-    words: "fighting, fighter, luta*, lucha*, karate, boxing, boxe",
+    words: "fighting, fighter, fighters, luta*, lucha*, karate, boxing, boxe",
     rest: [tagged("Fighting")],
   },
   "real-time-strategy": {
@@ -202,6 +219,6 @@ export const DATES: Readonly<Record<string, SeasonalDate>> = {
     rest: [tagged("RTS")],
   },
   mountaineering: {
-    words: "mountain*, montanha*, montaña*, climb, climbing, escalada, summit*",
+    words: "mountain*, montanha*, montaña*, climb, climbs, climbing, escalada, escaladas, summit*",
   },
 };
