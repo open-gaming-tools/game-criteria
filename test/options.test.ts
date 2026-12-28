@@ -51,11 +51,11 @@ describe("the option metadata", () => {
     expect(choices.filter((o) => !o.values?.includes(String(o.default)))).toEqual([]);
   });
 
-  it("leaves only the seasonal date without a default among the choices", () => {
+  it("leaves only the seasonal date and the language without a default among the choices", () => {
     const open = Object.values(OPTIONS)
       .flat()
       .filter((o) => o.kind === "choice" && o.default === undefined);
-    expect(open.map((o) => o.name)).toEqual(["theme"]);
+    expect(open.map((o) => o.name)).toEqual(["language", "theme"]);
   });
 
   it("takes the values of a list from the field it is compared with", () => {

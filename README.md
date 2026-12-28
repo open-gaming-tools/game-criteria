@@ -12,15 +12,15 @@ Everything here is data and pure functions in the shapes of
 [@santojon/resolver](https://github.com/santojon/resolver), the engine that evaluates and sorts.
 The package reads no storage, network or clock, keeps no state and registers nothing.
 
-- **Fields:** 59 fields under `game.`, each with its type, unit, uses (`filter`, `sort`), family and
+- **Fields:** 66 fields under `game.`, each with its type, unit, uses (`filter`, `sort`), family and
   whether it depends on the account, in the order a product lists them. `SCHEMA` gives their types
   as the engine's schema, for building snapshots, validating requests and finding what one reads.
-- **Filter types and sort keys:** 52 filter types and 21 sort keys, as definitions an engine
+- **Filter types and sort keys:** 53 filter types and 21 sort keys, as definitions an engine
   request takes as they are.
 - **Options:** for each filter type, the stored options its definition reads, with their kind,
   values, unit, bounds and default. Texts and controls belong to each product's editor.
-- **Normalizations:** times, sizes, kinds, ratings, display statuses, store categories, friends'
-  activity and prices, from a platform's raw values to a field's value or unknown.
+- **Normalizations:** times, sizes, kinds, ratings, display statuses, store categories, languages,
+  friends' activity and prices, from a platform's raw values to a field's value or unknown.
 - **Contract fixture:** `@open-gaming-tools/game-criteria/contract`, an invented library with
   filter, sort and source cases and the ids the engine gives for each, so a product can check it
   reads the catalog as this package does. The source cases join, filter and rank the library's games
@@ -91,6 +91,18 @@ not known reads as, and `OPTIONS.neglected` says the `days` it reads and their d
 `seasonalTheme` passes the games that fit a date of the year, by the words in their names and by
 what else is known of them. Its `theme` names the date: a product that offers today's puts that
 date's id there before it resolves.
+
+`gameLanguage` passes the games that come in a language, by their interface, subtitles or audio,
+any or all of the ones turned on:
+
+```ts
+const dubbed = { filter: "gameLanguage", options: { language: "pt-BR", audio: true } };
+```
+
+`languageValues` gives the fields it reads, from the platform's summary of each game's languages, a
+store's lists or both. What they do not say is unknown, so the game passes neither the condition nor
+its negation. `language` is one of the tags in `OPTIONS.gameLanguage`: a product that offers the
+platform's own language puts its tag there before it resolves.
 
 ## Versions
 

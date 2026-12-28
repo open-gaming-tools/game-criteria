@@ -65,6 +65,13 @@ const STORE_FIELDS = [
   "game.storeCategoryIds",
   "game.vr",
   "game.playModes",
+  "game.languages",
+  "game.interfaceLanguages",
+  "game.audioLanguages",
+  "game.subtitleLanguages",
+  "game.interfaceLanguagesComplete",
+  "game.audioLanguagesComplete",
+  "game.subtitleLanguagesComplete",
 ];
 
 // The dates a name says nothing about, and those that go by the name alone.

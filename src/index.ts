@@ -5,6 +5,7 @@ import type { FilterDefinition, SortDefinition } from "@santojon/resolver";
 import * as achievements from "./achievements";
 import * as activity from "./activity";
 import * as compatibility from "./compatibility";
+import * as languages from "./languages";
 import * as library from "./library";
 import type { StoredOption } from "./options";
 import * as seasonal from "./seasonal";
@@ -13,6 +14,12 @@ import * as storage from "./storage";
 import * as store from "./store";
 
 export { FIELDS, type Family, type GameField, SCHEMA, type Use } from "./fields";
+export {
+  type LanguageValues,
+  type ListedLanguages,
+  languageValues,
+  PLATFORM_LANGUAGES,
+} from "./languages";
 export {
   addedTime,
   deviceRating,
@@ -46,6 +53,7 @@ const FAMILY_FILTERS = {
   ...compatibility.FILTERS,
   ...storage.FILTERS,
   ...store.FILTERS,
+  ...languages.FILTERS,
   ...social.FILTERS,
   ...achievements.FILTERS,
   ...seasonal.FILTERS,
@@ -57,6 +65,7 @@ const FAMILY_OPTIONS: Readonly<Record<string, readonly StoredOption[]>> = {
   ...compatibility.OPTIONS,
   ...storage.OPTIONS,
   ...store.OPTIONS,
+  ...languages.OPTIONS,
   ...social.OPTIONS,
   ...achievements.OPTIONS,
   ...seasonal.OPTIONS,
@@ -118,6 +127,7 @@ const FILTER_ORDER: readonly (keyof typeof FAMILY_FILTERS)[] = [
   "parserCategories",
   "storeTag",
   "storeCategory",
+  "gameLanguage",
   "reviewScore",
   "releaseDate",
   "purchaseDate",

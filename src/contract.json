@@ -43,6 +43,13 @@
         "game.friendsOwning": 0,
         "game.friendsTrend": 10,
         "game.storeTags": ["1716", "4255", "Roguelike", "Shoot 'Em Up"],
+        "game.languages": ["en", "pt-BR"],
+        "game.interfaceLanguages": ["en", "pt-BR"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": ["en", "pt-BR"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.developers": ["Northwind Forge"],
         "game.publishers": ["Lumen House"],
         "game.collections": ["uc-with-hidden"],
@@ -87,6 +94,13 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en"],
+        "game.interfaceLanguages": ["en"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": ["en"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.developers": ["Iron Pine"],
         "game.publishers": ["Lumen House"],
         "game.collections": ["favorite"],
@@ -129,6 +143,7 @@
         "game.friendsTrend": 0,
         "game.price": 29.99,
         "game.discount": 40,
+        "game.languages": ["en", "pt-BR"],
         "game.developers": ["Northwind Forge"],
         "game.publishers": ["Northwind Forge"],
         "game.collections": ["uc-backlog"],
@@ -173,6 +188,7 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-PT"],
         "game.developers": ["Sable Bit"],
         "game.publishers": ["Sable Bit"],
         "game.collections": ["uc-couch"],
@@ -215,6 +231,8 @@
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
         "game.storeTags": ["19", "Ação"],
+        "game.interfaceLanguages": ["en", "pt-BR", "und-x-new"],
+        "game.subtitleLanguages": ["en"],
         "game.developers": ["Iron Pine"],
         "game.publishers": ["Iron Pine"],
         "game.collections": [],
@@ -257,6 +275,13 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-BR", "ja"],
+        "game.interfaceLanguages": ["en", "pt-BR", "ja"],
+        "game.audioLanguages": ["en", "pt-BR", "ja"],
+        "game.subtitleLanguages": ["en", "pt-BR", "ja"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.developers": ["Quiet Harbor"],
         "game.publishers": ["Lumen House"],
         "game.collections": ["favorite"],
@@ -294,6 +319,13 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-BR", "pt-PT", "ca"],
+        "game.interfaceLanguages": ["en", "pt-BR", "pt-PT", "ca"],
+        "game.audioLanguages": [],
+        "game.subtitleLanguages": [],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.developers": ["Sable Bit"],
         "game.publishers": ["Sable Bit"],
         "game.collections": [],
@@ -334,6 +366,10 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-PT", "ja"],
+        "game.interfaceLanguages": ["en", "pt-PT"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": ["en", "pt-PT"],
         "game.collections": ["uc-with-hidden"],
         "game.statusGroups": ["installed_idle"],
         "game.displayStatus": 11,
@@ -372,6 +408,13 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-BR", "ca"],
+        "game.interfaceLanguages": ["en"],
+        "game.audioLanguages": ["en", "pt-BR"],
+        "game.subtitleLanguages": ["en", "ca"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.collections": ["uc-backlog"],
         "game.statusGroups": ["installed_idle"],
         "game.displayStatus": 11,
@@ -1196,6 +1239,13 @@
         "game.storeCategoryIds": ["2", "38"],
         "game.storeTags": ["9", "Стратегия"],
         "game.playModes": ["any", "single", "coop", "online"],
+        "game.languages": ["en", "pt-BR"],
+        "game.interfaceLanguages": ["en", "pt-BR"],
+        "game.audioLanguages": ["en", "pt-BR"],
+        "game.subtitleLanguages": ["en", "pt-BR"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.franchise": "Meridian",
         "game.developers": ["Ash Works"],
         "game.publishers": ["Meridian Games"],
@@ -1245,6 +1295,7 @@
         "game.storeCategoryIds": ["2", "24", "39"],
         "game.storeTags": ["1664", "Головоломка"],
         "game.playModes": ["single", "local", "local_coop"],
+        "game.languages": ["en"],
         "game.franchise": "Signal Saga",
         "game.collections": [],
         "game.statusGroups": ["not_installed"],
@@ -1289,6 +1340,13 @@
         "game.storeCategories": ["Multi-player", "Shared/Split Screen PvP"],
         "game.storeCategoryIds": ["1", "24", "37"],
         "game.playModes": ["any", "multi", "local", "local_versus"],
+        "game.languages": ["en", "ja"],
+        "game.interfaceLanguages": ["en", "ja"],
+        "game.audioLanguages": ["ja"],
+        "game.subtitleLanguages": ["en"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.franchise": "Meridian Tales",
         "game.collections": [],
         "game.statusGroups": ["installed_idle"],
@@ -4684,6 +4742,389 @@
         1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
         3100000004, 3100000005, 3100000006, 1101, 1103, 1104, 3100000101
       ]
+    },
+    {
+      "name": "game language, some support in pt-BR",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": [1001, 1003, 1005, 1006, 1007, 1009, 1101]
+    },
+    {
+      "name": "game language, some support in pt-BR, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1002, 1004, 1008, 1102, 1103]
+    },
+    {
+      "name": "game language, pt-BR in every kind",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true,
+          "subtitles": true,
+          "audio": true,
+          "match": "all"
+        }
+      },
+      "ids": [1006, 1101]
+    },
+    {
+      "name": "game language, pt-BR in every kind, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true,
+          "subtitles": true,
+          "audio": true,
+          "match": "all"
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1004, 1007, 1008, 1009, 1102, 1103]
+    },
+    {
+      "name": "game language, subtitles or audio in pt-BR",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "subtitles": true,
+          "audio": true,
+          "match": "any"
+        }
+      },
+      "ids": [1001, 1006, 1009, 1101]
+    },
+    {
+      "name": "game language, subtitles or audio in pt-BR, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "subtitles": true,
+          "audio": true,
+          "match": "any"
+        },
+        "negate": true
+      },
+      "ids": [1002, 1004, 1007, 1008, 1102, 1103]
+    },
+    {
+      "name": "game language, subtitles and audio in pt-BR",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "subtitles": true,
+          "audio": true,
+          "match": "all"
+        }
+      },
+      "ids": [1006, 1101]
+    },
+    {
+      "name": "game language, subtitles and audio in pt-BR, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "subtitles": true,
+          "audio": true,
+          "match": "all"
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1004, 1007, 1008, 1009, 1102, 1103]
+    },
+    {
+      "name": "game language, interface in pt-BR",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true
+        }
+      },
+      "ids": [1001, 1005, 1006, 1007, 1101]
+    },
+    {
+      "name": "game language, interface in pt-BR, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true
+        },
+        "negate": true
+      },
+      "ids": [1002, 1004, 1008, 1009, 1102, 1103]
+    },
+    {
+      "name": "game language, audio in pt-BR, the others stored off",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": false,
+          "subtitles": false,
+          "audio": true
+        }
+      },
+      "ids": [1006, 1009, 1101]
+    },
+    {
+      "name": "game language, audio in pt-BR, the others stored off, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": false,
+          "subtitles": false,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1004, 1007, 1008, 1102, 1103]
+    },
+    {
+      "name": "game language, some support in pt-PT",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-PT",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": [1004, 1007, 1008]
+    },
+    {
+      "name": "game language, some support in pt-PT, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-PT",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1003, 1006, 1009, 1101, 1102, 1103]
+    },
+    {
+      "name": "game language, subtitles in pt-PT",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-PT",
+          "subtitles": true
+        }
+      },
+      "ids": [1008]
+    },
+    {
+      "name": "game language, subtitles in pt-PT, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-PT",
+          "subtitles": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1003, 1006, 1007, 1009, 1101, 1102, 1103]
+    },
+    {
+      "name": "game language, audio in ja",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ja",
+          "audio": true
+        }
+      },
+      "ids": [1006, 1103]
+    },
+    {
+      "name": "game language, audio in ja, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ja",
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1003, 1004, 1007, 1009, 1101, 1102]
+    },
+    {
+      "name": "game language, subtitles in ca",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ca",
+          "subtitles": true
+        }
+      },
+      "ids": [1009]
+    },
+    {
+      "name": "game language, subtitles in ca, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ca",
+          "subtitles": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1006, 1007, 1101, 1103]
+    },
+    {
+      "name": "game language, some support in ca",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ca",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": [1007, 1009]
+    },
+    {
+      "name": "game language, some support in ca, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ca",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1006, 1101, 1103]
+    },
+    {
+      "name": "game language, no kind",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR"
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, no kind, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR"
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, no language",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, no language, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, the platform language, not put in",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "current",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, the platform language, not put in, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "current",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, a language not named",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, a language not named, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": []
     }
   ],
   "sorts": [
@@ -5186,7 +5627,14 @@
         "game.storeCategories": ["Single-player", "Shared/Split Screen Co-op"],
         "game.storeCategoryIds": ["2", "24", "39"],
         "game.vr": "none",
-        "game.playModes": ["any", "single", "coop", "local", "local_coop"]
+        "game.playModes": ["any", "single", "coop", "local", "local_coop"],
+        "game.languages": ["en", "pt-BR"],
+        "game.interfaceLanguages": ["en", "pt-BR"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": ["en", "pt-BR"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true
       }
     },
     {
@@ -5203,7 +5651,14 @@
         "game.storeCategories": ["Multi-player", "Online PvP"],
         "game.storeCategoryIds": ["1", "36"],
         "game.vr": "supported",
-        "game.playModes": ["any", "multi", "online"]
+        "game.playModes": ["any", "multi", "online"],
+        "game.languages": ["en"],
+        "game.interfaceLanguages": ["en"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": [],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true
       }
     },
     {
@@ -5245,7 +5700,9 @@
         "game.storeCategories": ["Online Co-op"],
         "game.storeCategoryIds": ["38"],
         "game.vr": "supported",
-        "game.playModes": ["any", "coop", "online"]
+        "game.playModes": ["any", "coop", "online"],
+        "game.interfaceLanguages": ["en"],
+        "game.subtitleLanguages": ["en"]
       }
     },
     {
@@ -7065,6 +7522,83 @@
         }
       },
       "ids": [1102, 2202, 1103, 2203]
+    },
+    {
+      "name": "joined-game-language",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "gameLanguage",
+          "options": {
+            "language": "pt-BR",
+            "subtitles": true,
+            "audio": true
+          }
+        }
+      },
+      "ids": [1101, 2201]
+    },
+    {
+      "name": "joined-game-language-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "gameLanguage",
+          "options": {
+            "language": "pt-BR",
+            "subtitles": true,
+            "audio": true
+          },
+          "negate": true
+        }
+      },
+      "ids": [2202, 1103]
     },
     {
       "name": "joined-genres-blank",
