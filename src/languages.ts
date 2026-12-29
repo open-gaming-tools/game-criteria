@@ -83,12 +83,12 @@ const once = (languages: readonly string[]) => [...new Set(languages)];
 
 type List = readonly string[] | undefined;
 
-// Lists that lack a language the summary has are older than it, and what they leave out says
-// nothing.
-function older(summary: readonly string[], lists: readonly List[]): boolean {
-  if (lists.includes(undefined)) return false;
+// What the lists leave out says nothing when all three are empty, since a game comes in some
+// language, or when they lack a language of the summary, since they are then older than it.
+function speak(summary: readonly string[], lists: readonly List[]): boolean {
+  if (lists.includes(undefined)) return true;
   const listed = new Set(lists.flat());
-  return !summary.every((id) => listed.has(id));
+  return listed.size > 0 && summary.every((id) => listed.has(id));
 }
 
 const known = (list: List, complete: boolean) =>
@@ -98,7 +98,7 @@ const whole = (list: List, complete: boolean) => (list && complete ? true : unde
 
 /**
  * The language fields of a game, from the platform's summary, the languages it comes in with any
- * support, and from a store's lists. Either may be missing, an empty summary says nothing, and a
+ * support, and from a store's lists. Either may be missing, an empty summary or three empty lists say nothing, and a
  * tag the catalog does not name is kept as it is.
  * @since 0.4.0
  */
@@ -108,7 +108,7 @@ export function languageValues(
 ): LanguageValues {
   const { interface: texts, audio, subtitles } = store;
   const lists = [texts, audio, subtitles];
-  const complete = store.complete && !older(summary, lists);
+  const complete = store.complete && speak(summary, lists);
   const every = lists.every((list) => whole(list, complete));
   const some = [...summary, ...lists.flatMap((list) => list ?? [])];
   return {

@@ -177,6 +177,15 @@ describe("the language values", () => {
     expect(answers({ language: "ja", audio: true }, [values])).toEqual([undefined]);
   });
 
+  it("say nothing from three empty lists, kept as JSON or not", () => {
+    const empty = { at: 1, complete: true, interface: [], audio: [], subtitles: [] };
+    const games = [empty, JSON.parse(JSON.stringify(empty))].map((s) => languageValues([], s));
+    expect(games).toEqual([{}, {}]);
+    expect(answers({ language: "pt-BR", audio: true }, games)).toEqual([undefined, undefined]);
+    expect(answers({ language: "pt-BR", ...flags(KINDS) }, games)).toEqual([undefined, undefined]);
+    expect(languageValues(["en"], empty)).toEqual({ languages: ["en"] });
+  });
+
   it("leave a kind the store says nothing of unknown", () => {
     const values = languageValues(undefined, { complete: true, audio: [] });
     expect(values).toEqual({ audioLanguages: [], audioLanguagesComplete: true });
