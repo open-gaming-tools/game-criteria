@@ -126,4 +126,4 @@ Contributing, releases and security reports follow the organization's
 
 ## License
 
-MIT. See [PROVENANCE.md](PROVENANCE.md) for where the code comes from.
+MIT. See [NOTICE.md](NOTICE.md) for where the criteria come from.
