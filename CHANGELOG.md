@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0 - 2026-12-30
+
+- Enforce the repository settings and use the renovate preset
+- Seasonal theme and language filters, wider resolver range
+
 ## 0.3.0 - 2026-12-18
 
 - Add the unavailable status group
