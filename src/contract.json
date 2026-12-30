@@ -43,6 +43,13 @@
         "game.friendsOwning": 0,
         "game.friendsTrend": 10,
         "game.storeTags": ["1716", "4255", "Roguelike", "Shoot 'Em Up"],
+        "game.languages": ["en", "pt-BR"],
+        "game.interfaceLanguages": ["en", "pt-BR"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": ["en", "pt-BR"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.developers": ["Northwind Forge"],
         "game.publishers": ["Lumen House"],
         "game.collections": ["uc-with-hidden"],
@@ -87,6 +94,13 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en"],
+        "game.interfaceLanguages": ["en"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": ["en"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.developers": ["Iron Pine"],
         "game.publishers": ["Lumen House"],
         "game.collections": ["favorite"],
@@ -129,6 +143,7 @@
         "game.friendsTrend": 0,
         "game.price": 29.99,
         "game.discount": 40,
+        "game.languages": ["en", "pt-BR"],
         "game.developers": ["Northwind Forge"],
         "game.publishers": ["Northwind Forge"],
         "game.collections": ["uc-backlog"],
@@ -173,6 +188,7 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-PT"],
         "game.developers": ["Sable Bit"],
         "game.publishers": ["Sable Bit"],
         "game.collections": ["uc-couch"],
@@ -215,6 +231,8 @@
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
         "game.storeTags": ["19", "Ação"],
+        "game.interfaceLanguages": ["en", "pt-BR", "und-x-new"],
+        "game.subtitleLanguages": ["en"],
         "game.developers": ["Iron Pine"],
         "game.publishers": ["Iron Pine"],
         "game.collections": [],
@@ -257,6 +275,13 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-BR", "ja"],
+        "game.interfaceLanguages": ["en", "pt-BR", "ja"],
+        "game.audioLanguages": ["en", "pt-BR", "ja"],
+        "game.subtitleLanguages": ["en", "pt-BR", "ja"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.developers": ["Quiet Harbor"],
         "game.publishers": ["Lumen House"],
         "game.collections": ["favorite"],
@@ -294,6 +319,13 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-BR", "pt-PT", "ca"],
+        "game.interfaceLanguages": ["en", "pt-BR", "pt-PT", "ca"],
+        "game.audioLanguages": [],
+        "game.subtitleLanguages": [],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.developers": ["Sable Bit"],
         "game.publishers": ["Sable Bit"],
         "game.collections": [],
@@ -334,6 +366,10 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-PT", "ja"],
+        "game.interfaceLanguages": ["en", "pt-PT"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": ["en", "pt-PT"],
         "game.collections": ["uc-with-hidden"],
         "game.statusGroups": ["installed_idle"],
         "game.displayStatus": 11,
@@ -372,6 +408,13 @@
         "game.friendsPlayingNow": 0,
         "game.friendsOwning": 0,
         "game.friendsTrend": 0,
+        "game.languages": ["en", "pt-BR", "ca"],
+        "game.interfaceLanguages": ["en"],
+        "game.audioLanguages": ["en", "pt-BR"],
+        "game.subtitleLanguages": ["en", "ca"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.collections": ["uc-backlog"],
         "game.statusGroups": ["installed_idle"],
         "game.displayStatus": 11,
@@ -1196,6 +1239,13 @@
         "game.storeCategoryIds": ["2", "38"],
         "game.storeTags": ["9", "Стратегия"],
         "game.playModes": ["any", "single", "coop", "online"],
+        "game.languages": ["en", "pt-BR"],
+        "game.interfaceLanguages": ["en", "pt-BR"],
+        "game.audioLanguages": ["en", "pt-BR"],
+        "game.subtitleLanguages": ["en", "pt-BR"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.franchise": "Meridian",
         "game.developers": ["Ash Works"],
         "game.publishers": ["Meridian Games"],
@@ -1245,6 +1295,7 @@
         "game.storeCategoryIds": ["2", "24", "39"],
         "game.storeTags": ["1664", "Головоломка"],
         "game.playModes": ["single", "local", "local_coop"],
+        "game.languages": ["en"],
         "game.franchise": "Signal Saga",
         "game.collections": [],
         "game.statusGroups": ["not_installed"],
@@ -1289,6 +1340,13 @@
         "game.storeCategories": ["Multi-player", "Shared/Split Screen PvP"],
         "game.storeCategoryIds": ["1", "24", "37"],
         "game.playModes": ["any", "multi", "local", "local_versus"],
+        "game.languages": ["en", "ja"],
+        "game.interfaceLanguages": ["en", "ja"],
+        "game.audioLanguages": ["ja"],
+        "game.subtitleLanguages": ["en"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true,
         "game.franchise": "Meridian Tales",
         "game.collections": [],
         "game.statusGroups": ["installed_idle"],
@@ -4381,6 +4439,692 @@
         1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
         3100000004, 3100000005, 3100000006, 1101, 1104, 3100000101
       ]
+    },
+    {
+      "name": "seasonal theme, no date",
+      "condition": {
+        "filter": "seasonalTheme"
+      },
+      "ids": []
+    },
+    {
+      "name": "seasonal theme, no date, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal theme none",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "none"
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "seasonal theme none, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "none"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal gamer day by its words",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "gamer-day",
+          "tags": false
+        }
+      },
+      "ids": [3100000001, 3100000003, 3100000006]
+    },
+    {
+      "name": "seasonal gamer day by its words, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "gamer-day",
+          "tags": false
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000004, 3100000005, 1101,
+        1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal gamer day by its rest",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "gamer-day",
+          "words": "false"
+        }
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1007, 1008, 1010, 1015, 1016, 1017, 1019, 1020, 1021, 1022,
+        1023, 1025, 3100000001, 3100000003, 3100000004, 3100000005, 1101, 1103, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal gamer day by its rest, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "gamer-day",
+          "words": "false"
+        },
+        "negate": true
+      },
+      "ids": [1003, 1009, 1011, 1012, 1013, 1014, 1018, 1024, 3100000006, 1102, 1104]
+    },
+    {
+      "name": "seasonal gamer day",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "gamer-day"
+        }
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1007, 1008, 1010, 1015, 1016, 1017, 1019, 1020, 1021, 1022,
+        1023, 1025, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006, 1101, 1103,
+        3100000101
+      ]
+    },
+    {
+      "name": "seasonal gamer day, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "gamer-day"
+        },
+        "negate": true
+      },
+      "ids": [1003, 1009, 1011, 1012, 1013, 1014, 1018, 1024, 1102, 1104]
+    },
+    {
+      "name": "seasonal gamer day, both parts off",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "gamer-day",
+          "words": false,
+          "tags": false
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "seasonal gamer day, both parts off, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "gamer-day",
+          "words": false,
+          "tags": false
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal winter sale",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "winter-sale"
+        }
+      },
+      "ids": [1003, 1101]
+    },
+    {
+      "name": "seasonal winter sale, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "winter-sale"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal next fest",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "next-fest"
+        }
+      },
+      "ids": [1010]
+    },
+    {
+      "name": "seasonal next fest, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "next-fest"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1011, 1012, 1013, 1014, 1015, 1016,
+        1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003, 3100000004,
+        3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal dia de muertos",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "dia-de-muertos"
+        }
+      },
+      "ids": [1004, 1007, 1017, 1020, 1023]
+    },
+    {
+      "name": "seasonal dia de muertos, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "dia-de-muertos"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1005, 1006, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1018,
+        1019, 1021, 1022, 1024, 1025, 3100000001, 3100000003, 3100000004, 3100000005, 3100000006,
+        1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal lunar new year by its words",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "lunar-new-year",
+          "tags": false
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "seasonal lunar new year by its words, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "lunar-new-year",
+          "tags": false
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1102, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal couch co-op",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "couch-co-op"
+        }
+      },
+      "ids": [1102]
+    },
+    {
+      "name": "seasonal couch co-op, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "couch-co-op"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "seasonal diwali by store tag",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "diwali"
+        }
+      },
+      "ids": [1102]
+    },
+    {
+      "name": "seasonal diwali by store tag, negated",
+      "condition": {
+        "filter": "seasonalTheme",
+        "options": {
+          "theme": "diwali"
+        },
+        "negate": true
+      },
+      "ids": [
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015,
+        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 3100000001, 3100000003,
+        3100000004, 3100000005, 3100000006, 1101, 1103, 1104, 3100000101
+      ]
+    },
+    {
+      "name": "game language, some support in pt-BR",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": [1001, 1003, 1005, 1006, 1007, 1009, 1101]
+    },
+    {
+      "name": "game language, some support in pt-BR, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1002, 1004, 1008, 1102, 1103]
+    },
+    {
+      "name": "game language, pt-BR in every kind",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true,
+          "subtitles": true,
+          "audio": true,
+          "match": "all"
+        }
+      },
+      "ids": [1006, 1101]
+    },
+    {
+      "name": "game language, pt-BR in every kind, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true,
+          "subtitles": true,
+          "audio": true,
+          "match": "all"
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1004, 1007, 1008, 1009, 1102, 1103]
+    },
+    {
+      "name": "game language, subtitles or audio in pt-BR",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "subtitles": true,
+          "audio": true,
+          "match": "any"
+        }
+      },
+      "ids": [1001, 1006, 1009, 1101]
+    },
+    {
+      "name": "game language, subtitles or audio in pt-BR, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "subtitles": true,
+          "audio": true,
+          "match": "any"
+        },
+        "negate": true
+      },
+      "ids": [1002, 1004, 1007, 1008, 1102, 1103]
+    },
+    {
+      "name": "game language, subtitles and audio in pt-BR",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "subtitles": true,
+          "audio": true,
+          "match": "all"
+        }
+      },
+      "ids": [1006, 1101]
+    },
+    {
+      "name": "game language, subtitles and audio in pt-BR, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "subtitles": true,
+          "audio": true,
+          "match": "all"
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1004, 1007, 1008, 1009, 1102, 1103]
+    },
+    {
+      "name": "game language, interface in pt-BR",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true
+        }
+      },
+      "ids": [1001, 1005, 1006, 1007, 1101]
+    },
+    {
+      "name": "game language, interface in pt-BR, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": true
+        },
+        "negate": true
+      },
+      "ids": [1002, 1004, 1008, 1009, 1102, 1103]
+    },
+    {
+      "name": "game language, audio in pt-BR, the others stored off",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": false,
+          "subtitles": false,
+          "audio": true
+        }
+      },
+      "ids": [1006, 1009, 1101]
+    },
+    {
+      "name": "game language, audio in pt-BR, the others stored off, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR",
+          "interface": false,
+          "subtitles": false,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1004, 1007, 1008, 1102, 1103]
+    },
+    {
+      "name": "game language, some support in pt-PT",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-PT",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": [1004, 1007, 1008]
+    },
+    {
+      "name": "game language, some support in pt-PT, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-PT",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1003, 1006, 1009, 1101, 1102, 1103]
+    },
+    {
+      "name": "game language, subtitles in pt-PT",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-PT",
+          "subtitles": true
+        }
+      },
+      "ids": [1008]
+    },
+    {
+      "name": "game language, subtitles in pt-PT, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-PT",
+          "subtitles": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1003, 1006, 1007, 1009, 1101, 1102, 1103]
+    },
+    {
+      "name": "game language, audio in ja",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ja",
+          "audio": true
+        }
+      },
+      "ids": [1006, 1103]
+    },
+    {
+      "name": "game language, audio in ja, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ja",
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1003, 1004, 1007, 1009, 1101, 1102]
+    },
+    {
+      "name": "game language, subtitles in ca",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ca",
+          "subtitles": true
+        }
+      },
+      "ids": [1009]
+    },
+    {
+      "name": "game language, subtitles in ca, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ca",
+          "subtitles": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1006, 1007, 1101, 1103]
+    },
+    {
+      "name": "game language, some support in ca",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ca",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": [1007, 1009]
+    },
+    {
+      "name": "game language, some support in ca, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "ca",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": [1001, 1002, 1006, 1101, 1103]
+    },
+    {
+      "name": "game language, no kind",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR"
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, no kind, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt-BR"
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, no language",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, no language, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, the platform language, not put in",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "current",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, the platform language, not put in, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "current",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, a language not named",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "game language, a language not named, negated",
+      "condition": {
+        "filter": "gameLanguage",
+        "options": {
+          "language": "pt",
+          "interface": true,
+          "subtitles": true,
+          "audio": true
+        },
+        "negate": true
+      },
+      "ids": []
     }
   ],
   "sorts": [
@@ -4867,5 +5611,6184 @@
         1010, 1009, 1008, 1007, 1006, 1005, 1004, 1003, 1002, 1001, 1102
       ]
     }
-  ]
+  ],
+  "outside": [
+    {
+      "id": 2201,
+      "values": {
+        "game.appId": 2201,
+        "game.inLibrary": false,
+        "game.name": "Lichen Court",
+        "game.sortName": "Lichen Court",
+        "game.price": 15,
+        "game.discount": 50,
+        "game.originalPrice": 30,
+        "game.genres": ["RPG", "Puzzle"],
+        "game.storeCategories": ["Single-player", "Shared/Split Screen Co-op"],
+        "game.storeCategoryIds": ["2", "24", "39"],
+        "game.vr": "none",
+        "game.playModes": ["any", "single", "coop", "local", "local_coop"],
+        "game.languages": ["en", "pt-BR"],
+        "game.interfaceLanguages": ["en", "pt-BR"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": ["en", "pt-BR"],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true
+      }
+    },
+    {
+      "id": 2202,
+      "values": {
+        "game.appId": 2202,
+        "game.inLibrary": false,
+        "game.name": "Meadow Rook",
+        "game.sortName": "Meadow Rook",
+        "game.price": 40,
+        "game.discount": 0,
+        "game.originalPrice": 40,
+        "game.genres": ["Strategy"],
+        "game.storeCategories": ["Multi-player", "Online PvP"],
+        "game.storeCategoryIds": ["1", "36"],
+        "game.vr": "supported",
+        "game.playModes": ["any", "multi", "online"],
+        "game.languages": ["en"],
+        "game.interfaceLanguages": ["en"],
+        "game.audioLanguages": ["en"],
+        "game.subtitleLanguages": [],
+        "game.interfaceLanguagesComplete": true,
+        "game.audioLanguagesComplete": true,
+        "game.subtitleLanguagesComplete": true
+      }
+    },
+    {
+      "id": 2203,
+      "values": {
+        "game.appId": 2203,
+        "game.inLibrary": false,
+        "game.name": "Nettle Parade",
+        "game.sortName": "Nettle Parade",
+        "game.price": 0,
+        "game.discount": 0,
+        "game.genres": ["Action"],
+        "game.storeCategories": ["Single-player"],
+        "game.storeCategoryIds": ["2"],
+        "game.vr": "none",
+        "game.playModes": ["any", "single"]
+      }
+    },
+    {
+      "id": 2204,
+      "values": {
+        "game.appId": 2204,
+        "game.inLibrary": false,
+        "game.name": "Opal Semaphore",
+        "game.sortName": "Opal Semaphore",
+        "game.price": 9,
+        "game.discount": 25,
+        "game.originalPrice": 12
+      }
+    },
+    {
+      "id": 2205,
+      "values": {
+        "game.appId": 2205,
+        "game.inLibrary": false,
+        "game.name": "Plover Station",
+        "game.sortName": "Plover Station",
+        "game.genres": ["RPG"],
+        "game.storeCategories": ["Online Co-op"],
+        "game.storeCategoryIds": ["38"],
+        "game.vr": "supported",
+        "game.playModes": ["any", "coop", "online"],
+        "game.interfaceLanguages": ["en"],
+        "game.subtitleLanguages": ["en"]
+      }
+    },
+    {
+      "id": 2206,
+      "values": {
+        "game.appId": 2206,
+        "game.inLibrary": false
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "union-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 1102, 1003, 1103]
+    },
+    {
+      "name": "union-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 2201, 1003, 2204, 1102, 2203]
+    },
+    {
+      "name": "union-outside",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "fresh",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2204, 2201, 2206]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "soon",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2206, 2201, 2203]
+            }
+          }
+        ]
+      },
+      "ids": [2204, 2206, 2201, 2203]
+    },
+    {
+      "name": "union-library-membership",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ]
+      },
+      "ids": [1003, 2205, 2201, 1101, 2206, 2202]
+    },
+    {
+      "name": "union-empty-child",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "nothing",
+              "policy": {
+                "membership": "library"
+              },
+              "items": []
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 1003, 1102]
+    },
+    {
+      "name": "union-empty-child-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "nothing",
+              "policy": {
+                "membership": "library"
+              },
+              "items": []
+            }
+          }
+        ]
+      },
+      "ids": [2201, 1003, 2204, 2203]
+    },
+    {
+      "name": "union-filter-child",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "filter",
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              },
+              "sort": {
+                "keys": "alphabetical"
+              }
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 2201, 1103, 1003, 2204, 2203]
+    },
+    {
+      "name": "union-price-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "price_low"
+      },
+      "ids": [1102, 1003, 1101, 1103]
+    },
+    {
+      "name": "union-price-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "price_low"
+      },
+      "ids": [1102, 2201, 1003, 1101, 2202, 2206, 2205]
+    },
+    {
+      "name": "union-discount-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "discount_high"
+      },
+      "ids": [1101, 2201, 1003, 2204, 1102, 2203]
+    },
+    {
+      "name": "union-original-price-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "original_price_high"
+      },
+      "ids": [1101, 2201, 1102, 2204, 1003, 2203]
+    },
+    {
+      "name": "union-name-reversed-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "alphabetical",
+        "reverse": true
+      },
+      "ids": [2204, 2203, 2201, 1003, 1102, 1101]
+    },
+    {
+      "name": "union-source-order-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "source_order"
+      },
+      "ids": [1101, 1003, 1102, 1103]
+    },
+    {
+      "name": "union-source-order-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "source_order"
+      },
+      "ids": [1101, 1003, 1102, 2201, 2204, 2203]
+    },
+    {
+      "name": "union-child-pick-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            },
+            "sort": {
+              "keys": "price_low"
+            },
+            "limit": 2
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "ids": [2203, 1101, 2204, 1003, 1102]
+    },
+    {
+      "name": "intersection-library",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 1102]
+    },
+    {
+      "name": "intersection-library-swapped",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "ids": [1102, 1101]
+    },
+    {
+      "name": "intersection-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ]
+      },
+      "ids": [2201, 1101, 2202]
+    },
+    {
+      "name": "intersection-outside",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "fresh",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2204, 2201, 2206]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "soon",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2206, 2201, 2203]
+            }
+          }
+        ]
+      },
+      "ids": [2201, 2206]
+    },
+    {
+      "name": "intersection-three-children",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ]
+      },
+      "ids": [2201, 2202]
+    },
+    {
+      "name": "intersection-library-membership",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          }
+        ]
+      },
+      "ids": [1101]
+    },
+    {
+      "name": "intersection-filter-child",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "filter",
+              "condition": {
+                "filter": "discount",
+                "options": {
+                  "minDiscount": 25
+                }
+              },
+              "sort": {
+                "keys": "alphabetical"
+              }
+            }
+          }
+        ]
+      },
+      "ids": [1003]
+    },
+    {
+      "name": "intersection-empty-child",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "nothing",
+              "policy": {
+                "membership": "library"
+              },
+              "items": []
+            }
+          }
+        ]
+      },
+      "ids": []
+    },
+    {
+      "name": "intersection-empty-child-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "nothing",
+              "policy": {
+                "membership": "library"
+              },
+              "items": []
+            }
+          }
+        ]
+      },
+      "ids": []
+    },
+    {
+      "name": "intersection-name-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "alphabetical"
+      },
+      "ids": [1101, 2201, 2202]
+    },
+    {
+      "name": "nested-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "composite",
+              "combine": "intersection",
+              "children": [
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "saved",
+                    "policy": {
+                      "membership": "library"
+                    },
+                    "items": [1101, 1003, 1102]
+                  }
+                },
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "queue",
+                    "policy": {
+                      "membership": "library"
+                    },
+                    "items": [1102, 1103, 1101]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 1102, 1103, 1104]
+    },
+    {
+      "name": "nested-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "composite",
+              "combine": "intersection",
+              "children": [
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "offers",
+                    "policy": {
+                      "membership": "given"
+                    },
+                    "items": [2201, 1003, 2204, 2203]
+                  }
+                },
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "wished",
+                    "policy": {
+                      "membership": "given"
+                    },
+                    "items": [2205, 2201, 1101, 2206, 2202]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ]
+      },
+      "ids": [2201, 1101, 1003, 1102]
+    },
+    {
+      "name": "nested-union-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "composite",
+              "combine": "union",
+              "children": [
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "saved",
+                    "policy": {
+                      "membership": "library"
+                    },
+                    "items": [1101, 1003, 1102]
+                  }
+                },
+                {
+                  "source": {
+                    "kind": "provided",
+                    "id": "offers",
+                    "policy": {
+                      "membership": "given"
+                    },
+                    "items": [2201, 1003, 2204, 2203]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ]
+      },
+      "ids": [1101, 2201]
+    },
+    {
+      "name": "child-filter-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          }
+        }
+      },
+      "ids": [1101, 1103]
+    },
+    {
+      "name": "child-filter-library-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "queue",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1102, 1103, 1101]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [1003, 1102]
+    },
+    {
+      "name": "child-filter-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "discount",
+          "options": {
+            "minDiscount": 40
+          }
+        }
+      },
+      "ids": [1101, 2201, 1003]
+    },
+    {
+      "name": "child-filter-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [1003, 2206, 1102, 2202]
+    },
+    {
+      "name": "child-filter-installed-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "installed"
+        }
+      },
+      "ids": [1101]
+    },
+    {
+      "name": "child-filter-installed-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "installed",
+          "negate": true
+        }
+      },
+      "ids": [1003, 2201, 1102, 2204, 2203]
+    },
+    {
+      "name": "child-filter-hidden-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "hidden",
+          "options": {
+            "mode": "exclude"
+          }
+        }
+      },
+      "ids": [1101, 2201, 1003, 2204, 1102, 2203]
+    },
+    {
+      "name": "child-filter-name-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "nameIncludes",
+          "options": {
+            "text": "RO"
+          }
+        }
+      },
+      "ids": [1102, 2202]
+    },
+    {
+      "name": "child-filter-name-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "nameIncludes",
+          "options": {
+            "text": "RO"
+          },
+          "negate": true
+        }
+      },
+      "ids": [1101, 2205, 1003, 2201, 2206]
+    },
+    {
+      "name": "child-filter-store-category-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "storeCategory",
+          "options": {
+            "ids": ["2"]
+          }
+        }
+      },
+      "ids": [1101, 2201, 1102]
+    },
+    {
+      "name": "child-filter-both-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203],
+              "childFilter": {
+                "filter": "priceRange",
+                "options": {
+                  "maxPrice": 10
+                }
+              }
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "discount",
+          "options": {
+            "minDiscount": 25
+          }
+        }
+      },
+      "ids": [1101, 2204, 1003]
+    },
+    {
+      "name": "child-filter-intersection-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          }
+        }
+      },
+      "ids": [2201, 1101]
+    },
+    {
+      "name": "joined-discount",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "discount",
+          "options": {
+            "minDiscount": 25
+          }
+        }
+      },
+      "ids": [1101, 2201, 2204]
+    },
+    {
+      "name": "joined-discount-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "discount",
+          "options": {
+            "minDiscount": 25
+          },
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 2203]
+    },
+    {
+      "name": "joined-price",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "priceRange",
+          "options": {
+            "maxPrice": 15
+          }
+        }
+      },
+      "ids": [2201, 1102, 2203, 2204]
+    },
+    {
+      "name": "joined-price-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "priceRange",
+          "options": {
+            "maxPrice": 15
+          },
+          "negate": true
+        }
+      },
+      "ids": [1101, 2202]
+    },
+    {
+      "name": "joined-vr",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "vrSupport"
+        }
+      },
+      "ids": [1102, 2202, 1103, 2205]
+    },
+    {
+      "name": "joined-vr-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "vrSupport",
+          "negate": true
+        }
+      },
+      "ids": [1101, 2201, 2203]
+    },
+    {
+      "name": "joined-genres",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          }
+        }
+      },
+      "ids": [1101, 2201, 1103, 2205]
+    },
+    {
+      "name": "joined-genres-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 2203]
+    },
+    {
+      "name": "joined-categories",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "categories",
+          "options": {
+            "categories": ["Single-player"]
+          }
+        }
+      },
+      "ids": [1101, 2201, 1102, 2203]
+    },
+    {
+      "name": "joined-categories-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "categories",
+          "options": {
+            "categories": ["Single-player"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [2202, 1103, 2205]
+    },
+    {
+      "name": "joined-play-modes",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "multiplayerType",
+          "options": {
+            "kind": "coop"
+          }
+        }
+      },
+      "ids": [1101, 2201, 2205]
+    },
+    {
+      "name": "joined-play-modes-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "multiplayerType",
+          "options": {
+            "kind": "coop"
+          },
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 1103, 2203]
+    },
+    {
+      "name": "joined-game-language",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "gameLanguage",
+          "options": {
+            "language": "pt-BR",
+            "subtitles": true,
+            "audio": true
+          }
+        }
+      },
+      "ids": [1101, 2201]
+    },
+    {
+      "name": "joined-game-language-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "gameLanguage",
+          "options": {
+            "language": "pt-BR",
+            "subtitles": true,
+            "audio": true
+          },
+          "negate": true
+        }
+      },
+      "ids": [2202, 1103]
+    },
+    {
+      "name": "joined-genres-blank",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres"
+        }
+      },
+      "ids": [1101, 2201, 1102, 2202, 1103, 2203, 1104, 2204, 2205, 2206]
+    },
+    {
+      "name": "joined-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          }
+        }
+      },
+      "ids": [1101, 1103]
+    },
+    {
+      "name": "joined-library-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "genres",
+          "options": {
+            "genres": ["rpg"]
+          },
+          "negate": true
+        }
+      },
+      "ids": [1102]
+    },
+    {
+      "name": "joined-intersection-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "priceRange",
+          "options": {
+            "maxPrice": 30
+          }
+        }
+      },
+      "ids": [2201, 1101]
+    },
+    {
+      "name": "joined-intersection-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "filter": "priceRange",
+          "options": {
+            "maxPrice": 30
+          },
+          "negate": true
+        }
+      },
+      "ids": [2202]
+    },
+    {
+      "name": "joined-any",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "any",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ]
+        }
+      },
+      "ids": [1101, 2201, 1103, 2204, 2205]
+    },
+    {
+      "name": "joined-any-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "any",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ],
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 2203]
+    },
+    {
+      "name": "joined-all",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "all",
+          "conditions": [
+            {
+              "filter": "priceRange",
+              "options": {
+                "maxPrice": 20
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ]
+        }
+      },
+      "ids": [2201]
+    },
+    {
+      "name": "joined-all-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "all",
+          "conditions": [
+            {
+              "filter": "priceRange",
+              "options": {
+                "maxPrice": 20
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ],
+          "negate": true
+        }
+      },
+      "ids": [1101, 1102, 2202, 2203]
+    },
+    {
+      "name": "joined-in-library",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "field": "game.inLibrary",
+          "operator": "equals",
+          "value": false
+        }
+      },
+      "ids": [2201, 2202, 2203, 2204, 2205, 2206]
+    },
+    {
+      "name": "weighted-library",
+      "source": {
+        "kind": "filter",
+        "condition": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 40
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "installed"
+            }
+          ],
+          "weights": [2, 1, 1],
+          "threshold": 2
+        },
+        "sort": {
+          "keys": "alphabetical"
+        }
+      },
+      "ids": [1101, 1003, 1103]
+    },
+    {
+      "name": "weighted-library-above",
+      "source": {
+        "kind": "filter",
+        "condition": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 40
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "installed"
+            }
+          ],
+          "weights": [2, 1, 1],
+          "threshold": 3
+        },
+        "sort": {
+          "keys": "alphabetical"
+        }
+      },
+      "ids": [1101]
+    },
+    {
+      "name": "weighted-library-negative",
+      "source": {
+        "kind": "filter",
+        "condition": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 40
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "installed"
+            }
+          ],
+          "weights": [2, 1, -1],
+          "threshold": 2
+        },
+        "sort": {
+          "keys": "alphabetical"
+        }
+      },
+      "ids": [1101, 1003]
+    },
+    {
+      "name": "weighted-library-unknown",
+      "source": {
+        "kind": "filter",
+        "condition": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "field": "game.metacritic",
+              "operator": "greaterThanOrEqual",
+              "value": 80
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ],
+          "weights": [1, 1],
+          "threshold": 1
+        },
+        "sort": {
+          "keys": "alphabetical"
+        }
+      },
+      "ids": [1101, 1001, 1003, 1103, 1006, 1015, 1019]
+    },
+    {
+      "name": "weighted-child-filter-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ],
+          "weights": [1, 1],
+          "threshold": 1
+        }
+      },
+      "ids": [1101, 2205, 1003, 2201]
+    },
+    {
+      "name": "weighted-child-filter-mixed-above",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            }
+          ],
+          "weights": [1, 1],
+          "threshold": 2
+        }
+      },
+      "ids": [1101, 2201]
+    },
+    {
+      "name": "weighted-reached",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "multiplayerType",
+              "options": {
+                "kind": "coop"
+              }
+            }
+          ],
+          "weights": [2, 1, 1],
+          "threshold": 2
+        }
+      },
+      "ids": [1101, 2201, 2204, 2205]
+    },
+    {
+      "name": "weighted-above",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "multiplayerType",
+              "options": {
+                "kind": "coop"
+              }
+            }
+          ],
+          "weights": [2, 1, 1],
+          "threshold": 3
+        }
+      },
+      "ids": [1101, 2201]
+    },
+    {
+      "name": "weighted-above-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "multiplayerType",
+              "options": {
+                "kind": "coop"
+              }
+            }
+          ],
+          "weights": [2, 1, 1],
+          "threshold": 3,
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 2203]
+    },
+    {
+      "name": "weighted-top",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "multiplayerType",
+              "options": {
+                "kind": "coop"
+              }
+            }
+          ],
+          "weights": [2, 1, 1],
+          "threshold": 4
+        }
+      },
+      "ids": [1101, 2201]
+    },
+    {
+      "name": "weighted-top-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "multiplayerType",
+              "options": {
+                "kind": "coop"
+              }
+            }
+          ],
+          "weights": [2, 1, 1],
+          "threshold": 4,
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 1103, 2203]
+    },
+    {
+      "name": "weighted-past-every-weight",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "multiplayerType",
+              "options": {
+                "kind": "coop"
+              }
+            }
+          ],
+          "weights": [2, 1, 1],
+          "threshold": 5
+        }
+      },
+      "ids": []
+    },
+    {
+      "name": "weighted-past-every-weight-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "discount",
+              "options": {
+                "minDiscount": 25
+              }
+            },
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "multiplayerType",
+              "options": {
+                "kind": "coop"
+              }
+            }
+          ],
+          "weights": [2, 1, 1],
+          "threshold": 5,
+          "negate": true
+        }
+      },
+      "ids": [1101, 2201, 1102, 2202, 1103, 2203, 1104, 2204, 2205, 2206]
+    },
+    {
+      "name": "weighted-negative",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "vrSupport"
+            }
+          ],
+          "weights": [2, -1],
+          "threshold": 1
+        }
+      },
+      "ids": [1101, 2201, 1103, 2205]
+    },
+    {
+      "name": "weighted-negative-zero",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "vrSupport"
+            }
+          ],
+          "weights": [2, -1],
+          "threshold": 0
+        }
+      },
+      "ids": [1101, 2201, 1103, 2203, 2205]
+    },
+    {
+      "name": "weighted-negative-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "stock",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1102, 1103, 1104]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "away",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 2202, 2203, 2204, 2205, 2206]
+            }
+          }
+        ],
+        "joinedFilter": {
+          "match": "weighted",
+          "conditions": [
+            {
+              "filter": "genres",
+              "options": {
+                "genres": ["rpg"]
+              }
+            },
+            {
+              "filter": "vrSupport"
+            }
+          ],
+          "weights": [2, -1],
+          "threshold": 1,
+          "negate": true
+        }
+      },
+      "ids": [1102, 2202, 2203]
+    },
+    {
+      "name": "ranking-library",
+      "source": {
+        "kind": "provided",
+        "id": "shelf",
+        "policy": {
+          "membership": "library"
+        },
+        "items": [1104, 1103, 1102, 1101]
+      },
+      "sort": {
+        "keys": "deals"
+      },
+      "rankings": {
+        "deals": {
+          "preferred": [
+            {
+              "condition": {
+                "field": "game.price",
+                "operator": "lessThanOrEqual",
+                "value": 15
+              },
+              "weight": 2
+            },
+            {
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              }
+            },
+            {
+              "condition": {
+                "filter": "multiplayerType",
+                "options": {
+                  "kind": "coop"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ids": [1102, 1101, 1103, 1104]
+    },
+    {
+      "name": "ranking-library-reversed",
+      "source": {
+        "kind": "provided",
+        "id": "shelf",
+        "policy": {
+          "membership": "library"
+        },
+        "items": [1104, 1103, 1102, 1101]
+      },
+      "sort": {
+        "keys": "deals",
+        "reverse": true
+      },
+      "rankings": {
+        "deals": {
+          "preferred": [
+            {
+              "condition": {
+                "field": "game.price",
+                "operator": "lessThanOrEqual",
+                "value": 15
+              },
+              "weight": 2
+            },
+            {
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              }
+            },
+            {
+              "condition": {
+                "filter": "multiplayerType",
+                "options": {
+                  "kind": "coop"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ids": [1104, 1103, 1102, 1101]
+    },
+    {
+      "name": "ranking-mixed",
+      "source": {
+        "kind": "provided",
+        "id": "mixed",
+        "policy": {
+          "membership": "given"
+        },
+        "items": [1101, 2201, 1102, 2202, 1103, 2203, 1104, 2204, 2205, 2206]
+      },
+      "sort": {
+        "keys": "deals"
+      },
+      "rankings": {
+        "deals": {
+          "preferred": [
+            {
+              "condition": {
+                "field": "game.price",
+                "operator": "lessThanOrEqual",
+                "value": 15
+              },
+              "weight": 2
+            },
+            {
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              }
+            },
+            {
+              "condition": {
+                "filter": "multiplayerType",
+                "options": {
+                  "kind": "coop"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ids": [2201, 2205, 1101, 1102, 2203, 2204, 1103, 1104, 2206, 2202]
+    },
+    {
+      "name": "ranking-mixed-reversed",
+      "source": {
+        "kind": "provided",
+        "id": "mixed",
+        "policy": {
+          "membership": "given"
+        },
+        "items": [1101, 2201, 1102, 2202, 1103, 2203, 1104, 2204, 2205, 2206]
+      },
+      "sort": {
+        "keys": "deals",
+        "reverse": true
+      },
+      "rankings": {
+        "deals": {
+          "preferred": [
+            {
+              "condition": {
+                "field": "game.price",
+                "operator": "lessThanOrEqual",
+                "value": 15
+              },
+              "weight": 2
+            },
+            {
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              }
+            },
+            {
+              "condition": {
+                "filter": "multiplayerType",
+                "options": {
+                  "kind": "coop"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ids": [2202, 1104, 2206, 1103, 1101, 1102, 2203, 2204, 2205, 2201]
+    },
+    {
+      "name": "ranking-then-name-mixed",
+      "source": {
+        "kind": "provided",
+        "id": "mixed",
+        "policy": {
+          "membership": "given"
+        },
+        "items": [1101, 2201, 1102, 2202, 1103, 2203, 1104, 2204, 2205, 2206]
+      },
+      "sort": {
+        "keys": ["deals", "alphabetical"]
+      },
+      "rankings": {
+        "deals": {
+          "preferred": [
+            {
+              "condition": {
+                "field": "game.price",
+                "operator": "lessThanOrEqual",
+                "value": 15
+              },
+              "weight": 2
+            },
+            {
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              }
+            },
+            {
+              "condition": {
+                "filter": "multiplayerType",
+                "options": {
+                  "kind": "coop"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ids": [2201, 2205, 1101, 1102, 2203, 2204, 1103, 2206, 1104, 2202]
+    },
+    {
+      "name": "ranking-then-name-reversed-mixed",
+      "source": {
+        "kind": "provided",
+        "id": "mixed",
+        "policy": {
+          "membership": "given"
+        },
+        "items": [1101, 2201, 1102, 2202, 1103, 2203, 1104, 2204, 2205, 2206]
+      },
+      "sort": {
+        "keys": ["deals", "alphabetical"],
+        "reverse": [false, true]
+      },
+      "rankings": {
+        "deals": {
+          "preferred": [
+            {
+              "condition": {
+                "field": "game.price",
+                "operator": "lessThanOrEqual",
+                "value": 15
+              },
+              "weight": 2
+            },
+            {
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              }
+            },
+            {
+              "condition": {
+                "filter": "multiplayerType",
+                "options": {
+                  "kind": "coop"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ids": [2201, 2205, 2204, 2203, 1102, 1101, 1103, 1104, 2206, 2202]
+    },
+    {
+      "name": "ranking-negative-mixed",
+      "source": {
+        "kind": "provided",
+        "id": "mixed",
+        "policy": {
+          "membership": "given"
+        },
+        "items": [1101, 2201, 1102, 2202, 1103, 2203, 1104, 2204, 2205, 2206]
+      },
+      "sort": {
+        "keys": "flat"
+      },
+      "rankings": {
+        "flat": {
+          "preferred": [
+            {
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              },
+              "weight": 1
+            },
+            {
+              "condition": {
+                "field": "game.vr",
+                "operator": "isAnyOf",
+                "value": ["supported", "only"]
+              },
+              "weight": -1
+            }
+          ]
+        }
+      },
+      "ids": [1101, 2201, 1103, 2203, 2205, 1104, 2204, 2206, 1102, 2202]
+    },
+    {
+      "name": "ranking-union-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "deals"
+      },
+      "rankings": {
+        "deals": {
+          "preferred": [
+            {
+              "condition": {
+                "field": "game.price",
+                "operator": "lessThanOrEqual",
+                "value": 15
+              },
+              "weight": 2
+            },
+            {
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              }
+            },
+            {
+              "condition": {
+                "filter": "multiplayerType",
+                "options": {
+                  "kind": "coop"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ids": [2201, 2205, 1101, 1102, 2206, 1003, 2202]
+    },
+    {
+      "name": "ranking-intersection-mixed-reversed",
+      "source": {
+        "kind": "composite",
+        "combine": "intersection",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "picks",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [1101, 2202, 2201, 1103]
+            }
+          }
+        ]
+      },
+      "sort": {
+        "keys": "deals",
+        "reverse": true
+      },
+      "rankings": {
+        "deals": {
+          "preferred": [
+            {
+              "condition": {
+                "field": "game.price",
+                "operator": "lessThanOrEqual",
+                "value": 15
+              },
+              "weight": 2
+            },
+            {
+              "condition": {
+                "filter": "genres",
+                "options": {
+                  "genres": ["rpg"]
+                }
+              }
+            },
+            {
+              "condition": {
+                "filter": "multiplayerType",
+                "options": {
+                  "kind": "coop"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "ids": [2202, 1101, 2201]
+    },
+    {
+      "name": "child-filter-seasonal-sale-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "winter-sale"
+          }
+        }
+      },
+      "ids": [1101, 2201, 1003, 2204]
+    },
+    {
+      "name": "child-filter-seasonal-sale-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "offers",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2201, 1003, 2204, 2203]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "winter-sale"
+          },
+          "negate": true
+        }
+      },
+      "ids": [1102, 2203]
+    },
+    {
+      "name": "child-filter-seasonal-modes-mixed",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "couch-co-op"
+          }
+        }
+      },
+      "ids": [1102, 2201]
+    },
+    {
+      "name": "child-filter-seasonal-modes-mixed-negated",
+      "source": {
+        "kind": "composite",
+        "combine": "union",
+        "children": [
+          {
+            "source": {
+              "kind": "provided",
+              "id": "saved",
+              "policy": {
+                "membership": "library"
+              },
+              "items": [1101, 1003, 1102]
+            }
+          },
+          {
+            "source": {
+              "kind": "provided",
+              "id": "wished",
+              "policy": {
+                "membership": "given"
+              },
+              "items": [2205, 2201, 1101, 2206, 2202]
+            }
+          }
+        ],
+        "childFilter": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "couch-co-op"
+          },
+          "negate": true
+        }
+      },
+      "ids": [1101, 2205, 1003, 2206, 2202]
+    }
+  ],
+  "seasonal": {
+    "games": [
+      {
+        "id": 2301,
+        "values": {
+          "game.appId": 2301,
+          "game.inLibrary": true,
+          "game.name": "Reindeer Ledger",
+          "game.sortName": "Reindeer Ledger"
+        }
+      },
+      {
+        "id": 2302,
+        "values": {
+          "game.appId": 2302,
+          "game.inLibrary": true,
+          "game.name": "NATAL na Várzea",
+          "game.sortName": "NATAL na Várzea"
+        }
+      },
+      {
+        "id": 2303,
+        "values": {
+          "game.appId": 2303,
+          "game.inLibrary": true,
+          "game.name": "Natalie's Compass",
+          "game.sortName": "Natalie's Compass"
+        }
+      },
+      {
+        "id": 2304,
+        "values": {
+          "game.appId": 2304,
+          "game.inLibrary": true,
+          "game.name": "Frevo Cartographer",
+          "game.sortName": "Frevo Cartographer"
+        }
+      },
+      {
+        "id": 2305,
+        "values": {
+          "game.appId": 2305,
+          "game.inLibrary": true,
+          "game.name": "Futebol de Varanda",
+          "game.sortName": "Futebol de Varanda"
+        }
+      },
+      {
+        "id": 2306,
+        "values": {
+          "game.appId": 2306,
+          "game.inLibrary": true,
+          "game.name": "Cupido Postal Office",
+          "game.sortName": "Cupido Postal Office"
+        }
+      },
+      {
+        "id": 2307,
+        "values": {
+          "game.appId": 2307,
+          "game.inLibrary": true,
+          "game.name": "Amor e Encontro na Serra",
+          "game.sortName": "Amor e Encontro na Serra"
+        }
+      },
+      {
+        "id": 2308,
+        "values": {
+          "game.appId": 2308,
+          "game.inLibrary": true,
+          "game.name": "Love Parcel Express",
+          "game.sortName": "Love Parcel Express"
+        }
+      },
+      {
+        "id": 2309,
+        "values": {
+          "game.appId": 2309,
+          "game.inLibrary": true,
+          "game.name": "Love Ferry Express",
+          "game.sortName": "Love Ferry Express",
+          "game.playModes": ["coop"]
+        }
+      },
+      {
+        "id": 2310,
+        "values": {
+          "game.appId": 2310,
+          "game.inLibrary": true,
+          "game.name": "Forró no Quintal Lunar",
+          "game.sortName": "Forró no Quintal Lunar"
+        }
+      },
+      {
+        "id": 2311,
+        "values": {
+          "game.appId": 2311,
+          "game.inLibrary": true,
+          "game.name": "Rio and the Amazon Ferry",
+          "game.sortName": "Rio and the Amazon Ferry"
+        }
+      },
+      {
+        "id": 2312,
+        "values": {
+          "game.appId": 2312,
+          "game.inLibrary": true,
+          "game.name": "Rio Tramway",
+          "game.sortName": "Rio Tramway"
+        }
+      },
+      {
+        "id": 2313,
+        "values": {
+          "game.appId": 2313,
+          "game.inLibrary": true,
+          "game.name": "American Fireworks Depot",
+          "game.sortName": "American Fireworks Depot"
+        }
+      },
+      {
+        "id": 2314,
+        "values": {
+          "game.appId": 2314,
+          "game.inLibrary": true,
+          "game.name": "Bruxa do Farol",
+          "game.sortName": "Bruxa do Farol"
+        }
+      },
+      {
+        "id": 2315,
+        "values": {
+          "game.appId": 2315,
+          "game.inLibrary": true,
+          "game.name": "Brinquedo Perdido na Lua",
+          "game.sortName": "Brinquedo Perdido na Lua"
+        }
+      },
+      {
+        "id": 2316,
+        "values": {
+          "game.appId": 2316,
+          "game.inLibrary": true,
+          "game.name": "Mom's Paper Garden",
+          "game.sortName": "Mom's Paper Garden"
+        }
+      },
+      {
+        "id": 2317,
+        "values": {
+          "game.appId": 2317,
+          "game.inLibrary": true,
+          "game.name": "Pascoa em Familia Rocha",
+          "game.sortName": "Pascoa em Familia Rocha"
+        }
+      },
+      {
+        "id": 2318,
+        "values": {
+          "game.appId": 2318,
+          "game.inLibrary": true,
+          "game.name": "Páscoa no Farol",
+          "game.sortName": "Páscoa no Farol"
+        }
+      },
+      {
+        "id": 2319,
+        "values": {
+          "game.appId": 2319,
+          "game.inLibrary": true,
+          "game.name": "Turkey and Pie Bureau",
+          "game.sortName": "Turkey and Pie Bureau"
+        }
+      },
+      {
+        "id": 2320,
+        "values": {
+          "game.appId": 2320,
+          "game.inLibrary": true,
+          "game.name": "Ano Novo na Estação",
+          "game.sortName": "Ano Novo na Estação"
+        }
+      },
+      {
+        "id": 2321,
+        "values": {
+          "game.appId": 2321,
+          "game.inLibrary": true,
+          "game.name": "Tết Paper Boats",
+          "game.sortName": "Tết Paper Boats"
+        }
+      },
+      {
+        "id": 2322,
+        "values": {
+          "game.appId": 2322,
+          "game.inLibrary": true,
+          "game.name": "Samurai of the Tin Harbor",
+          "game.sortName": "Samurai of the Tin Harbor"
+        }
+      },
+      {
+        "id": 2323,
+        "values": {
+          "game.appId": 2323,
+          "game.inLibrary": true,
+          "game.name": "Aniversário do Dirigível",
+          "game.sortName": "Aniversário do Dirigível"
+        }
+      },
+      {
+        "id": 2324,
+        "values": {
+          "game.appId": 2324,
+          "game.inLibrary": true,
+          "game.name": "Dad's Fishing Almanac",
+          "game.sortName": "Dad's Fishing Almanac"
+        }
+      },
+      {
+        "id": 2325,
+        "values": {
+          "game.appId": 2325,
+          "game.inLibrary": true,
+          "game.name": "8-Bit Tram Ledger",
+          "game.sortName": "8-Bit Tram Ledger"
+        }
+      },
+      {
+        "id": 2326,
+        "values": {
+          "game.appId": 2326,
+          "game.inLibrary": true,
+          "game.name": "Calavera Tram Line",
+          "game.sortName": "Calavera Tram Line"
+        }
+      },
+      {
+        "id": 2327,
+        "values": {
+          "game.appId": 2327,
+          "game.inLibrary": true,
+          "game.name": "Rangoli Weaver Society",
+          "game.sortName": "Rangoli Weaver Society"
+        }
+      },
+      {
+        "id": 2328,
+        "values": {
+          "game.appId": 2328,
+          "game.inLibrary": true,
+          "game.name": "Ramadán Lantern Street",
+          "game.sortName": "Ramadán Lantern Street"
+        }
+      },
+      {
+        "id": 2329,
+        "values": {
+          "game.appId": 2329,
+          "game.inLibrary": true,
+          "game.name": "Sakura Signal Box",
+          "game.sortName": "Sakura Signal Box"
+        }
+      },
+      {
+        "id": 2330,
+        "values": {
+          "game.appId": 2330,
+          "game.inLibrary": true,
+          "game.name": "Idle Mascot Bureau",
+          "game.sortName": "Idle Mascot Bureau"
+        }
+      },
+      {
+        "id": 2331,
+        "values": {
+          "game.appId": 2331,
+          "game.inLibrary": true,
+          "game.name": "Merchant of Small Tides",
+          "game.sortName": "Merchant of Small Tides"
+        }
+      },
+      {
+        "id": 2332,
+        "values": {
+          "game.appId": 2332,
+          "game.inLibrary": true,
+          "game.name": "Oveja Cósmica Nueve",
+          "game.sortName": "Oveja Cósmica Nueve"
+        }
+      },
+      {
+        "id": 2333,
+        "values": {
+          "game.appId": 2333,
+          "game.inLibrary": true,
+          "game.name": "Couch Astronomers",
+          "game.sortName": "Couch Astronomers"
+        }
+      },
+      {
+        "id": 2334,
+        "values": {
+          "game.appId": 2334,
+          "game.inLibrary": true,
+          "game.name": "Ritmo de la Marea",
+          "game.sortName": "Ritmo de la Marea"
+        }
+      },
+      {
+        "id": 2335,
+        "values": {
+          "game.appId": 2335,
+          "game.inLibrary": true,
+          "game.name": "Dinossauro Carteiro",
+          "game.sortName": "Dinossauro Carteiro"
+        }
+      },
+      {
+        "id": 2336,
+        "values": {
+          "game.appId": 2336,
+          "game.inLibrary": true,
+          "game.name": "Corrida dos Caracóis",
+          "game.sortName": "Corrida dos Caracóis"
+        }
+      },
+      {
+        "id": 2337,
+        "values": {
+          "game.appId": 2337,
+          "game.inLibrary": true,
+          "game.name": "Boxe na Neblina",
+          "game.sortName": "Boxe na Neblina"
+        }
+      },
+      {
+        "id": 2338,
+        "values": {
+          "game.appId": 2338,
+          "game.inLibrary": true,
+          "game.name": "RTS for Small Gardens",
+          "game.sortName": "RTS for Small Gardens"
+        }
+      },
+      {
+        "id": 2339,
+        "values": {
+          "game.appId": 2339,
+          "game.inLibrary": true,
+          "game.name": "Escalada Sin Cuerda",
+          "game.sortName": "Escalada Sin Cuerda"
+        }
+      },
+      {
+        "id": 2340,
+        "values": {
+          "game.appId": 2340,
+          "game.inLibrary": true,
+          "game.playModes": ["local"]
+        }
+      },
+      {
+        "id": 2341,
+        "values": {
+          "game.appId": 2341,
+          "game.inLibrary": true,
+          "game.playModes": ["coop"]
+        }
+      },
+      {
+        "id": 2342,
+        "values": {
+          "game.appId": 2342,
+          "game.inLibrary": true,
+          "game.playModes": ["local_coop"]
+        }
+      },
+      {
+        "id": 2343,
+        "values": {
+          "game.appId": 2343,
+          "game.inLibrary": true,
+          "game.playtime": 30,
+          "game.achievementPercent": 99
+        }
+      },
+      {
+        "id": 2344,
+        "values": {
+          "game.appId": 2344,
+          "game.inLibrary": true,
+          "game.playtime": 30,
+          "game.achievementPercent": 100
+        }
+      },
+      {
+        "id": 2345,
+        "values": {
+          "game.appId": 2345,
+          "game.inLibrary": true,
+          "game.playtime": 0,
+          "game.achievementPercent": 50
+        }
+      },
+      {
+        "id": 2346,
+        "values": {
+          "game.appId": 2346,
+          "game.inLibrary": true,
+          "game.lastPlayed": 1776524400000
+        }
+      },
+      {
+        "id": 2347,
+        "values": {
+          "game.appId": 2347,
+          "game.inLibrary": true,
+          "game.lastPlayed": 1776524399000
+        }
+      },
+      {
+        "id": 2348,
+        "values": {
+          "game.appId": 2348,
+          "game.inLibrary": true,
+          "game.price": 30,
+          "game.discount": 0
+        }
+      },
+      {
+        "id": 2349,
+        "values": {
+          "game.appId": 2349,
+          "game.inLibrary": true,
+          "game.price": 30,
+          "game.discount": 1
+        }
+      },
+      {
+        "id": 2350,
+        "values": {
+          "game.appId": 2350,
+          "game.inLibrary": true,
+          "game.price": 1,
+          "game.discount": 99
+        }
+      },
+      {
+        "id": 2351,
+        "values": {
+          "game.appId": 2351,
+          "game.inLibrary": true,
+          "game.price": 0,
+          "game.discount": 100
+        }
+      },
+      {
+        "id": 2352,
+        "values": {
+          "game.appId": 2352,
+          "game.inLibrary": true,
+          "game.kind": "demo"
+        }
+      },
+      {
+        "id": 2353,
+        "values": {
+          "game.appId": 2353,
+          "game.inLibrary": true
+        }
+      },
+      {
+        "id": 2354,
+        "values": {
+          "game.appId": 2354,
+          "game.inLibrary": true,
+          "game.storeTags": ["97376", "Cozy"]
+        }
+      },
+      {
+        "id": 2355,
+        "values": {
+          "game.appId": 2355,
+          "game.inLibrary": true,
+          "game.storeTags": ["97376", "Aconchegante"]
+        }
+      },
+      {
+        "id": 2356,
+        "values": {
+          "game.appId": 2356,
+          "game.inLibrary": true,
+          "game.storeTags": ["Cozy"]
+        }
+      },
+      {
+        "id": 2357,
+        "values": {
+          "game.appId": 2357,
+          "game.inLibrary": true,
+          "game.storeTags": ["7108", "1752"]
+        }
+      },
+      {
+        "id": 2358,
+        "values": {
+          "game.appId": 2358,
+          "game.inLibrary": true,
+          "game.storeTags": ["701", "699", "1743"]
+        }
+      },
+      {
+        "id": 2359,
+        "values": {
+          "game.appId": 2359,
+          "game.inLibrary": true,
+          "game.storeTags": ["4947", "5350"]
+        }
+      },
+      {
+        "id": 2360,
+        "values": {
+          "game.appId": 2360,
+          "game.inLibrary": true,
+          "game.storeTags": ["1695", "1676", "4057"]
+        }
+      },
+      {
+        "id": 2361,
+        "values": {
+          "game.appId": 2361,
+          "game.inLibrary": true,
+          "game.storeTags": ["1667", "5752"]
+        }
+      },
+      {
+        "id": 2362,
+        "values": {
+          "game.appId": 2362,
+          "game.inLibrary": true,
+          "game.storeTags": ["4726", "1654"]
+        }
+      },
+      {
+        "id": 2363,
+        "values": {
+          "game.appId": 2363,
+          "game.inLibrary": true,
+          "game.storeTags": ["615955", "91114"]
+        }
+      }
+    ],
+    "filters": [
+      {
+        "name": "christmas by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "christmas",
+            "tags": false
+          }
+        },
+        "ids": [2301, 2302]
+      },
+      {
+        "name": "christmas by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "christmas",
+            "words": false
+          }
+        },
+        "ids": [2354, 2355]
+      },
+      {
+        "name": "christmas",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "christmas"
+          }
+        },
+        "ids": [2301, 2302, 2354, 2355]
+      },
+      {
+        "name": "christmas, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "christmas"
+          },
+          "negate": true
+        },
+        "ids": [
+          2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315, 2316, 2317,
+          2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331, 2332,
+          2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2356, 2357, 2358, 2359, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "carnival by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "carnival",
+            "tags": false
+          }
+        },
+        "ids": [2304]
+      },
+      {
+        "name": "carnival by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "carnival",
+            "words": false
+          }
+        },
+        "ids": [2340, 2357]
+      },
+      {
+        "name": "carnival",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "carnival"
+          }
+        },
+        "ids": [2304, 2340, 2357]
+      },
+      {
+        "name": "carnival, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "carnival"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315, 2316,
+          2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2341, 2342, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2358, 2359, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "world-cup by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "world-cup",
+            "tags": false
+          }
+        },
+        "ids": [2305]
+      },
+      {
+        "name": "world-cup by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "world-cup",
+            "words": false
+          }
+        },
+        "ids": [2358]
+      },
+      {
+        "name": "world-cup",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "world-cup"
+          }
+        },
+        "ids": [2305, 2358]
+      },
+      {
+        "name": "world-cup, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "world-cup"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315, 2316,
+          2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "valentines-day by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "valentines-day",
+            "tags": false
+          }
+        },
+        "ids": [2306, 2309]
+      },
+      {
+        "name": "valentines-day by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "valentines-day",
+            "words": false
+          }
+        },
+        "ids": [2309, 2341, 2342, 2359]
+      },
+      {
+        "name": "valentines-day",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "valentines-day"
+          }
+        },
+        "ids": [2306, 2309, 2341, 2342, 2359]
+      },
+      {
+        "name": "valentines-day, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "valentines-day"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2307, 2308, 2310, 2311, 2312, 2313, 2314, 2315, 2316, 2317,
+          2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331, 2332,
+          2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2343, 2344, 2345, 2346, 2347, 2348, 2349,
+          2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "dia-dos-namorados by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dia-dos-namorados",
+            "tags": false
+          }
+        },
+        "ids": [2307, 2309]
+      },
+      {
+        "name": "dia-dos-namorados by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dia-dos-namorados",
+            "words": false
+          }
+        },
+        "ids": [2309, 2341, 2342, 2359]
+      },
+      {
+        "name": "dia-dos-namorados",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dia-dos-namorados"
+          }
+        },
+        "ids": [2307, 2309, 2341, 2342, 2359]
+      },
+      {
+        "name": "dia-dos-namorados, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dia-dos-namorados"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2308, 2310, 2311, 2312, 2313, 2314, 2315, 2316, 2317,
+          2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331, 2332,
+          2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2343, 2344, 2345, 2346, 2347, 2348, 2349,
+          2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "sao-joao by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "sao-joao",
+            "tags": false
+          }
+        },
+        "ids": [2310]
+      },
+      {
+        "name": "sao-joao by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "sao-joao",
+            "words": false
+          }
+        },
+        "ids": [2342, 2357]
+      },
+      {
+        "name": "sao-joao",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "sao-joao"
+          }
+        },
+        "ids": [2310, 2342, 2357]
+      },
+      {
+        "name": "sao-joao, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "sao-joao"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2311, 2312, 2313, 2314, 2315, 2316,
+          2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2358, 2359, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "brazil-independence by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "brazil-independence",
+            "tags": false
+          }
+        },
+        "ids": [2311]
+      },
+      {
+        "name": "brazil-independence by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "brazil-independence",
+            "words": false
+          }
+        },
+        "ids": []
+      },
+      {
+        "name": "brazil-independence",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "brazil-independence"
+          }
+        },
+        "ids": [2311]
+      },
+      {
+        "name": "brazil-independence, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "brazil-independence"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2312, 2313, 2314, 2315, 2316,
+          2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361,
+          2362, 2363
+        ]
+      },
+      {
+        "name": "fourth-of-july by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fourth-of-july",
+            "tags": false
+          }
+        },
+        "ids": [2313]
+      },
+      {
+        "name": "fourth-of-july by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fourth-of-july",
+            "words": false
+          }
+        },
+        "ids": [2360]
+      },
+      {
+        "name": "fourth-of-july",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fourth-of-july"
+          }
+        },
+        "ids": [2313, 2360]
+      },
+      {
+        "name": "fourth-of-july, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fourth-of-july"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2314, 2315, 2316,
+          2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "halloween by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "halloween",
+            "tags": false
+          }
+        },
+        "ids": [2314]
+      },
+      {
+        "name": "halloween by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "halloween",
+            "words": false
+          }
+        },
+        "ids": [2361]
+      },
+      {
+        "name": "halloween",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "halloween"
+          }
+        },
+        "ids": [2314, 2361]
+      },
+      {
+        "name": "halloween, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "halloween"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2315, 2316,
+          2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "childrens-day by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "childrens-day",
+            "tags": false
+          }
+        },
+        "ids": [2315]
+      },
+      {
+        "name": "childrens-day by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "childrens-day",
+            "words": false
+          }
+        },
+        "ids": [2359, 2362]
+      },
+      {
+        "name": "childrens-day",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "childrens-day"
+          }
+        },
+        "ids": [2315, 2359, 2362]
+      },
+      {
+        "name": "childrens-day, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "childrens-day"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2316,
+          2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2360, 2361, 2363
+        ]
+      },
+      {
+        "name": "mothers-day by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "mothers-day",
+            "tags": false
+          }
+        },
+        "ids": [2316]
+      },
+      {
+        "name": "mothers-day by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "mothers-day",
+            "words": false
+          }
+        },
+        "ids": [2342, 2359]
+      },
+      {
+        "name": "mothers-day",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "mothers-day"
+          }
+        },
+        "ids": [2316, 2342, 2359]
+      },
+      {
+        "name": "mothers-day, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "mothers-day"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "easter by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "easter",
+            "tags": false
+          }
+        },
+        "ids": [2317, 2318]
+      },
+      {
+        "name": "easter by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "easter",
+            "words": false
+          }
+        },
+        "ids": [2362]
+      },
+      {
+        "name": "easter",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "easter"
+          }
+        },
+        "ids": [2317, 2318, 2362]
+      },
+      {
+        "name": "easter, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "easter"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331, 2332,
+          2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361, 2363
+        ]
+      },
+      {
+        "name": "thanksgiving by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "thanksgiving",
+            "tags": false
+          }
+        },
+        "ids": [2319]
+      },
+      {
+        "name": "thanksgiving by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "thanksgiving",
+            "words": false
+          }
+        },
+        "ids": [2354, 2355]
+      },
+      {
+        "name": "thanksgiving",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "thanksgiving"
+          }
+        },
+        "ids": [2319, 2354, 2355]
+      },
+      {
+        "name": "thanksgiving, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "thanksgiving"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2356, 2357, 2358, 2359, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "new-year by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "new-year",
+            "tags": false
+          }
+        },
+        "ids": [2320]
+      },
+      {
+        "name": "new-year by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "new-year",
+            "words": false
+          }
+        },
+        "ids": [2343]
+      },
+      {
+        "name": "new-year",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "new-year"
+          }
+        },
+        "ids": [2320, 2343]
+      },
+      {
+        "name": "new-year, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "new-year"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "lunar-new-year by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "lunar-new-year",
+            "tags": false
+          }
+        },
+        "ids": [2321]
+      },
+      {
+        "name": "lunar-new-year by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "lunar-new-year",
+            "words": false
+          }
+        },
+        "ids": [2342, 2357]
+      },
+      {
+        "name": "lunar-new-year",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "lunar-new-year"
+          }
+        },
+        "ids": [2321, 2342, 2357]
+      },
+      {
+        "name": "lunar-new-year, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "lunar-new-year"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2358, 2359, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "golden-week by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "golden-week",
+            "tags": false
+          }
+        },
+        "ids": [2322]
+      },
+      {
+        "name": "golden-week by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "golden-week",
+            "words": false
+          }
+        },
+        "ids": [2360]
+      },
+      {
+        "name": "golden-week",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "golden-week"
+          }
+        },
+        "ids": [2322, 2360]
+      },
+      {
+        "name": "golden-week, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "golden-week"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "anniversary by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "anniversary",
+            "tags": false
+          }
+        },
+        "ids": [2323]
+      },
+      {
+        "name": "anniversary by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "anniversary",
+            "words": false
+          }
+        },
+        "ids": [2340, 2357]
+      },
+      {
+        "name": "anniversary",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "anniversary"
+          }
+        },
+        "ids": [2323, 2340, 2357]
+      },
+      {
+        "name": "anniversary, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "anniversary"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2341, 2342, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2358, 2359, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "fathers-day by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fathers-day",
+            "tags": false
+          }
+        },
+        "ids": [2324]
+      },
+      {
+        "name": "fathers-day by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fathers-day",
+            "words": false
+          }
+        },
+        "ids": [2342, 2359]
+      },
+      {
+        "name": "fathers-day",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fathers-day"
+          }
+        },
+        "ids": [2324, 2342, 2359]
+      },
+      {
+        "name": "fathers-day, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fathers-day"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "gamer-day by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "gamer-day",
+            "tags": false
+          }
+        },
+        "ids": [2325]
+      },
+      {
+        "name": "gamer-day by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "gamer-day",
+            "words": false
+          }
+        },
+        "ids": [2343, 2344]
+      },
+      {
+        "name": "gamer-day",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "gamer-day"
+          }
+        },
+        "ids": [2325, 2343, 2344]
+      },
+      {
+        "name": "gamer-day, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "gamer-day"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2345, 2346, 2347, 2348,
+          2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "dia-de-muertos by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dia-de-muertos",
+            "tags": false
+          }
+        },
+        "ids": [2326]
+      },
+      {
+        "name": "dia-de-muertos by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dia-de-muertos",
+            "words": false
+          }
+        },
+        "ids": [2347]
+      },
+      {
+        "name": "dia-de-muertos",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dia-de-muertos"
+          }
+        },
+        "ids": [2326, 2347]
+      },
+      {
+        "name": "dia-de-muertos, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dia-de-muertos"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "diwali by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "diwali",
+            "tags": false
+          }
+        },
+        "ids": [2327]
+      },
+      {
+        "name": "diwali by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "diwali",
+            "words": false
+          }
+        },
+        "ids": [2362]
+      },
+      {
+        "name": "diwali",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "diwali"
+          }
+        },
+        "ids": [2327, 2362]
+      },
+      {
+        "name": "diwali, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "diwali"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361,
+          2363
+        ]
+      },
+      {
+        "name": "eid-al-fitr by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "eid-al-fitr",
+            "tags": false
+          }
+        },
+        "ids": [2328]
+      },
+      {
+        "name": "eid-al-fitr by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "eid-al-fitr",
+            "words": false
+          }
+        },
+        "ids": [2342, 2359]
+      },
+      {
+        "name": "eid-al-fitr",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "eid-al-fitr"
+          }
+        },
+        "ids": [2328, 2342, 2359]
+      },
+      {
+        "name": "eid-al-fitr, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "eid-al-fitr"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2360, 2361, 2362, 2363
+        ]
+      },
+      {
+        "name": "hanami by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "hanami",
+            "tags": false
+          }
+        },
+        "ids": [2329]
+      },
+      {
+        "name": "hanami by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "hanami",
+            "words": false
+          }
+        },
+        "ids": [2362]
+      },
+      {
+        "name": "hanami",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "hanami"
+          }
+        },
+        "ids": [2329, 2362]
+      },
+      {
+        "name": "hanami, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "hanami"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361,
+          2363
+        ]
+      },
+      {
+        "name": "winter-sale by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "winter-sale",
+            "tags": false
+          }
+        },
+        "ids": []
+      },
+      {
+        "name": "winter-sale by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "winter-sale",
+            "words": false
+          }
+        },
+        "ids": [2349, 2350]
+      },
+      {
+        "name": "winter-sale",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "winter-sale"
+          }
+        },
+        "ids": [2349, 2350]
+      },
+      {
+        "name": "winter-sale, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "winter-sale"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345,
+          2346, 2347, 2348, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "spring-sale by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "spring-sale",
+            "tags": false
+          }
+        },
+        "ids": []
+      },
+      {
+        "name": "spring-sale by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "spring-sale",
+            "words": false
+          }
+        },
+        "ids": [2349, 2350]
+      },
+      {
+        "name": "spring-sale",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "spring-sale"
+          }
+        },
+        "ids": [2349, 2350]
+      },
+      {
+        "name": "spring-sale, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "spring-sale"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345,
+          2346, 2347, 2348, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "summer-sale by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "summer-sale",
+            "tags": false
+          }
+        },
+        "ids": []
+      },
+      {
+        "name": "summer-sale by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "summer-sale",
+            "words": false
+          }
+        },
+        "ids": [2349, 2350]
+      },
+      {
+        "name": "summer-sale",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "summer-sale"
+          }
+        },
+        "ids": [2349, 2350]
+      },
+      {
+        "name": "summer-sale, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "summer-sale"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345,
+          2346, 2347, 2348, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "autumn-sale by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "autumn-sale",
+            "tags": false
+          }
+        },
+        "ids": []
+      },
+      {
+        "name": "autumn-sale by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "autumn-sale",
+            "words": false
+          }
+        },
+        "ids": [2349, 2350]
+      },
+      {
+        "name": "autumn-sale",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "autumn-sale"
+          }
+        },
+        "ids": [2349, 2350]
+      },
+      {
+        "name": "autumn-sale, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "autumn-sale"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345,
+          2346, 2347, 2348, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "next-fest by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "next-fest",
+            "tags": false
+          }
+        },
+        "ids": []
+      },
+      {
+        "name": "next-fest by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "next-fest",
+            "words": false
+          }
+        },
+        "ids": [2352]
+      },
+      {
+        "name": "next-fest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "next-fest"
+          }
+        },
+        "ids": [2352]
+      },
+      {
+        "name": "next-fest, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "next-fest"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345,
+          2346, 2347, 2348, 2349, 2350, 2351, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361,
+          2362, 2363
+        ]
+      },
+      {
+        "name": "desktop-companion by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "desktop-companion",
+            "tags": false
+          }
+        },
+        "ids": [2330]
+      },
+      {
+        "name": "desktop-companion by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "desktop-companion",
+            "words": false
+          }
+        },
+        "ids": [2363]
+      },
+      {
+        "name": "desktop-companion",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "desktop-companion"
+          }
+        },
+        "ids": [2330, 2363]
+      },
+      {
+        "name": "desktop-companion, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "desktop-companion"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361,
+          2362
+        ]
+      },
+      {
+        "name": "shop-keeper by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "shop-keeper",
+            "tags": false
+          }
+        },
+        "ids": [2331]
+      },
+      {
+        "name": "shop-keeper by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "shop-keeper",
+            "words": false
+          }
+        },
+        "ids": [2363]
+      },
+      {
+        "name": "shop-keeper",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "shop-keeper"
+          }
+        },
+        "ids": [2331, 2363]
+      },
+      {
+        "name": "shop-keeper, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "shop-keeper"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361,
+          2362
+        ]
+      },
+      {
+        "name": "sheep by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "sheep",
+            "tags": false
+          }
+        },
+        "ids": [2332]
+      },
+      {
+        "name": "sheep by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "sheep",
+            "words": false
+          }
+        },
+        "ids": []
+      },
+      {
+        "name": "sheep",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "sheep"
+          }
+        },
+        "ids": [2332]
+      },
+      {
+        "name": "sheep, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "sheep"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361,
+          2362, 2363
+        ]
+      },
+      {
+        "name": "couch-co-op by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "couch-co-op",
+            "tags": false
+          }
+        },
+        "ids": [2333]
+      },
+      {
+        "name": "couch-co-op by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "couch-co-op",
+            "words": false
+          }
+        },
+        "ids": [2342]
+      },
+      {
+        "name": "couch-co-op",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "couch-co-op"
+          }
+        },
+        "ids": [2333, 2342]
+      },
+      {
+        "name": "couch-co-op, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "couch-co-op"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2343, 2344, 2345, 2346, 2347,
+          2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "rhythm by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "rhythm",
+            "tags": false
+          }
+        },
+        "ids": [2334]
+      },
+      {
+        "name": "rhythm by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "rhythm",
+            "words": false
+          }
+        },
+        "ids": [2357]
+      },
+      {
+        "name": "rhythm",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "rhythm"
+          }
+        },
+        "ids": [2334, 2357]
+      },
+      {
+        "name": "rhythm, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "rhythm"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2358, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "dinos-vs-robots by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dinos-vs-robots",
+            "tags": false
+          }
+        },
+        "ids": [2335]
+      },
+      {
+        "name": "dinos-vs-robots by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dinos-vs-robots",
+            "words": false
+          }
+        },
+        "ids": [2361]
+      },
+      {
+        "name": "dinos-vs-robots",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dinos-vs-robots"
+          }
+        },
+        "ids": [2335, 2361]
+      },
+      {
+        "name": "dinos-vs-robots, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "dinos-vs-robots"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "racing by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "racing",
+            "tags": false
+          }
+        },
+        "ids": [2336]
+      },
+      {
+        "name": "racing by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "racing",
+            "words": false
+          }
+        },
+        "ids": [2358]
+      },
+      {
+        "name": "racing",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "racing"
+          }
+        },
+        "ids": [2336, 2358]
+      },
+      {
+        "name": "racing, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "racing"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2335, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "witch by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "witch",
+            "tags": false
+          }
+        },
+        "ids": [2314]
+      },
+      {
+        "name": "witch by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "witch",
+            "words": false
+          }
+        },
+        "ids": [2360]
+      },
+      {
+        "name": "witch",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "witch"
+          }
+        },
+        "ids": [2314, 2360]
+      },
+      {
+        "name": "witch, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "witch"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2315, 2316,
+          2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331,
+          2332, 2333, 2334, 2335, 2336, 2337, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "fighting by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fighting",
+            "tags": false
+          }
+        },
+        "ids": [2337]
+      },
+      {
+        "name": "fighting by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fighting",
+            "words": false
+          }
+        },
+        "ids": [2358]
+      },
+      {
+        "name": "fighting",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fighting"
+          }
+        },
+        "ids": [2337, 2358]
+      },
+      {
+        "name": "fighting, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "fighting"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2335, 2336, 2338, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2359, 2360, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "real-time-strategy by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "real-time-strategy",
+            "tags": false
+          }
+        },
+        "ids": [2338]
+      },
+      {
+        "name": "real-time-strategy by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "real-time-strategy",
+            "words": false
+          }
+        },
+        "ids": [2360]
+      },
+      {
+        "name": "real-time-strategy",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "real-time-strategy"
+          }
+        },
+        "ids": [2338, 2360]
+      },
+      {
+        "name": "real-time-strategy, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "real-time-strategy"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2335, 2336, 2337, 2339, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2361, 2362,
+          2363
+        ]
+      },
+      {
+        "name": "mountaineering by its words",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "mountaineering",
+            "tags": false
+          }
+        },
+        "ids": [2339]
+      },
+      {
+        "name": "mountaineering by its rest",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "mountaineering",
+            "words": false
+          }
+        },
+        "ids": []
+      },
+      {
+        "name": "mountaineering",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "mountaineering"
+          }
+        },
+        "ids": [2339]
+      },
+      {
+        "name": "mountaineering, negated",
+        "condition": {
+          "filter": "seasonalTheme",
+          "options": {
+            "theme": "mountaineering"
+          },
+          "negate": true
+        },
+        "ids": [
+          2301, 2302, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2312, 2313, 2314, 2315,
+          2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330,
+          2331, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2340, 2341, 2342, 2343, 2344, 2345, 2346,
+          2347, 2348, 2349, 2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361,
+          2362, 2363
+        ]
+      }
+    ]
+  }
 }

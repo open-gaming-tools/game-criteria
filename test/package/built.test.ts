@@ -23,6 +23,7 @@ const CALLS: [string, unknown[]][] = [
   ["groupsOf", [6]],
   ["statusGroupsOf", [undefined, "shortcut", true]],
   ["playModesOf", [{ categories: ["Online Co-op"], categoryIds: [24] }]],
+  ["languageValues", [["en"], { complete: true, interface: ["en"] }]],
   ["friendsPlayingNow", [{ playingNow: { "1": 2 }, playedRecently: [] }, 1]],
   ["friendsPlayedRecently", [{ playingNow: {}, playedRecently: [1] }, 1]],
   ["friendsLastPlayed", [{ playingNow: {}, playedRecently: [], lastPlayed: { "1": 5 } }, 1]],

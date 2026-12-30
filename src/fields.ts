@@ -126,6 +126,15 @@ export const FIELDS: readonly GameField[] = [
   field("storeCategoryIds", SET, "store"),
   field("storeTags", SET, "store"),
   field("playModes", SET, "store"),
+  // With any support; the next three by the kind of it.
+  field("languages", SET, "store", FILTER),
+  field("interfaceLanguages", SET, "store", FILTER),
+  field("audioLanguages", SET, "store", FILTER),
+  field("subtitleLanguages", SET, "store", FILTER),
+  // True when the list has every language the store gives that support, else unknown, never false.
+  field("interfaceLanguagesComplete", BOOLEAN, "store", FILTER),
+  field("audioLanguagesComplete", BOOLEAN, "store", FILTER),
+  field("subtitleLanguagesComplete", BOOLEAN, "store", FILTER),
   field("franchise", STRING, "store"),
   field("launcher", STRING, "library"),
   field("developers", SET, "store"),

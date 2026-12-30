@@ -1,4 +1,10 @@
-import { type Condition, type Request, type Schema, validateRequest } from "@santojon/resolver";
+import {
+  type Condition,
+  type FilterCondition,
+  type Request,
+  type Schema,
+  validateRequest,
+} from "@santojon/resolver";
 import { describe, expect, it } from "vitest";
 import * as achievements from "../src/achievements";
 import * as activity from "../src/activity";
@@ -13,7 +19,9 @@ import {
   type StoredOption,
   type Use,
 } from "../src/index";
+import * as languages from "../src/languages";
 import * as library from "../src/library";
+import * as seasonal from "../src/seasonal";
 import * as social from "../src/social";
 import * as storage from "../src/storage";
 import * as store from "../src/store";
@@ -75,6 +83,13 @@ storeCategories set both store
 storeCategoryIds set both store
 storeTags set both store
 playModes set both store
+languages set filter store
+interfaceLanguages set filter store
+audioLanguages set filter store
+subtitleLanguages set filter store
+interfaceLanguagesComplete boolean filter store
+audioLanguagesComplete boolean filter store
+subtitleLanguagesComplete boolean filter store
 franchise string both store
 launcher string both library
 developers set both store
@@ -131,6 +146,7 @@ const FILTER_ORDER = [
   "parserCategories",
   "storeTag",
   "storeCategory",
+  "gameLanguage",
   "reviewScore",
   "releaseDate",
   "purchaseDate",
@@ -138,6 +154,7 @@ const FILTER_ORDER = [
   "achievements",
   "achievementPercentRange",
   "neverCompleted",
+  "seasonalTheme",
 ];
 
 const SORT_ORDER = [
@@ -164,7 +181,15 @@ const SORT_ORDER = [
   "closest_to_completion",
 ];
 
-const JOINED = ["discount", "priceRange", "vrSupport", "genres", "categories", "multiplayerType"];
+const JOINED = [
+  "discount",
+  "priceRange",
+  "vrSupport",
+  "genres",
+  "categories",
+  "multiplayerType",
+  "gameLanguage",
+];
 
 function typeText({ type, unit }: GameField): string {
   const values = "values" in type && type.values ? `:${type.values.join(",")}` : "";
@@ -197,7 +222,7 @@ const storedValues = (o: StoredOption): readonly unknown[] => {
 
 // Every branch a definition can take: each choice's values crossed, every other option stored,
 // and none stored at all.
-function storedForms(filter: string): Condition[] {
+function storedForms(filter: string): FilterCondition[] {
   const forms = (OPTIONS[filter] ?? []).reduce<Record<string, unknown>[]>(
     (all, o) => all.flatMap((form) => storedValues(o).map((v) => ({ ...form, [o.name]: v }))),
     [{}],
@@ -218,30 +243,31 @@ function findings(more: Partial<Request>, use: Use): string[] {
   return validateRequest(request, schemaFor(use)).map((d) => `${d.code} at ${d.path.join(".")}`);
 }
 
-const everyFilter = (): Partial<Request> => ({
-  source: {
-    kind: "filter",
-    condition: { match: "any", conditions: Object.keys(FILTERS).flatMap(storedForms) },
-  },
-});
+const filterFindings = (condition: Condition) =>
+  findings({ source: { kind: "filter", condition } }, "filter");
+// The language of a game is read by at least one kind of support.
+const readable = ({ filter, options }: FilterCondition) =>
+  filter !== "gameLanguage" ||
+  [options?.interface, options?.subtitles, options?.audio].includes("true");
 const everySort = (): Partial<Request> => ({ sort: { keys: Object.keys(SORTS) } });
 
 describe("the catalog", () => {
   it("holds the fields of the table, in its order", () => {
     const table = TABLE.trim().split("\n");
     expect(FIELDS.map(described)).toEqual(table);
-    expect(new Set(FIELDS.map((f) => f.id)).size).toBe(59);
+    expect(new Set(FIELDS.map((f) => f.id)).size).toBe(66);
     expect(FIELDS.filter((f) => !/^game\.[a-zA-Z]+$/.test(f.id))).toEqual([]);
   });
 
   it("reads only its own fields, each for its use and with an operator its type offers", () => {
-    expect(findings(everyFilter(), "filter")).toEqual([]);
+    const forms = Object.keys(FILTERS).flatMap(storedForms);
+    expect(forms.filter(readable).flatMap(filterFindings)).toEqual([]);
+    const unread = new Set(forms.filter((c) => !readable(c)).flatMap(filterFindings));
+    expect([...unread]).toEqual(["filter.unreadable at source.condition.options.language"]);
     expect(findings(everySort(), "sort")).toEqual([]);
     expect(findings(everySort(), "filter").length).toBeGreaterThan(0);
     const offered = { field: "game.name", operator: "greaterThan", value: 1 } as const;
-    expect(findings({ source: { kind: "filter", condition: offered } }, "filter")).toEqual([
-      "operator.notOffered at source.condition.operator",
-    ]);
+    expect(filterFindings(offered)).toEqual(["operator.notOffered at source.condition.operator"]);
   });
 
   it("lists the filter types and sort keys in order, joined where a composite reads them", () => {
@@ -252,7 +278,9 @@ describe("the catalog", () => {
   });
 
   it("takes every family's filter types and sort keys once", () => {
-    const filters = FAMILIES.flatMap((family) => Object.keys(family.FILTERS));
+    const filters = [...FAMILIES, languages, seasonal].flatMap((family) =>
+      Object.keys(family.FILTERS),
+    );
     const sorts = FAMILIES.flatMap((family) => Object.keys(family.SORTS));
     expect(filters.sort()).toEqual([...FILTER_ORDER].sort());
     expect(sorts.sort()).toEqual([...SORT_ORDER].sort());

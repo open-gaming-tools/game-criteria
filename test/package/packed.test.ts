@@ -14,6 +14,7 @@ const VALUES = [
   "FIELDS",
   "FILTERS",
   "OPTIONS",
+  "PLATFORM_LANGUAGES",
   "PLAY_MODE_CATEGORIES",
   "SCHEMA",
   "SORTS",
@@ -33,6 +34,7 @@ const VALUES = [
   "isShortcut",
   "kindOf",
   "knownTime",
+  "languageValues",
   "playModesOf",
   "ratingOf",
   "sizeInMiB",
@@ -43,6 +45,8 @@ const TYPES = [
   "StoredOption",
   "FriendsActivity",
   "GameField",
+  "LanguageValues",
+  "ListedLanguages",
   "OptionUnit",
   "StoreCategories",
   "Use",
@@ -51,7 +55,9 @@ const CONTRACT_TYPES = [
   "ContractFilterCase",
   "ContractFixture",
   "ContractGame",
+  "ContractLibrary",
   "ContractSortCase",
+  "ContractSourceCase",
 ];
 
 // Each case of the fixture through the Engine, with nothing but the two installed packages.
@@ -60,16 +66,22 @@ import { resolve, snapshotFrom } from "@santojon/resolver";
 import { FILTERS, SCHEMA, SORTS } from "@open-gaming-tools/game-criteria";
 import { CONTRACT } from "@open-gaming-tools/game-criteria/contract";
 
-const { snapshot } = snapshotFrom(CONTRACT.games.map((g) => ({ id: g.id, ...g.values })), SCHEMA);
+const records = (games) => games.map((g) => ({ id: g.id, ...g.values }));
+const { snapshot } = snapshotFrom(records(CONTRACT.games), SCHEMA, { outside: records(CONTRACT.outside) });
 const definitions = { filters: FILTERS, sorts: SORTS };
-const run = (more) =>
-  resolve({ source: { kind: "filter" }, limit: 10000, viewId: "contract", seed: 1, clock: CONTRACT.clock, definitions, ...more }, snapshot).ids;
+const seasonal = snapshotFrom(records(CONTRACT.seasonal.games), SCHEMA).snapshot;
+const run = (more, over = snapshot) =>
+  resolve({ source: { kind: "filter" }, limit: 10000, viewId: "contract", seed: 1, clock: CONTRACT.clock, definitions, ...more }, over).ids;
 const same = (ids, c) => JSON.stringify(ids) === JSON.stringify(c.ids);
+const filter = (condition) => ({ source: { kind: "filter", condition } });
 const wrong = [
-  ...CONTRACT.filters.filter((c) => !same(run({ source: { kind: "filter", condition: c.condition } }), c)),
+  ...CONTRACT.filters.filter((c) => !same(run(filter(c.condition)), c)),
+  ...CONTRACT.seasonal.filters.filter((c) => !same(run(filter(c.condition), seasonal), c)),
   ...CONTRACT.sorts.filter((c) => !same(run({ sort: c.sort }), c)),
+  ...CONTRACT.sources.filter(({ source, sort, rankings, ids }) => !same(run({ source, sort, rankings }), { ids })),
 ];
-console.log(JSON.stringify({ cases: CONTRACT.filters.length + CONTRACT.sorts.length, wrong: wrong.map((c) => c.name) }));
+const cases = [CONTRACT.filters, CONTRACT.seasonal.filters, CONTRACT.sorts, CONTRACT.sources].flat().length;
+console.log(JSON.stringify({ cases, wrong: wrong.map((c) => c.name) }));
 `;
 
 const CONSUMER = `
@@ -141,12 +153,12 @@ beforeAll(() => {
 afterAll(() => rmSync(folder, { recursive: true, force: true }));
 
 describe("the packed package", () => {
-  it("holds the builds, the readme, the changelog, the license and the provenance, and no source or test", () => {
+  it("holds the builds, the readme, the changelog, the license and the notice, and no source or test", () => {
     const dist = ["contract", "index"].flatMap((e) =>
       ["cjs", "d.cts", "d.ts", "js"].map((x) => `dist/${e}.${x}`),
     );
     expect(packed).toEqual(
-      ["CHANGELOG.md", "LICENSE", "PROVENANCE.md", "README.md", ...dist, "package.json"].sort(),
+      ["CHANGELOG.md", "LICENSE", "NOTICE.md", "README.md", ...dist, "package.json"].sort(),
     );
   });
 
@@ -181,6 +193,6 @@ describe("the packed package", () => {
     writeFileSync(join(folder, "run.mjs"), RUN);
     const { cases, wrong } = JSON.parse(node(["run.mjs"]));
     expect(wrong).toEqual([]);
-    expect(cases).toBeGreaterThan(250);
+    expect(cases).toBeGreaterThan(560);
   });
 });
