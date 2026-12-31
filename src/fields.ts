@@ -4,13 +4,7 @@ import type { FieldType, Schema } from "@santojon/resolver";
 
 /** The groups the fields, filter types and sort keys fall into. */
 export type Family =
-  | "library"
-  | "activity"
-  | "compatibility"
-  | "storage"
-  | "store"
-  | "social"
-  | "achievements";
+  "library" | "activity" | "compatibility" | "storage" | "store" | "social" | "achievements";
 
 /** What a field is read for. */
 export type Use = "filter" | "sort";
